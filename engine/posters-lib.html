@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500;600;700;800;900&family=Geist+Mono:wght@400;500&display=swap');
+  :root{
+    --ink:#0B1020; --ink-deep:#06091A; --canvas:#F5F4F0;
+    --violet:#6C5CE7; --violet-soft:#8B7BF0; --violet-deep:#4A3DC9;
+    --lime:#D4FF4F; --graphite:#5B6475; --graphite-soft:#8B95A8;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html,body{background:#000;}
+  .stage{position:relative;width:1080px;height:1350px;overflow:hidden;font-family:'Geist',sans-serif;-webkit-font-smoothing:antialiased;}
+  .stage[data-theme="dark"]{background:var(--ink);}
+  .stage[data-theme="canvas"]{background:var(--canvas);}
+  .stage[data-theme="gradient"]{background:radial-gradient(125% 95% at 50% -6%, #4636b0 0%, #241d63 34%, #0e1230 70%, #0B1020 100%);}
+
+  .grid{position:absolute;inset:0;pointer-events:none;background-size:64px 64px;}
+  .stage[data-theme="dark"] .grid,.stage[data-theme="gradient"] .grid{background-image:linear-gradient(to right,rgba(245,244,240,0.03) 1px,transparent 1px),linear-gradient(to bottom,rgba(245,244,240,0.03) 1px,transparent 1px);}
+  .stage[data-theme="canvas"] .grid{background-image:linear-gradient(to right,rgba(11,16,32,0.035) 1px,transparent 1px),linear-gradient(to bottom,rgba(11,16,32,0.035) 1px,transparent 1px);}
+  .glow{position:absolute;width:820px;height:820px;border-radius:50%;filter:blur(30px);pointer-events:none;}
+  .stage[data-theme="dark"] .glow{background:radial-gradient(circle,rgba(108,92,231,0.26),rgba(108,92,231,0) 66%);}
+  .stage[data-theme="canvas"] .glow{background:radial-gradient(circle,rgba(108,92,231,0.13),rgba(108,92,231,0) 66%);}
+  .stage[data-theme="gradient"] .glow{background:radial-gradient(circle,rgba(139,123,240,0.30),rgba(108,92,231,0) 70%);}
+
+  .word{font-family:'Instrument Serif';font-style:italic;font-size:28px;line-height:1;}
+  .word .studio{background:linear-gradient(90deg,var(--violet),var(--violet-soft));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;}
+  .t-primary{color:var(--canvas);} .stage[data-theme="canvas"] .t-primary{color:var(--ink);}
+  .t-mute{color:var(--graphite-soft);} .stage[data-theme="canvas"] .t-mute{color:var(--graphite);}
+  .stage[data-theme="canvas"] .word{color:var(--ink);}
+  .em{font-style:italic;color:var(--violet-soft);} .stage[data-theme="canvas"] .em{color:var(--violet);}
+  .eyebrow{font-family:'Geist Mono';font-weight:500;font-size:12px;letter-spacing:0.22em;text-transform:uppercase;display:flex;align-items:center;gap:10px;color:var(--graphite-soft);}
+  .stage[data-theme="canvas"] .eyebrow{color:var(--graphite);}
+  .eyebrow .d{width:7px;height:7px;border-radius:50%;background:var(--lime);box-shadow:0 0 8px var(--lime);}
+  .stamp{font-family:'Geist Mono';font-weight:400;font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:var(--graphite);}
+
+  .serif{font-family:'Instrument Serif';font-weight:400;line-height:1.0;letter-spacing:-0.025em;}
+  .pills{display:flex;flex-wrap:wrap;gap:10px;}
+  .pill{font-family:'Geist';font-weight:500;font-size:13.5px;padding:9px 17px;border-radius:999px;white-space:nowrap;border:1px solid rgba(245,244,240,0.16);color:var(--canvas);}
+  .stage[data-theme="canvas"] .pill{border:1px solid rgba(11,16,32,0.16);color:var(--ink);}
+  .cta{display:inline-flex;align-items:center;gap:11px;font-family:'Geist';font-weight:600;font-size:17px;letter-spacing:0.02em;padding:20px 32px;border-radius:40px;background:var(--lime);color:var(--ink);box-shadow:0 14px 34px rgba(212,255,79,0.22);}
+  .cta.ink{background:var(--ink);color:var(--canvas);} .cta.ink .ar{color:var(--lime);}
+
+  /* browser + phone */
+  .browser{border-radius:15px;overflow:hidden;border:1px solid rgba(245,244,240,0.14);box-shadow:0 40px 80px rgba(0,0,0,0.5),0 16px 40px rgba(108,92,231,0.3);background:#0e0e14;}
+  .stage[data-theme="canvas"] .browser{box-shadow:0 40px 80px rgba(11,16,32,0.22),0 14px 30px rgba(108,92,231,0.16);border-color:rgba(11,16,32,0.10);}
+  .browser .bar{height:38px;display:flex;align-items:center;gap:8px;padding:0 15px;background:#191922;}
+  .browser .bar .b{width:10px;height:10px;border-radius:50%;} .b1{background:#ff5f57;}.b2{background:#febc2e;}.b3{background:#28c840;}
+  .browser .bar .url{margin-left:12px;font-family:'Geist Mono';font-size:10.5px;color:#8B95A8;background:rgba(255,255,255,0.06);padding:5px 12px;border-radius:6px;}
+  .browser img{display:block;width:100%;}
+  .phone{border-radius:34px;background:#0d0d12;padding:9px;border:1px solid rgba(245,244,240,0.12);box-shadow:0 30px 55px rgba(0,0,0,0.5),0 12px 26px rgba(108,92,231,0.36);}
+  .stage[data-theme="canvas"] .phone{box-shadow:0 30px 55px rgba(11,16,32,0.26),0 12px 22px rgba(108,92,231,0.18);}
+  .phone .ps{border-radius:26px;overflow:hidden;background:#0e0e14;position:relative;} .phone .ps img{display:block;width:100%;}
+  .phone .island{position:absolute;top:11px;left:50%;transform:translateX(-50%);width:70px;height:18px;background:#000;border-radius:11px;z-index:2;}
+
+  #root{position:absolute;inset:0;}
+</style>
+</head>
+<body>
+  <div class="stage" id="stage"><div id="root"></div></div>
+  <script>
+    const P = new URLSearchParams(location.search);
+    const cafe = P.get('cafe') || 'noir';
+    const layout = P.get('layout') || 'split';
+
+    const ORDER = ['noir','linen','smash','bloom','analog','garden','hearth','solene','neon'];
+    const CAFES = {
+      noir:{theme:'dark',name:'Zelexto Café'}, analog:{theme:'dark',name:'Zelexto Roastery'},
+      smash:{theme:'dark',name:'Zelexto Smash'}, neon:{theme:'gradient',name:'Zelexto Pulse'},
+      linen:{theme:'canvas',name:'Zelexto Nordic'}, bloom:{theme:'canvas',name:'Bloom Bakery'},
+      garden:{theme:'canvas',name:'Zelexto Garden'}, hearth:{theme:'canvas',name:'Zelexto Hearth'},
+      solene:{theme:'canvas',name:'Zelexto Solene'},
+    };
+    // hook pool: pre + emphasis (violet italic) + post
+    const HOOKS = [
+      {pre:'Look as good', em:'online', post:'as you do in person.'},
+      {pre:'Your café deserves', em:'a real website', post:'— not just a feed.'},
+      {pre:'Instagram is rented.', em:'Your website', post:'is yours.'},
+      {pre:'Found online', em:'before', post:'they walk in.'},
+      {pre:'Menu, gallery, location —', em:'one link', post:'that works everywhere.'},
+      {pre:'More than a feed.', em:'A full experience', post:'for your café.'},
+      {pre:'Turn every scroll', em:'into a visit', post:'.'},
+      {pre:'A home you own —', em:'not a rented grid', post:'.'},
+      {pre:'Your café,', em:'beautifully online', post:'.'},
+    ];
+    const CTAS = ['Book a Free Consultation','Get a Free Quote','Book a Free Call','Start Your Website'];
+
+    const c = CAFES[cafe]; const i = ORDER.indexOf(cafe);
+    const stage = document.getElementById('stage'); stage.dataset.theme = c.theme;
+    const desk = `shots/${cafe}/desktop-hero.png`, mob = `shots/${cafe}/mobile-hero.png`;
+    const OFF = {split:0, fullbleed:2, center:4, cover:6};
+    const h = HOOKS[(i + (OFF[layout]||0)) % HOOKS.length];
+    const cta = CTAS[(i + (OFF[layout]||0)) % CTAS.length];
+    const hk = `${h.pre} <span class="em">${h.em}</span> ${h.post}`.replace(/\s+\./,'.').trim();
+    const R = document.getElementById('root');
+
+    const grid = '<div class="grid"></div>';
+    const wm = '<div class="word t-primary">zelexto<span class="studio">.studio</span></div>';
+    const pills = ['Menu','Gallery','Location','Contact'].map(p=>`<span class="pill">${p}</span>`).join('');
+
+    if (layout === 'split') {
+      const panelBg = c.theme==='canvas' ? 'var(--canvas)' : (c.theme==='gradient'?'#0e1230':'var(--ink)');
+      R.innerHTML = `
+        ${grid}
+        <div style="position:absolute;top:0;right:0;width:600px;height:1350px;overflow:hidden;">
+          <img src="${desk}" style="height:1350px;width:auto;min-width:100%;object-fit:cover;object-position:left top;">
+          <div style="position:absolute;inset:0;box-shadow:inset 60px 0 80px -40px rgba(0,0,0,0.5);"></div>
+        </div>
+        <div style="position:absolute;top:0;left:0;width:544px;height:1350px;background:${panelBg};padding:96px 64px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:30px 0 60px rgba(0,0,0,0.35);">
+          <div class="eyebrow"><span class="d"></span>CAFÉ WEBSITES</div>
+          <div>
+            <div class="serif t-primary" style="font-size:66px;">${hk}</div>
+            <div class="pills" style="margin-top:34px;max-width:400px;">${pills}</div>
+          </div>
+          <div>
+            <div class="cta ${c.theme==='canvas'?'ink':''}" style="margin-bottom:44px;">${cta} <span class="ar">→</span></div>
+            <div>${wm}</div>
+          </div>
+        </div>`;
+    }
+
+    else if (layout === 'fullbleed') {
+      R.innerHTML = `
+        <div style="position:absolute;inset:0;"><img src="${desk}" style="width:100%;height:100%;object-fit:cover;object-position:top center;"></div>
+        <div style="position:absolute;inset:0;background:linear-gradient(to bottom, rgba(6,9,26,0.82) 0%, rgba(6,9,26,0.42) 13%, rgba(6,9,26,0.12) 34%, rgba(6,9,26,0.30) 52%, rgba(6,9,26,0.90) 76%, rgba(6,9,26,0.98) 100%);"></div>
+        <div style="position:absolute;top:64px;left:80px;right:80px;display:flex;justify-content:space-between;align-items:center;">
+          <div class="word" style="color:var(--canvas);">zelexto<span class="studio">.studio</span></div>
+          <div class="stamp" style="color:rgba(245,244,240,0.7);">${c.name.toUpperCase()}</div>
+        </div>
+        <div style="position:absolute;left:80px;right:80px;bottom:84px;">
+          <div class="pills" style="margin-bottom:26px;">${['Responsive','Menu & Gallery','Location & Contact'].map(p=>`<span class="pill" style="border-color:rgba(245,244,240,0.28);color:var(--canvas);background:rgba(255,255,255,0.06);">${p}</span>`).join('')}</div>
+          <div class="serif" style="color:var(--canvas);font-size:72px;max-width:840px;">${hk}</div>
+          <div class="cta" style="margin-top:40px;">${cta} <span>→</span></div>
+        </div>`;
+    }
+
+    else if (layout === 'center') {
+      R.innerHTML = `
+        ${grid}
+        <div class="glow" style="top:-200px;left:50%;transform:translateX(-50%);"></div>
+        <div style="position:absolute;top:74px;left:0;right:0;text-align:center;" class="eyebrow"><span style="display:inline-flex;align-items:center;gap:10px;justify-content:center;"><span class="d"></span>CAFÉ WEBSITES · ZELEXTO</span></div>
+        <div style="position:absolute;top:150px;left:90px;right:90px;text-align:center;">
+          <div class="serif t-primary" style="font-size:64px;">${hk}</div>
+        </div>
+        <div style="position:absolute;top:470px;left:140px;right:140px;perspective:1800px;">
+          <div class="browser" style="transform:rotateX(6deg);"><div class="bar"><span class="b b1"></span><span class="b b2"></span><span class="b b3"></span><span class="url">zelexto.studio/${cafe}</span></div><img src="${desk}"></div>
+        </div>
+        <div style="position:absolute;bottom:150px;left:0;right:0;text-align:center;">
+          <div class="cta ${c.theme==='canvas'?'ink':''}" style="display:inline-flex;">${cta} <span class="ar">→</span></div>
+        </div>
+        <div style="position:absolute;bottom:70px;left:0;right:0;text-align:center;">${wm}</div>`;
+    }
+
+    else if (layout === 'cover') {
+      R.innerHTML = `
+        ${grid}
+        <div class="glow" style="bottom:-200px;right:-160px;"></div>
+        <div style="position:absolute;top:72px;left:80px;right:80px;display:flex;justify-content:space-between;">
+          <div class="eyebrow"><span class="d"></span>ZELEXTO CONCEPT · CAFÉ</div>
+          <div class="stamp">09°56′N · MMXXVI</div>
+        </div>
+        <div style="position:absolute;top:170px;left:80px;width:760px;">
+          <div class="serif t-primary" style="font-size:96px;">${hk}</div>
+          <div class="cta ${c.theme==='canvas'?'ink':''}" style="margin-top:44px;">${cta} <span class="ar">→</span></div>
+        </div>
+        <div style="position:absolute;bottom:150px;right:56px;width:600px;transform:rotate(-4deg);">
+          <div class="browser"><div class="bar"><span class="b b1"></span><span class="b b2"></span><span class="b b3"></span><span class="url">zelexto.studio/${cafe}</span></div><img src="${desk}"></div>
+        </div>
+        <div style="position:absolute;bottom:70px;left:80px;">${wm}</div>
+        <div style="position:absolute;bottom:76px;right:80px;" class="stamp">${c.name.toUpperCase()}</div>`;
+    }
+  </script>
+</body>
+</html>

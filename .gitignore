@@ -1,0 +1,12 @@
+# deps
+node_modules/
+package-lock.json
+
+# regenerable render artifacts
+engine/shots/          # site screenshots — run `npm run shoot`
+engine/out-*/          # rendered PNG batches — run the render scripts
+engine/**/*.png        # rendered masters are regenerable from templates
+
+# os / editor
+.DS_Store
+*.log

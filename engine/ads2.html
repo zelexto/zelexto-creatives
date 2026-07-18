@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600;700;800;900&family=Geist+Mono:wght@400;500&display=swap');
+  :root{--ink:#0B1020;--canvas:#F5F4F0;--violet:#6C5CE7;--violet-soft:#8B7BF0;--violet-deep:#4A3DC9;--lime:#D4FF4F;--graphite:#5B6475;--graphite-soft:#8B95A8;}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html,body{background:#000;}
+  .stage{position:relative;width:1080px;height:1350px;overflow:hidden;font-family:'Geist',sans-serif;-webkit-font-smoothing:antialiased;}
+  .stage[data-theme="dark"]{background:var(--ink);} .stage[data-theme="canvas"]{background:var(--canvas);}
+  .stage[data-theme="gradient"]{background:radial-gradient(125% 95% at 50% -6%,#4636b0 0%,#241d63 34%,#0e1230 70%,#0B1020 100%);}
+  .glow{position:absolute;width:820px;height:820px;border-radius:50%;filter:blur(32px);pointer-events:none;}
+  .stage[data-theme="dark"] .glow{background:radial-gradient(circle,rgba(108,92,231,0.22),rgba(108,92,231,0) 66%);}
+  .stage[data-theme="canvas"] .glow{background:radial-gradient(circle,rgba(108,92,231,0.11),rgba(108,92,231,0) 66%);}
+  .stage[data-theme="gradient"] .glow{background:radial-gradient(circle,rgba(139,123,240,0.28),rgba(108,92,231,0) 70%);}
+  .t-primary{color:var(--canvas);} .stage[data-theme="canvas"] .t-primary{color:var(--ink);}
+  .t-mute{color:var(--graphite-soft);} .stage[data-theme="canvas"] .t-mute{color:var(--graphite);}
+  .em{font-style:italic;color:var(--violet-soft);} .stage[data-theme="canvas"] .em{color:var(--violet);}
+  .word{font-family:'Instrument Serif';font-style:italic;font-size:27px;line-height:1;}
+  .word .s{background:linear-gradient(90deg,var(--violet),var(--violet-soft));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;}
+  .stage[data-theme="canvas"] .word{color:var(--ink);} .stage[data-theme="dark"] .word,.stage[data-theme="gradient"] .word{color:var(--canvas);}
+  .eyebrow{font-family:'Geist Mono';font-weight:500;font-size:12px;letter-spacing:0.22em;text-transform:uppercase;display:flex;align-items:center;gap:10px;}
+  .stage[data-theme="canvas"] .eyebrow{color:var(--graphite);} .stage[data-theme="dark"] .eyebrow,.stage[data-theme="gradient"] .eyebrow{color:var(--graphite-soft);}
+  .eyebrow .d{width:7px;height:7px;border-radius:50%;background:var(--lime);box-shadow:0 0 8px var(--lime);}
+  .stamp{font-family:'Geist Mono';font-weight:400;font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:var(--graphite);}
+  .serif{font-family:'Instrument Serif';font-weight:400;line-height:1.02;letter-spacing:-0.025em;}
+  .cta{display:inline-flex;align-items:center;gap:11px;font-family:'Geist';font-weight:600;font-size:18px;letter-spacing:0.02em;padding:20px 34px;border-radius:44px;}
+  .stage[data-theme="dark"] .cta,.stage[data-theme="gradient"] .cta{background:var(--lime);color:var(--ink);box-shadow:0 14px 34px rgba(212,255,79,0.22);}
+  .stage[data-theme="canvas"] .cta{background:var(--ink);color:var(--canvas);box-shadow:0 14px 30px rgba(11,16,32,0.2);}
+  .stage[data-theme="canvas"] .cta .a{color:var(--lime);}
+  .chip{display:inline-flex;align-items:center;gap:9px;font-family:'Geist Mono';font-weight:500;font-size:12px;letter-spacing:0.14em;text-transform:uppercase;padding:9px 16px;border-radius:999px;border:1px solid rgba(245,244,240,0.2);color:var(--canvas);}
+  .stage[data-theme="canvas"] .chip{border-color:rgba(11,16,32,0.18);color:var(--ink);}
+  .header{position:absolute;top:70px;left:80px;right:80px;display:flex;justify-content:space-between;align-items:center;z-index:6;}
+  .footer{position:absolute;bottom:70px;left:80px;right:80px;display:flex;justify-content:space-between;align-items:center;z-index:6;}
+  .live{display:flex;align-items:center;gap:9px;font-family:'Geist Mono';font-weight:400;font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:var(--graphite);}
+  .live .d{width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 8px var(--lime);}
+  .browser{border-radius:14px;overflow:hidden;border:1px solid rgba(245,244,240,0.13);background:#0e0e14;box-shadow:0 44px 90px rgba(0,0,0,0.5),0 18px 44px rgba(108,92,231,0.3);}
+  .stage[data-theme="canvas"] .browser{box-shadow:0 44px 90px rgba(11,16,32,0.22),0 16px 34px rgba(108,92,231,0.16);border-color:rgba(11,16,32,0.1);}
+  .browser .bar{height:38px;display:flex;align-items:center;gap:8px;padding:0 15px;background:#191922;}
+  .browser .bar .b{width:10px;height:10px;border-radius:50%;} .b1{background:#ff5f57;}.b2{background:#febc2e;}.b3{background:#28c840;}
+  .browser .bar .u{margin-left:12px;font-family:'Geist Mono';font-size:10.5px;color:#8B95A8;background:rgba(255,255,255,0.06);padding:5px 12px;border-radius:6px;}
+  .browser img{display:block;width:100%;}
+  .phone{border-radius:34px;background:#0d0d12;padding:9px;border:1px solid rgba(245,244,240,0.12);box-shadow:0 34px 64px rgba(0,0,0,0.5),0 14px 30px rgba(108,92,231,0.36);position:relative;}
+  .stage[data-theme="canvas"] .phone{box-shadow:0 34px 64px rgba(11,16,32,0.26),0 14px 26px rgba(108,92,231,0.18);}
+  .phone .ps{border-radius:26px;overflow:hidden;background:#0e0e14;position:relative;} .phone .ps img{display:block;width:100%;}
+  .phone .isl{position:absolute;top:11px;left:50%;transform:translateX(-50%);width:60px;height:15px;background:#000;border-radius:10px;z-index:2;}
+  #root{position:absolute;inset:0;}
+</style>
+</head>
+<body>
+  <div class="stage" id="stage"><div id="root"></div></div>
+  <script>
+    const P=new URLSearchParams(location.search);const id=P.get('ad')||'N1';
+    const browser=(cafe,w,url)=>`<div class="browser" style="width:${w}px;"><div class="bar"><span class="b b1"></span><span class="b b2"></span><span class="b b3"></span><span class="u">zelexto.studio/${url||cafe}</span></div><img src="shots/${cafe}/desktop-hero.png"></div>`;
+    const phone=(cafe,w)=>`<div class="phone" style="width:${w}px;"><div class="ps"><div class="isl"></div><img src="shots/${cafe}/mobile-hero.png"></div></div>`;
+    const CAFES={noir:'dark',analog:'dark',smash:'dark',neon:'gradient',bloom:'canvas',linen:'canvas',garden:'canvas',hearth:'canvas',solene:'canvas'};
+    const wm=`<div class="word">zelexto<span class="s">.studio</span></div>`;
+    const rail=(cat)=>`<div class="header"><div class="eyebrow"><span class="d"></span>${cat}</div><div class="stamp">CAFÉ WEBSITES</div></div>`;
+    const foot=()=>`<div class="footer">${wm}<div class="live"><span class="d"></span>NOW BOOKING · 09°56′N</div></div>`;
+    const glows=`<div class="glow" style="top:-220px;right:-200px;"></div><div class="glow" style="bottom:-280px;left:-220px;"></div>`;
+    const ctaEl=(a)=>`<span class="cta">${a.cta} <span class="a">→</span></span>`;
+
+    // LAYOUTS -------------------------------------------------------------
+    function split(a){
+      return `${glows}${rail(a.cat)}
+        <div style="position:absolute;top:0;bottom:0;left:80px;width:430px;display:flex;flex-direction:column;justify-content:center;">
+          <div class="serif t-primary" style="font-size:${a.hs||56}px;">${a.head}</div>
+          ${a.sub?`<div class="t-mute" style="font-family:Geist;font-size:20px;line-height:1.45;margin-top:22px;">${a.sub}</div>`:''}
+          ${a.chip?`<div style="margin-top:26px;"><span class="chip">${a.chip}</span></div>`:''}
+          <div style="margin-top:38px;">${ctaEl(a)}</div>
+        </div>
+        <div style="position:absolute;top:50%;right:-150px;transform:translateY(-50%) rotate(-4deg);">${browser(a.cafe,640,a.url)}</div>
+        ${foot()}`;
+    }
+    function overlay(a){
+      return `<div style="position:absolute;inset:0;"><img src="shots/${a.cafe}/desktop-hero.png" style="width:100%;height:100%;object-fit:cover;object-position:top center;filter:blur(4px) brightness(0.6) saturate(1.05);transform:scale(1.06);"></div>
+        <div style="position:absolute;inset:0;background:linear-gradient(to bottom,rgba(6,9,26,0.9) 0%,rgba(6,9,26,0.66) 34%,rgba(6,9,26,0.72) 56%,rgba(6,9,26,0.9) 76%,rgba(6,9,26,0.99) 100%);"></div>
+        <div class="header"><div class="word" style="color:var(--canvas);">zelexto<span class="s">.studio</span></div><div class="eyebrow" style="color:rgba(245,244,240,0.75);"><span class="d"></span>${a.cat}</div></div>
+        <div style="position:absolute;left:80px;right:120px;bottom:150px;">
+          <div class="serif" style="color:var(--canvas);font-size:${a.hs||62}px;">${a.head}</div>
+          <div style="margin-top:34px;"><span class="cta" style="background:var(--lime);color:var(--ink);">${a.cta} <span>→</span></span></div>
+        </div>
+        <div style="position:absolute;bottom:74px;right:80px;" class="live"><span class="d"></span>NOW BOOKING</div>`;
+    }
+    function bigtype(a){
+      return `${glows}${rail(a.cat)}
+        <div style="position:absolute;top:0;bottom:0;left:80px;width:840px;display:flex;flex-direction:column;justify-content:center;">
+          <div class="serif t-primary" style="font-size:${a.hs||84}px;">${a.head}</div>
+          ${a.sub?`<div class="t-mute" style="font-family:Geist;font-size:22px;margin-top:24px;max-width:640px;">${a.sub}</div>`:''}
+          <div style="margin-top:44px;">${ctaEl(a)}</div>
+        </div>
+        <div style="position:absolute;bottom:120px;right:-40px;transform:rotate(-7deg);opacity:0.96;">${browser(a.cafe,300,a.url)}</div>
+        ${foot()}`;
+    }
+    function duo(a){
+      return `${glows}${rail(a.cat)}
+        <div style="position:absolute;top:150px;left:80px;width:920px;"><div class="serif t-primary" style="font-size:${a.hs||62}px;">${a.head}</div>${a.sub?`<div class="t-mute" style="font-family:Geist;font-size:21px;margin-top:18px;">${a.sub}</div>`:''}</div>
+        <div style="position:absolute;top:520px;left:0;right:0;height:470px;">
+          <div style="position:absolute;top:20px;right:120px;transform:rotate(4deg);">${browser(a.cafe,600,a.url)}</div>
+          <div style="position:absolute;bottom:-20px;left:150px;transform:rotate(-6deg);z-index:2;">${phone(a.cafe,230)}</div>
+        </div>
+        <div style="position:absolute;bottom:150px;left:0;right:0;text-align:center;">${ctaEl(a)}</div>
+        ${foot()}`;
+    }
+    function quote(a){
+      return `${glows}${rail(a.cat)}
+        <div style="position:absolute;top:0;bottom:0;left:80px;right:80px;display:flex;flex-direction:column;justify-content:center;">
+          <div style="font-family:Instrument Serif;font-size:180px;line-height:0.4;color:var(--violet-soft);opacity:0.9;">“</div>
+          <div class="serif t-primary" style="font-size:${a.hs||64}px;margin-top:30px;">${a.head}</div>
+          ${a.sub?`<div class="t-mute" style="font-family:Geist;font-size:22px;margin-top:26px;max-width:680px;">${a.sub}</div>`:''}
+          <div style="margin-top:44px;">${ctaEl(a)}</div>
+        </div>
+        ${foot()}`;
+    }
+    function steps(a){
+      const st=[['01','Talk','You tell us about your café'],['02','Design','We craft the look'],['03','Build','We ship it clean & fast'],['04','Launch','You go live in ~7 days']];
+      return `${glows}${rail(a.cat)}
+        <div style="position:absolute;top:150px;left:80px;width:920px;"><div class="serif t-primary" style="font-size:66px;">${a.head}</div></div>
+        <div style="position:absolute;top:470px;left:80px;right:80px;display:grid;gap:18px;">
+          ${st.map(x=>`<div style="display:flex;align-items:baseline;gap:26px;padding:22px 0;border-bottom:1px solid ${CAFES[a.cafe]==='canvas'?'rgba(11,16,32,0.12)':'rgba(245,244,240,0.12)'};"><div class="serif" style="font-size:40px;color:var(--violet-soft);flex:none;width:70px;">${x[0]}</div><div class="t-primary" style="font-size:32px;font-weight:700;flex:none;width:230px;font-family:Geist;">${x[1]}</div><div class="t-mute" style="font-size:22px;">${x[2]}</div></div>`).join('')}
+        </div>
+        <div style="position:absolute;bottom:150px;left:80px;">${ctaEl(a)}</div>
+        ${foot()}`;
+    }
+    function portfolio(a){
+      const c=a.cafes||['linen','hearth','solene'];
+      return `${glows}${rail(a.cat)}
+        <div style="position:absolute;top:150px;left:80px;right:80px;text-align:center;"><div class="serif t-primary" style="font-size:${a.hs||70}px;">${a.head}</div></div>
+        <div style="position:absolute;top:470px;left:0;right:0;height:640px;">
+          <div style="position:absolute;top:70px;left:130px;width:540px;transform:rotate(-5deg);z-index:1;">${browser(c[0],540)}</div>
+          <div style="position:absolute;top:20px;left:360px;width:600px;transform:rotate(3deg);z-index:2;">${browser(c[1],600)}</div>
+          <div style="position:absolute;top:250px;left:250px;width:560px;transform:rotate(-1deg);z-index:3;">${browser(c[2],560)}</div>
+        </div>
+        <div style="position:absolute;bottom:150px;left:0;right:0;text-align:center;">${ctaEl(a)}</div>
+        ${foot()}`;
+    }
+
+    // AD DEFS (30) --------------------------------------------------------
+    const A={
+      // PROBLEM
+      N1:{t:'overlay',cat:'PROBLEM',cafe:'noir',head:'You’re losing customers.<br>Here’s <span class="em">why</span>.',cta:'Show me'},
+      N2:{t:'overlay',cat:'PROBLEM',cafe:'analog',head:'Can’t find you online?<br>They’ll find someone <span class="em">else</span>.',cta:'Be findable'},
+      N3:{t:'split',cat:'PROBLEM',cafe:'smash',head:'Instagram isn’t built<br>to <span class="em">sell</span> your café.',sub:'It’s a highlight reel — not a storefront that takes orders.',cta:'Get a real storefront'},
+      N4:{t:'split',cat:'PROBLEM',cafe:'hearth',head:'First impressions<br>happen <span class="em">online</span> now.',sub:'By the time they walk in, they’ve already decided.',cta:'Make it count'},
+      N5:{t:'quote',cat:'PROBLEM',cafe:'bloom',theme:'canvas',head:'Customers shouldn’t need <span class="em">detective skills</span> to find your menu.',cta:'Make it easy'},
+      N6:{t:'quote',cat:'PROBLEM',cafe:'noir',head:'A DM is not a <span class="em">storefront</span>.',sub:'Give customers somewhere real to land, browse and book.',cta:'Build your storefront'},
+      N7:{t:'split',cat:'PROBLEM',cafe:'solene',head:'Your coffee is premium.<br>Your website should <span class="em">match</span>.',cta:'Level it up'},
+      N8:{t:'overlay',cat:'PROBLEM',cafe:'garden',head:'The reason customers scroll<br>past your café? <span class="em">This</span>.',cta:'Fix the first look'},
+      N9:{t:'bigtype',cat:'PROBLEM',cafe:'neon',head:'Every team needs a captain.<br>Every business needs a <span class="em">website</span>. 🏏',cta:'Pick your captain'},
+      N10:{t:'bigtype',cat:'PROBLEM',cafe:'noir',head:'Your website doesn’t take<br><span class="em">weekends</span> off.',cta:'Always on'},
+      N11:{t:'bigtype',cat:'PROBLEM',cafe:'analog',head:'New week.<br>New <span class="em">customers</span>.',cta:'Start this week'},
+      N12:{t:'bigtype',cat:'PROBLEM',cafe:'smash',head:'AI can write the copy.<br>Customers still need<br>somewhere to <span class="em">buy</span>.',cta:'Give them one'},
+      // SOLUTION
+      N13:{t:'split',cat:'SOLUTION',cafe:'linen',head:'One link.<br>Your whole <span class="em">menu</span>.',sub:'Menu, gallery, location & bookings — all in one place.',cta:'See how'},
+      N14:{t:'overlay',cat:'SOLUTION',cafe:'analog',head:'From a screenshot menu<br>to a <span class="em">real</span> website.',cta:'Upgrade yours'},
+      N15:{t:'duo',cat:'SOLUTION',cafe:'noir',head:'Your café, on every <span class="em">screen</span>.',sub:'Flawless on phone, tablet and desktop.',cta:'See our work'},
+      N16:{t:'duo',cat:'SOLUTION',cafe:'bloom',head:'Mobile-first —<br>because your customers <span class="em">are</span>.',cta:'Go mobile-first'},
+      N17:{t:'split',cat:'SOLUTION',cafe:'hearth',head:'Built to <span class="em">convert</span> —<br>not just look pretty.',sub:'Clear menu, clear CTA, clear path to a booking.',cta:'Convert more'},
+      N18:{t:'bigtype',cat:'SOLUTION',cafe:'noir',head:'Less noise.<br>More <span class="em">bookings</span>.',cta:'See our work'},
+      N19:{t:'split',cat:'SOLUTION',cafe:'solene',head:'We handle the website.<br>You handle the <span class="em">coffee</span>.',cta:'Hand it over'},
+      N20:{t:'split',cat:'SOLUTION',cafe:'neon',head:'Idea Monday.<br><span class="em">Online</span> by next week.',chip:'~7-day delivery',cta:'Start now'},
+      N21:{t:'split',cat:'SOLUTION',cafe:'garden',head:'Design that doesn’t just<br>look good — it <span class="em">ships</span>.',cta:'Let’s build it'},
+      // OFFER
+      N22:{t:'bigtype',cat:'OFFER',cafe:'bloom',head:'Free homepage concept<br>for <span class="em">5</span> cafés this month.',sub:'See your café online before you commit a rupee.',cta:'Claim yours'},
+      N23:{t:'overlay',cat:'OFFER',cafe:'neon',head:'Launch price.<br><span class="em">One</span> week only.',cta:'Claim the offer'},
+      N24:{t:'split',cat:'OFFER',cafe:'garden',head:'Websites from <span class="em">₹14,999</span>.',sub:'Custom design · milestone payments · live in ~7 days.',cta:'Book a Free Consultation'},
+      N25:{t:'split',cat:'OFFER',cafe:'hearth',head:'Book a free call.<br>Leave with a <span class="em">plan</span>.',sub:'No obligation. Just clarity on what your café needs.',cta:'Book a Free Consultation'},
+      N26:{t:'bigtype',cat:'OFFER',cafe:'linen',theme:'canvas',head:'This month: <span class="em">5</span> seats.<br>Then we’re full.',cta:'Grab a seat'},
+      N27:{t:'split',cat:'OFFER',cafe:'analog',head:'Your first website,<br><span class="em">done right</span>.',sub:'Premium design, senior hands, no templates.',cta:'Start yours'},
+      // TRUST
+      N28:{t:'steps',cat:'TRUST',cafe:'noir',head:'How we <span class="em">work</span>.',cta:'Start the process'},
+      N29:{t:'portfolio',cat:'TRUST',cafe:'linen',cafes:['linen','hearth','solene'],head:'Real cafés. Real <span class="em">websites</span>.',cta:'See our work'},
+      N30:{t:'split',cat:'TRUST',cafe:'bloom',head:'Senior design.<br>Direct talk.<br><span class="em">Zero</span> fluff.',sub:'The people who design it are the people you talk to.',cta:'Meet the studio'},
+    };
+    const a=A[id];const theme=a.theme||CAFES[a.cafe]||'dark';
+    const stage=document.getElementById('stage');stage.dataset.theme=(a.t==='overlay')?'dark':theme;
+    document.getElementById('root').innerHTML={split,overlay,bigtype,duo,quote,steps,portfolio}[a.t](a);
+  </script>
+</body>
+</html>

@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500;600;700;800;900&family=Geist+Mono:wght@400;500;600&display=swap');
+  :root{--ink:#0B1020;--ink-deep:#06091A;--canvas:#F5F4F0;--violet:#6C5CE7;--violet-soft:#8B7BF0;--violet-deep:#4A3DC9;--lime:#D4FF4F;--graphite:#5B6475;--graphite-soft:#8B95A8;--red:#FF5A5F;}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html,body{background:#000;}
+  .stage{position:relative;width:1080px;height:1350px;overflow:hidden;font-family:'Geist',sans-serif;-webkit-font-smoothing:antialiased;}
+  .stage[data-theme="dark"]{background:var(--ink);}
+  .stage[data-theme="canvas"]{background:var(--canvas);}
+  .stage[data-theme="gradient"]{background:radial-gradient(125% 95% at 50% -6%,#4636b0 0%,#241d63 34%,#0e1230 70%,#0B1020 100%);}
+  .stage[data-theme="violet"]{background:linear-gradient(150deg,#7A6BF0 0%,#5A48D6 46%,#3a2f8f 100%);}
+  .grid{position:absolute;inset:0;pointer-events:none;background-size:64px 64px;}
+  .stage[data-theme="dark"] .grid,.stage[data-theme="gradient"] .grid{background-image:linear-gradient(to right,rgba(245,244,240,0.03) 1px,transparent 1px),linear-gradient(to bottom,rgba(245,244,240,0.03) 1px,transparent 1px);}
+  .stage[data-theme="canvas"] .grid{background-image:linear-gradient(to right,rgba(11,16,32,0.035) 1px,transparent 1px),linear-gradient(to bottom,rgba(11,16,32,0.035) 1px,transparent 1px);}
+  .glow{position:absolute;width:820px;height:820px;border-radius:50%;filter:blur(34px);pointer-events:none;background:radial-gradient(circle,rgba(108,92,231,0.28),rgba(108,92,231,0) 66%);}
+  .t-primary{color:var(--canvas);} .stage[data-theme="canvas"] .t-primary{color:var(--ink);}
+  .t-mute{color:var(--graphite-soft);} .stage[data-theme="canvas"] .t-mute{color:var(--graphite);}
+  .stage[data-theme="violet"] .t-primary{color:#fff;} .stage[data-theme="violet"] .t-mute{color:rgba(255,255,255,0.82);}
+  .word{font-family:'Instrument Serif';font-style:italic;font-size:28px;line-height:1;}
+  .word .studio{background:linear-gradient(90deg,var(--violet),var(--violet-soft));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;}
+  .stage[data-theme="canvas"] .word{color:var(--ink);} .stage[data-theme="dark"] .word,.stage[data-theme="gradient"] .word{color:var(--canvas);}
+  .stage[data-theme="violet"] .word{color:#fff;} .stage[data-theme="violet"] .word .studio{-webkit-text-fill-color:#D4FF4F;background:none;}
+  .mono{font-family:'Geist Mono';font-weight:500;letter-spacing:0.2em;text-transform:uppercase;}
+  .serif{font-family:'Instrument Serif';font-weight:400;line-height:1.0;letter-spacing:-0.02em;}
+  .em{font-style:italic;color:var(--violet-soft);} .stage[data-theme="canvas"] .em{color:var(--violet);} .stage[data-theme="violet"] .em{color:var(--lime);}
+  .topbar{position:absolute;top:60px;left:80px;right:80px;display:flex;justify-content:space-between;align-items:center;z-index:8;}
+  .foot{position:absolute;bottom:70px;left:80px;right:80px;display:flex;justify-content:space-between;align-items:center;z-index:8;}
+  .cats{font-family:'Geist Mono';font-weight:500;font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:var(--graphite);}
+  .stage[data-theme="violet"] .cats{color:rgba(255,255,255,0.75);}
+  .chip{font-family:'Geist';font-weight:500;font-size:16px;padding:11px 20px;border-radius:999px;white-space:nowrap;border:1px solid rgba(245,244,240,0.16);color:var(--canvas);}
+  .stage[data-theme="canvas"] .chip{border-color:rgba(11,16,32,0.16);color:var(--ink);}
+  .browser{border-radius:13px;overflow:hidden;border:1px solid rgba(245,244,240,0.14);box-shadow:0 40px 80px rgba(0,0,0,0.5),0 12px 30px rgba(108,92,231,0.3);background:#0e0e14;}
+  .browser .bar{height:30px;display:flex;align-items:center;gap:6px;padding:0 12px;background:#191922;}
+  .browser .bar .b{width:8px;height:8px;border-radius:50%;background:#3a3a45;}
+  .browser img{display:block;width:100%;}
+  #root{position:absolute;inset:0;}
+</style>
+</head>
+<body>
+  <div class="stage" id="stage"><div id="root"></div></div>
+  <script>
+    const P=new URLSearchParams(location.search);const concept=P.get('concept')||'notemplates';
+    const THEME={notemplates:'dark',portfolio:'dark',ai:'gradient',meme2:'dark',cost:'canvas',standards:'canvas',rebrand:'dark',launch:'violet',stack:'dark'};
+    const stage=document.getElementById('stage');stage.dataset.theme=THEME[concept]||'dark';const R=document.getElementById('root');
+    const wm=`<div class="word t-primary">zelexto<span class="studio">.studio</span></div>`;
+    const foot=(right)=>`<div class="foot">${wm}${right||'<div class="cats">WEB · APPS · BRAND · AI</div>'}</div>`;
+    const bcard=(cafe)=>`<div class="browser"><div class="bar"><span class="b"></span><span class="b"></span><span class="b"></span></div><img src="shots/${cafe}/desktop-hero.png"></div>`;
+
+    if(concept==='notemplates'){
+      R.innerHTML=`<div class="grid"></div><div class="glow" style="top:-160px;right:-160px;"></div>
+        <div class="topbar"><div class="mono t-mute" style="font-size:12px;">A STUDIO STANCE</div><div class="mono t-mute" style="font-size:11px;">NO. 01</div></div>
+        <div style="position:absolute;top:0;bottom:0;left:80px;right:80px;display:flex;flex-direction:column;justify-content:center;">
+          <div class="serif t-primary" style="font-size:132px;">We don't do<br><span class="em">templates</span>.</div>
+          <div class="t-mute" style="font-family:Geist;font-size:26px;margin-top:28px;max-width:640px;">Every pixel is made for you — never copy-pasted from someone else's brand.</div>
+        </div>
+        ${foot()}`;
+    }
+
+    else if(concept==='portfolio'){
+      R.innerHTML=`<div class="grid"></div><div class="glow" style="bottom:-200px;left:-140px;"></div>
+        <div class="topbar"><div class="mono" style="font-size:12px;color:var(--lime);">✦ SELECTED WORK</div><div class="mono t-mute" style="font-size:11px;">/ RECENT</div></div>
+        <div style="position:absolute;top:150px;left:80px;width:920px;"><div class="serif t-primary" style="font-size:78px;">Recently <span class="em">shipped</span>.</div></div>
+        <div style="position:absolute;top:470px;left:0;right:0;height:640px;">
+          <div style="position:absolute;top:60px;left:120px;width:560px;transform:rotate(-5deg);z-index:1;">${bcard('bloom')}</div>
+          <div style="position:absolute;top:20px;left:360px;width:600px;transform:rotate(3deg);z-index:2;">${bcard('neon')}</div>
+          <div style="position:absolute;top:250px;left:250px;width:560px;transform:rotate(-2deg);z-index:3;">${bcard('noir')}</div>
+        </div>
+        ${foot('<div class="cats">SWIPE TO SEE →</div>')}`;
+    }
+
+    else if(concept==='ai'){
+      R.innerHTML=`<div class="glow" style="top:-140px;left:50%;transform:translateX(-50%);background:radial-gradient(circle,rgba(139,123,240,0.4),transparent 62%);"></div>
+        <div class="topbar"><div class="mono t-mute" style="font-size:12px;">WEB · APPS · BRAND · AI</div><div class="mono t-mute" style="font-size:11px;">◇ 2026</div></div>
+        <div style="position:absolute;top:0;bottom:0;left:80px;right:80px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;">
+          <div class="serif t-primary" style="font-size:104px;">Powered by AI.<br><span class="em">Crafted</span> by humans.</div>
+          <div class="t-mute" style="font-family:Geist;font-size:26px;margin-top:30px;max-width:680px;">We use AI to move fast — and taste to make it worth shipping.</div>
+        </div>
+        <div class="foot" style="justify-content:center;">${wm}</div>`;
+    }
+
+    else if(concept==='meme2'){
+      R.innerHTML=`<div class="grid"></div>
+        <div class="topbar"><div class="mono t-mute" style="font-size:12px;">STUDIO DIARIES</div><div class="mono t-mute" style="font-size:11px;">↺ IYKYK</div></div>
+        <div style="position:absolute;top:0;bottom:0;left:80px;right:80px;display:flex;flex-direction:column;justify-content:center;">
+          <div class="t-mute" style="font-family:Geist;font-size:36px;font-weight:600;">Client:</div>
+          <div class="serif t-primary" style="font-size:96px;margin:14px 0 30px;">"Just make it <span class="em">pop</span>."</div>
+          <div class="t-mute" style="font-family:Geist;font-size:30px;">Us: *quietly adds one lime accent* ✨ … perfect.</div>
+        </div>
+        ${foot('<div class="cats">WE GOT YOU</div>')}`;
+    }
+
+    else if(concept==='cost'){
+      R.innerHTML=`<div class="grid"></div>
+        <div class="topbar"><div class="mono" style="font-size:12px;color:var(--violet);">QUICK TIP · /02</div><div class="mono t-mute" style="font-size:11px;">SAVE FOR LATER</div></div>
+        <div style="position:absolute;top:170px;left:80px;width:920px;"><div class="serif t-primary" style="font-size:72px;">How much does a<br>good website <span class="em">cost</span>?</div></div>
+        <div style="position:absolute;top:470px;left:80px;right:80px;">
+          <div style="background:rgba(11,16,32,0.04);border:1px solid rgba(11,16,32,0.1);border-radius:22px;padding:40px 42px;">
+            <div class="t-primary" style="font-family:Geist;font-size:34px;font-weight:700;line-height:1.3;">Less than the customers a bad one quietly loses you.</div>
+            <div class="t-mute" style="font-family:Geist;font-size:24px;margin-top:20px;">Complete, custom builds start at <b style="color:inherit;">₹14,999</b> — no templates, no surprises.</div>
+          </div>
+        </div>
+        ${foot('<div class="cats">DM FOR A QUOTE →</div>')}`;
+    }
+
+    else if(concept==='standards'){
+      R.innerHTML=`<div class="grid"></div>
+        <div class="topbar"><div class="mono t-mute" style="font-size:12px;">WHO WE ARE</div><div class="mono t-mute" style="font-size:11px;">/ KOCHI</div></div>
+        <div style="position:absolute;top:0;bottom:0;left:80px;right:80px;display:flex;flex-direction:column;justify-content:center;">
+          <div class="serif t-primary" style="font-size:110px;">Small studio.<br><span class="em">Big</span> standards.</div>
+          <div class="t-mute" style="font-family:Geist;font-size:26px;margin-top:28px;max-width:660px;">Senior-level work, direct communication, and zero fluff. The people who design it are the people you talk to.</div>
+        </div>
+        ${foot('<div class="cats">LET’S TALK →</div>')}`;
+    }
+
+    else if(concept==='rebrand'){
+      const t=[['01','It looks older than your product actually is'],['02','You hesitate before sharing the link'],['03','It doesn’t match the prices you charge'],['04','Nothing about it feels like *you*']];
+      R.innerHTML=`<div class="grid"></div>
+        <div class="topbar"><div class="mono" style="font-size:12px;color:var(--lime);">QUICK TIP · /03</div><div class="mono t-mute" style="font-size:11px;">SAVE THIS</div></div>
+        <div style="position:absolute;top:150px;left:80px;width:920px;"><div class="serif t-primary" style="font-size:66px;">4 signs it's time<br>to <span class="em">rebrand</span>.</div></div>
+        <div style="position:absolute;top:460px;left:80px;right:80px;display:grid;gap:16px;">
+          ${t.map(x=>`<div style="display:flex;align-items:center;gap:22px;background:rgba(245,244,240,0.05);border:1px solid rgba(245,244,240,0.12);border-radius:16px;padding:22px 28px;"><div class="serif" style="font-size:40px;color:var(--violet-soft);flex:none;">${x[0]}</div><div class="t-primary" style="font-size:24px;font-weight:600;">${x[1].replace(/\*(.+?)\*/,'<span class="em">$1</span>')}</div></div>`).join('')}
+        </div>
+        ${foot('<div class="cats">SAVE THIS ↗</div>')}`;
+    }
+
+    else if(concept==='launch'){
+      R.innerHTML=`<div class="glow" style="top:-140px;left:50%;transform:translateX(-50%);background:radial-gradient(circle,rgba(255,255,255,0.18),transparent 60%);"></div>
+        <div class="topbar"><div class="mono t-mute" style="font-size:12px;">BEHIND THE STUDIO</div><div class="mono t-mute" style="font-size:11px;">🚀 GO LIVE</div></div>
+        <div style="position:absolute;top:0;bottom:0;left:80px;right:80px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;">
+          <div class="serif t-primary" style="font-size:112px;">Launch day hits<br><span class="em">different</span>. 🚀</div>
+          <div class="t-mute" style="font-family:Geist;font-size:26px;margin-top:28px;max-width:660px;">That moment your brand finally looks the way it always deserved to.</div>
+        </div>
+        <div class="foot" style="justify-content:center;">${wm}</div>`;
+    }
+
+    else if(concept==='stack'){
+      const chips=['Next.js','React','Flutter','Tailwind','AI','Vercel'];
+      R.innerHTML=`<div class="grid"></div><div class="glow" style="bottom:-160px;right:-140px;"></div>
+        <div class="topbar"><div class="mono t-mute" style="font-size:12px;">UNDER THE HOOD</div><div class="mono t-mute" style="font-size:11px;">/ HOW IT'S BUILT</div></div>
+        <div style="position:absolute;top:0;bottom:0;left:80px;right:80px;display:flex;flex-direction:column;justify-content:center;">
+          <div class="serif t-primary" style="font-size:118px;">Fast. Modern.<br><span class="em">Scalable</span>.</div>
+          <div class="t-mute" style="font-family:Geist;font-size:25px;margin:26px 0 34px;max-width:640px;">Built on the same tools the best products in the world run on.</div>
+          <div style="display:flex;flex-wrap:wrap;gap:12px;max-width:820px;">${chips.map(x=>`<span class="chip">${x}</span>`).join('')}</div>
+        </div>
+        ${foot()}`;
+    }
+  </script>
+</body>
+</html>

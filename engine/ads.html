@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600;700;800;900&family=Geist+Mono:wght@400;500&display=swap');
+  :root{--ink:#0B1020;--ink-deep:#06091A;--canvas:#F5F4F0;--violet:#6C5CE7;--violet-soft:#8B7BF0;--violet-deep:#4A3DC9;--lime:#D4FF4F;--graphite:#5B6475;--graphite-soft:#8B95A8;}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html,body{background:#000;}
+  .stage{position:relative;width:1080px;height:1350px;overflow:hidden;font-family:'Geist',sans-serif;-webkit-font-smoothing:antialiased;}
+  .stage[data-theme="dark"]{background:var(--ink);} .stage[data-theme="canvas"]{background:var(--canvas);}
+  .stage[data-theme="gradient"]{background:radial-gradient(125% 95% at 50% -6%,#4636b0 0%,#241d63 34%,#0e1230 70%,#0B1020 100%);}
+  .glow{position:absolute;width:860px;height:860px;border-radius:50%;filter:blur(30px);pointer-events:none;}
+  .stage[data-theme="dark"] .glow{background:radial-gradient(circle,rgba(108,92,231,0.24),rgba(108,92,231,0) 66%);}
+  .stage[data-theme="canvas"] .glow{background:radial-gradient(circle,rgba(108,92,231,0.12),rgba(108,92,231,0) 66%);}
+  .stage[data-theme="gradient"] .glow{background:radial-gradient(circle,rgba(139,123,240,0.30),rgba(108,92,231,0) 70%);}
+  .t-primary{color:var(--canvas);} .stage[data-theme="canvas"] .t-primary{color:var(--ink);}
+  .t-mute{color:var(--graphite-soft);} .stage[data-theme="canvas"] .t-mute{color:var(--graphite);}
+  .em{font-style:italic;color:var(--violet-soft);} .stage[data-theme="canvas"] .em{color:var(--violet);}
+  .word{font-family:'Instrument Serif';font-style:italic;font-size:27px;line-height:1;}
+  .word .s{background:linear-gradient(90deg,var(--violet),var(--violet-soft));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;}
+  .stage[data-theme="canvas"] .word{color:var(--ink);} .stage[data-theme="dark"] .word,.stage[data-theme="gradient"] .word{color:var(--canvas);}
+  .eyebrow{font-family:'Geist Mono';font-weight:500;font-size:12px;letter-spacing:0.22em;text-transform:uppercase;display:flex;align-items:center;gap:10px;}
+  .stage[data-theme="canvas"] .eyebrow{color:var(--graphite);} .stage[data-theme="dark"] .eyebrow,.stage[data-theme="gradient"] .eyebrow{color:var(--graphite-soft);}
+  .eyebrow .d{width:7px;height:7px;border-radius:50%;background:var(--lime);box-shadow:0 0 8px var(--lime);}
+  .stamp{font-family:'Geist Mono';font-weight:400;font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:var(--graphite);}
+  .serif{font-family:'Instrument Serif';font-weight:400;line-height:1.02;letter-spacing:-0.025em;}
+  .cta{display:inline-flex;align-items:center;gap:11px;font-family:'Geist';font-weight:600;font-size:18px;letter-spacing:0.02em;padding:20px 34px;border-radius:44px;}
+  .stage[data-theme="dark"] .cta,.stage[data-theme="gradient"] .cta{background:var(--lime);color:var(--ink);box-shadow:0 14px 34px rgba(212,255,79,0.22);}
+  .stage[data-theme="canvas"] .cta{background:var(--ink);color:var(--canvas);box-shadow:0 14px 30px rgba(11,16,32,0.2);}
+  .stage[data-theme="canvas"] .cta .a{color:var(--lime);}
+  .chip{display:inline-flex;align-items:center;gap:9px;font-family:'Geist Mono';font-weight:500;font-size:12px;letter-spacing:0.14em;text-transform:uppercase;padding:9px 16px;border-radius:999px;border:1px solid rgba(245,244,240,0.2);color:var(--canvas);}
+  .stage[data-theme="canvas"] .chip{border-color:rgba(11,16,32,0.18);color:var(--ink);}
+  .header{position:absolute;top:70px;left:80px;right:80px;display:flex;justify-content:space-between;align-items:center;z-index:6;}
+  .footer{position:absolute;bottom:70px;left:80px;right:80px;display:flex;justify-content:space-between;align-items:center;z-index:6;}
+  .live{display:flex;align-items:center;gap:9px;font-family:'Geist Mono';font-weight:400;font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:var(--graphite);}
+  .live .d{width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 8px var(--lime);}
+  /* devices */
+  .browser{border-radius:14px;overflow:hidden;border:1px solid rgba(245,244,240,0.13);background:#0e0e14;box-shadow:0 44px 90px rgba(0,0,0,0.5),0 18px 44px rgba(108,92,231,0.3);}
+  .stage[data-theme="canvas"] .browser{box-shadow:0 44px 90px rgba(11,16,32,0.22),0 16px 34px rgba(108,92,231,0.16);border-color:rgba(11,16,32,0.1);}
+  .browser .bar{height:38px;display:flex;align-items:center;gap:8px;padding:0 15px;background:#191922;}
+  .browser .bar .b{width:10px;height:10px;border-radius:50%;} .b1{background:#ff5f57;}.b2{background:#febc2e;}.b3{background:#28c840;}
+  .browser .bar .u{margin-left:12px;font-family:'Geist Mono';font-size:10.5px;color:#8B95A8;background:rgba(255,255,255,0.06);padding:5px 12px;border-radius:6px;}
+  .browser img{display:block;width:100%;}
+  .phone{border-radius:34px;background:#0d0d12;padding:9px;border:1px solid rgba(245,244,240,0.12);box-shadow:0 34px 64px rgba(0,0,0,0.5),0 14px 30px rgba(108,92,231,0.36);position:relative;}
+  .stage[data-theme="canvas"] .phone{box-shadow:0 34px 64px rgba(11,16,32,0.26),0 14px 26px rgba(108,92,231,0.18);}
+  .phone .ps{border-radius:26px;overflow:hidden;background:#0e0e14;position:relative;} .phone .ps img{display:block;width:100%;}
+  .phone .isl{position:absolute;top:11px;left:50%;transform:translateX(-50%);width:64px;height:16px;background:#000;border-radius:10px;z-index:2;}
+  /* generic social feed phone */
+  .feed{border-radius:34px;background:#0d0d12;padding:9px;border:1px solid rgba(245,244,240,0.12);box-shadow:0 34px 64px rgba(0,0,0,0.5),0 14px 30px rgba(0,0,0,0.4);}
+  .feed .fs{border-radius:26px;overflow:hidden;background:#fff;width:236px;}
+  .feed .fh{padding:16px 14px 10px;display:flex;align-items:center;gap:12px;}
+  .feed .fh .av{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,#f5a34f,#e2603b);flex:none;}
+  .feed .fh .nm{font-family:'Geist';font-weight:700;font-size:14px;color:#0B1020;}
+  .feed .fh .st{font-family:'Geist';font-size:11px;color:#8B95A8;}
+  .feed .fg{display:grid;grid-template-columns:1fr 1fr 1fr;gap:3px;}
+  .feed .fg div{aspect-ratio:1;}
+  #root{position:absolute;inset:0;}
+</style>
+</head>
+<body>
+  <div class="stage" id="stage"><div id="root"></div></div>
+  <script>
+    const P=new URLSearchParams(location.search);const id=P.get('ad')||'instagram-isnt';
+    // device builders
+    const browser=(cafe,w,url)=>`<div class="browser" style="width:${w}px;"><div class="bar"><span class="b b1"></span><span class="b b2"></span><span class="b b3"></span><span class="u">zelexto.studio/${url||cafe}</span></div><img src="shots/${cafe}/desktop-hero.png"></div>`;
+    const phone=(cafe,w)=>`<div class="phone" style="width:${w}px;"><div class="ps"><div class="isl"></div><img src="shots/${cafe}/mobile-hero.png"></div></div>`;
+    const feedphone=(w)=>{const tiles=['#e8c39a','#c98b5a','#7a5b46','#d9a06a','#8a6b52','#e2b07f','#b07b52','#caa079','#9c7350'];
+      return `<div class="feed" style="width:${w+18}px;"><div class="fs" style="width:${w}px;"><div class="fh"><div class="av"></div><div><div class="nm">@yourcafe</div><div class="st">128 posts · just vibes</div></div></div><div class="fg">${tiles.map(c=>`<div style="background:${c};"></div>`).join('')}</div></div></div>`;};
+
+    const CAFES={noir:'dark',analog:'dark',smash:'dark',neon:'gradient',bloom:'canvas',linen:'canvas',garden:'canvas',hearth:'canvas',solene:'canvas'};
+
+    const wm=`<div class="word">zelexto<span class="s">.studio</span></div>`;
+    const rail=(cat,stamp)=>`<div class="header"><div class="eyebrow"><span class="d"></span>${cat}</div><div class="stamp">${stamp||'CAFÉ WEBSITES'}</div></div>`;
+    const foot=(right)=>`<div class="footer">${wm}${right||'<div class="live"><span class="d"></span>NOW BOOKING · 09°56′N</div>'}</div>`;
+    const glows=`<div class="glow" style="top:-220px;right:-200px;"></div><div class="glow" style="bottom:-280px;left:-220px;"></div>`;
+
+    // archetype renderers ------------------------------------------------
+    function hero(a){ // centered headline + one mockup + cta
+      const dev = a.dev==='phone'? phone(a.cafe,300) : browser(a.cafe,700,a.url);
+      return `${glows}${rail(a.cat,a.stamp)}
+        <div style="position:absolute;top:150px;left:80px;right:80px;text-align:center;"><div class="serif t-primary" style="font-size:${a.hs||70}px;">${a.head}</div>${a.sub?`<div class="t-mute" style="font-family:Geist;font-size:22px;margin-top:22px;max-width:720px;margin-left:auto;margin-right:auto;">${a.sub}</div>`:''}</div>
+        <div style="position:absolute;top:${a.mt||580}px;left:0;right:0;display:flex;justify-content:center;transform:rotate(${a.tilt||-3}deg);">${dev}</div>
+        ${a.chip?`<div style="position:absolute;bottom:250px;left:0;right:0;text-align:center;"><span class="chip">${a.chip}</span></div>`:''}
+        <div style="position:absolute;bottom:${a.chip?'150':'150'}px;left:0;right:0;text-align:center;"><span class="cta">${a.cta} <span class="a">→</span></span></div>
+        ${foot()}`;
+    }
+    function compare(a){ // feed vs site
+      return `${glows}${rail(a.cat,a.stamp)}
+        <div style="position:absolute;top:150px;left:80px;right:80px;text-align:center;"><div class="serif t-primary" style="font-size:${a.hs||66}px;">${a.head}</div></div>
+        <div style="position:absolute;top:560px;left:0;right:0;display:flex;align-items:center;justify-content:center;gap:34px;">
+          <div style="transform:rotate(-6deg);position:relative;">${feedphone(210)}<div style="position:absolute;top:-30px;left:50%;transform:translateX(-50%);" class="stamp">${a.leftLabel||'JUST POSTS'}</div></div>
+          <div style="font-size:40px;color:var(--violet-soft);">→</div>
+          <div style="transform:rotate(4deg);position:relative;">${browser(a.cafe,420,a.url)}<div style="position:absolute;top:-30px;left:50%;transform:translateX(-50%);" class="eyebrow" style2=""><span class="d"></span>${a.rightLabel||'A REAL WEBSITE'}</div></div>
+        </div>
+        <div style="position:absolute;bottom:150px;left:0;right:0;text-align:center;"><span class="cta">${a.cta} <span class="a">→</span></span></div>
+        ${foot()}`;
+    }
+    function search(a){
+      return `${glows}${rail(a.cat,a.stamp)}
+        <div style="position:absolute;top:150px;left:80px;right:80px;text-align:center;"><div class="serif t-primary" style="font-size:${a.hs||64}px;">${a.head}</div></div>
+        <div style="position:absolute;top:520px;left:120px;right:120px;">
+          <div style="display:flex;align-items:center;gap:14px;background:${CAFES[a.cafe]==='canvas'?'#fff':'rgba(255,255,255,0.08)'};border:1px solid ${CAFES[a.cafe]==='canvas'?'rgba(11,16,32,0.12)':'rgba(245,244,240,0.16)'};border-radius:999px;padding:20px 28px;"><span style="font-size:22px;">🔍</span><span class="t-primary" style="font-size:22px;font-weight:500;">your café near me</span></div>
+          <div style="margin-top:30px;background:${CAFES[a.cafe]==='canvas'?'#fff':'rgba(255,255,255,0.05)'};border:1px solid ${CAFES[a.cafe]==='canvas'?'rgba(11,16,32,0.1)':'rgba(245,244,240,0.13)'};border-radius:20px;padding:34px 34px;box-shadow:0 30px 60px rgba(0,0,0,0.28);">
+            <div class="t-primary" style="font-size:28px;font-weight:700;">Your Café</div>
+            <div class="t-mute" style="font-size:19px;margin-top:8px;">★★★☆☆ · a few old photos · <span style="color:#F5566B;font-weight:600;">no website</span> · hours unknown</div>
+            <div style="margin-top:18px;height:1px;background:${CAFES[a.cafe]==='canvas'?'rgba(11,16,32,0.08)':'rgba(245,244,240,0.1)'};"></div>
+            <div class="t-mute" style="font-size:18px;margin-top:18px;">“…can’t find the menu. Are they even open?” — a customer, probably</div>
+          </div>
+        </div>
+        <div style="position:absolute;bottom:150px;left:0;right:0;text-align:center;"><span class="cta">${a.cta} <span class="a">→</span></span></div>
+        ${foot()}`;
+    }
+    function portfolio(a){
+      return `${glows}${rail(a.cat,a.stamp)}
+        <div style="position:absolute;top:150px;left:80px;right:80px;text-align:center;"><div class="serif t-primary" style="font-size:${a.hs||70}px;">${a.head}</div></div>
+        <div style="position:absolute;top:470px;left:0;right:0;height:640px;">
+          <div style="position:absolute;top:70px;left:130px;width:540px;transform:rotate(-5deg);z-index:1;">${browser('bloom',540,'bloom')}</div>
+          <div style="position:absolute;top:20px;left:360px;width:600px;transform:rotate(3deg);z-index:2;">${browser('neon',600,'neon')}</div>
+          <div style="position:absolute;top:250px;left:250px;width:560px;transform:rotate(-1deg);z-index:3;">${browser('noir',560,'noir')}</div>
+        </div>
+        <div style="position:absolute;bottom:150px;left:0;right:0;text-align:center;"><span class="cta">${a.cta} <span class="a">→</span></span></div>
+        ${foot()}`;
+    }
+    function statement(a){ // big text/number, minimal
+      return `${glows}${rail(a.cat,a.stamp)}
+        <div style="position:absolute;top:0;bottom:0;left:80px;right:80px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;">
+          ${a.big?`<div style="font-family:Geist;font-weight:900;font-size:${a.bigSize||320}px;line-height:0.86;color:var(--lime);text-shadow:0 20px 70px rgba(212,255,79,0.22);margin-bottom:6px;">${a.big}</div>`:''}
+          <div class="serif t-primary" style="font-size:${a.hs||72}px;">${a.head}</div>
+          ${a.sub?`<div class="t-mute" style="font-family:Geist;font-size:24px;margin-top:24px;max-width:720px;">${a.sub}</div>`:''}
+          <div style="margin-top:52px;"><span class="cta">${a.cta} <span class="a">→</span></span></div>
+        </div>
+        ${foot()}`;
+    }
+    function pricehero(a){
+      return `${glows}${rail(a.cat,a.stamp)}
+        <div style="position:absolute;top:150px;left:80px;right:80px;text-align:center;">
+          <div class="eyebrow" style="justify-content:center;margin-bottom:16px;color:var(--lime);"><span class="d"></span>${a.kicker||'LAUNCH OFFER'}</div>
+          <div class="serif t-primary" style="font-size:44px;">${a.head}</div>
+          <div style="font-family:Geist;font-weight:900;font-size:170px;line-height:0.95;color:var(--lime);text-shadow:0 20px 60px rgba(212,255,79,0.22);margin-top:6px;">${a.price}</div>
+          <div class="t-mute" style="font-family:Geist;font-size:22px;margin-top:4px;">${a.sub||''}</div>
+        </div>
+        <div style="position:absolute;top:720px;left:0;right:0;display:flex;justify-content:center;transform:rotate(-3deg);">${browser(a.cafe,470,a.url)}</div>
+        <div style="position:absolute;bottom:140px;left:0;right:0;text-align:center;"><span class="cta">${a.cta} <span class="a">→</span></span></div>
+        ${foot()}`;
+    }
+
+    // AD DEFINITIONS -----------------------------------------------------
+    const A={
+      // ---- CORE 10 ----
+      'instagram-isnt':{t:'compare',cat:'PROBLEM',cafe:'noir',head:'Your café deserves more than<br>just <span class="em">Instagram</span>.',cta:'Book a Free Consultation'},
+      'google-search':{t:'search',cat:'PROBLEM',cafe:'bloom',theme:'canvas',head:'Your customers Google you.<br>What do they <span class="em">find</span>?',cta:'Let’s fix that'},
+      'before-after':{t:'compare',cat:'SOLUTION',cafe:'analog',head:'From a feed to a real <span class="em">home</span>.',leftLabel:'BEFORE',rightLabel:'AFTER',cta:'See the difference'},
+      'portfolio':{t:'portfolio',cat:'TRUST',cafe:'noir',head:'Built for modern <span class="em">cafés</span>.',cta:'See our work'},
+      'launch-offer':{t:'pricehero',cat:'OFFER',cafe:'neon',kicker:'LAUNCHING · 2026',head:'Premium café websites.',price:'₹14,999',sub:'Custom design · live in 7 days · from',cta:'Claim the launch offer'},
+      'only-5':{t:'statement',cat:'OFFER',theme:'canvas',big:'5',bigSize:360,head:'café website slots.<br>This month. That’s it.',cta:'Claim a spot'},
+      'free-consult':{t:'hero',cat:'OFFER',cafe:'hearth',head:'Let’s talk about your<br>website. It’s <span class="em">free</span>.',cta:'Book a Free Consultation',tilt:-3},
+      'free-audit':{t:'statement',cat:'OFFER',theme:'dark',big:'10',bigSize:340,head:'free website audits<br>for local businesses.',sub:'No strings. We’ll show you exactly what’s costing you customers.',cta:'Claim your audit'},
+      'speed':{t:'hero',cat:'SOLUTION',cafe:'solene',head:'Your café website.<br>Live in <span class="em">7 days</span>.',chip:'From ₹14,999 · milestone payments',cta:'Start now'},
+      'premium-price':{t:'pricehero',cat:'OFFER',cafe:'garden',kicker:'ONE FLAT PRICE',head:'A complete, custom café website.',price:'₹14,999',sub:'5 pages · mobile-ready · menu, gallery, contact',cta:'Book a Free Consultation'},
+
+      // ---- VARIATIONS 10 ----
+      'link-in-bio':{t:'hero',cat:'PROBLEM',cafe:'smash',head:'Your café deserves more than<br>a “<span class="em">link in bio</span>”.',cta:'Book a Free Consultation',tilt:-4},
+      'send-menu':{t:'statement',cat:'PROBLEM',theme:'canvas',head:'“Send menu.”<br>*sends 43 WhatsApp photos*',sub:'There’s a better way. One link — your whole menu.',cta:'Get a real menu page'},
+      '2013':{t:'hero',cat:'PROBLEM',cafe:'linen',theme:'canvas',head:'Your website shouldn’t look<br>like it’s from <span class="em">2013</span>.',cta:'Get a 2026 upgrade'},
+      'open':{t:'hero',cat:'PROBLEM',cafe:'hearth',head:'Your café is open.<br>Is your <span class="em">website</span>?',cta:'Book a Free Consultation',tilt:-3},
+      'football-mvp':{t:'statement',cat:'PROBLEM',theme:'dark',head:'Your website:<br>the <span class="em">MVP</span> of your business.',sub:'It plays every match — even when you’re off the pitch.',cta:'Build your starting XI'},
+      'football-score':{t:'statement',cat:'PROBLEM',theme:'gradient',head:'Don’t let competitors<br><span class="em">score</span> first.',sub:'They’re already online. Be easier to find.',cta:'Get on the board'},
+      'apple-minimal':{t:'hero',cat:'SOLUTION',cafe:'noir',head:'Websites, <span class="em">crafted</span>.',cta:'See our work',tilt:-2,hs:88,mt:600},
+      'rainy':{t:'hero',cat:'PROBLEM',cafe:'garden',theme:'canvas',head:'Even when your shop is closed,<br>your website stays <span class="em">open</span>.',cta:'Book a Free Consultation'},
+      'fear':{t:'statement',cat:'PROBLEM',theme:'dark',head:'Your competitors are easier<br>to <span class="em">find</span> than you.',sub:'The fix takes about 7 days.',cta:'Change that'},
+      'aspiration':{t:'hero',cat:'SOLUTION',cafe:'solene',theme:'canvas',head:'Imagine your café as a<br><span class="em">premium</span> brand.',cta:'Let’s build it'},
+    };
+
+    const a=A[id];const theme=a.theme||CAFES[a.cafe]||'dark';
+    const stage=document.getElementById('stage');stage.dataset.theme=theme;
+    const R={hero,compare,search,portfolio,statement,pricehero}[a.t];
+    document.getElementById('root').innerHTML=R(a);
+  </script>
+</body>
+</html>

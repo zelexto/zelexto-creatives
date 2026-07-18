@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500;600;700;800;900&family=Geist+Mono:wght@400;500&display=swap');
+  :root{
+    --ink:#0B1020; --ink-deep:#06091A; --canvas:#F5F4F0;
+    --violet:#6C5CE7; --violet-soft:#8B7BF0; --violet-deep:#4A3DC9;
+    --lime:#D4FF4F; --graphite:#5B6475; --graphite-soft:#8B95A8;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html,body{background:#000;}
+  .stage{position:relative;width:1080px;height:1350px;overflow:hidden;font-family:'Geist',sans-serif;-webkit-font-smoothing:antialiased;}
+  .stage[data-theme="dark"]{background:var(--ink);}
+  .stage[data-theme="canvas"]{background:var(--canvas);}
+  .stage[data-theme="gradient"]{background:radial-gradient(125% 95% at 50% -6%, #4636b0 0%, #241d63 34%, #0e1230 70%, #0B1020 100%);}
+
+  /* grid paper texture */
+  .grid{position:absolute;inset:0;pointer-events:none;background-size:64px 64px;}
+  .stage[data-theme="dark"] .grid,.stage[data-theme="gradient"] .grid{background-image:linear-gradient(to right,rgba(245,244,240,0.035) 1px,transparent 1px),linear-gradient(to bottom,rgba(245,244,240,0.035) 1px,transparent 1px);}
+  .stage[data-theme="canvas"] .grid{background-image:linear-gradient(to right,rgba(11,16,32,0.04) 1px,transparent 1px),linear-gradient(to bottom,rgba(11,16,32,0.04) 1px,transparent 1px);}
+  .glow{position:absolute;width:820px;height:820px;border-radius:50%;top:220px;right:-220px;filter:blur(30px);pointer-events:none;}
+  .stage[data-theme="dark"] .glow{background:radial-gradient(circle,rgba(108,92,231,0.28),rgba(108,92,231,0) 66%);}
+  .stage[data-theme="canvas"] .glow{background:radial-gradient(circle,rgba(108,92,231,0.14),rgba(108,92,231,0) 66%);}
+  .stage[data-theme="gradient"] .glow{background:radial-gradient(circle,rgba(139,123,240,0.30),rgba(108,92,231,0) 70%);}
+
+  /* top bar */
+  .top{position:absolute;top:64px;left:80px;right:80px;display:flex;justify-content:space-between;align-items:center;z-index:6;}
+  .word{font-family:'Instrument Serif';font-style:italic;font-size:28px;line-height:1;}
+  .word .studio{background:linear-gradient(90deg,var(--violet),var(--violet-soft));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;}
+  .tag{font-family:'Geist Mono';font-weight:500;font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:var(--graphite);}
+  .stage[data-theme="canvas"] .word{color:var(--ink);}
+  .stage[data-theme="dark"] .word,.stage[data-theme="gradient"] .word{color:var(--canvas);}
+
+  /* headline */
+  .head{position:absolute;top:150px;left:80px;width:920px;z-index:5;}
+  .pre{font-family:'Geist';font-weight:500;font-size:27px;letter-spacing:-0.01em;margin-bottom:8px;}
+  .big{font-family:'Geist';font-weight:800;font-size:118px;line-height:0.9;letter-spacing:-0.04em;text-transform:uppercase;display:inline-block;position:relative;}
+  .big .u{position:absolute;left:0;right:14%;bottom:6px;height:10px;border-radius:6px;background:var(--lime);box-shadow:0 0 16px rgba(212,255,79,0.5);z-index:-1;}
+  .post{font-family:'Geist';font-weight:500;font-size:27px;letter-spacing:-0.01em;margin-top:12px;}
+  .stage[data-theme="canvas"] .pre{color:var(--graphite);} .stage[data-theme="canvas"] .post{color:var(--ink);} .stage[data-theme="canvas"] .big{color:var(--ink);}
+  .stage[data-theme="dark"] .pre,.stage[data-theme="gradient"] .pre{color:var(--graphite-soft);}
+  .stage[data-theme="dark"] .post,.stage[data-theme="gradient"] .post{color:var(--canvas);}
+  .stage[data-theme="dark"] .big,.stage[data-theme="gradient"] .big{color:var(--canvas);}
+
+  /* mockup stage */
+  .mock{position:absolute;top:588px;left:0;width:1080px;height:492px;perspective:1900px;z-index:3;}
+  .card{position:absolute;top:40px;right:70px;width:770px;transform:rotateX(7deg) rotateY(-17deg) rotate(1.5deg);transform-style:preserve-3d;
+        border-radius:16px;overflow:hidden;border:1px solid rgba(245,244,240,0.14);
+        box-shadow:-50px 50px 90px rgba(0,0,0,0.55), -20px 30px 60px rgba(108,92,231,0.35);}
+  .stage[data-theme="canvas"] .card{box-shadow:-45px 45px 80px rgba(11,16,32,0.28), -18px 26px 50px rgba(108,92,231,0.18);border-color:rgba(11,16,32,0.10);}
+  .card .bar{height:40px;display:flex;align-items:center;gap:8px;padding:0 16px;background:#191922;}
+  .card .bar .b{width:11px;height:11px;border-radius:50%;} .b1{background:#ff5f57;}.b2{background:#febc2e;}.b3{background:#28c840;}
+  .card .bar .url{margin-left:14px;font-family:'Geist Mono';font-size:11px;color:#8B95A8;background:rgba(255,255,255,0.06);padding:6px 14px;border-radius:7px;}
+  .card img{display:block;width:100%;}
+
+  .fone{position:absolute;bottom:-6px;left:120px;width:186px;border-radius:30px;background:#0d0d12;padding:8px;border:1px solid rgba(245,244,240,0.14);
+        transform:rotate(-8deg);box-shadow:0 30px 55px rgba(0,0,0,0.5),0 12px 26px rgba(108,92,231,0.4);z-index:4;}
+  .stage[data-theme="canvas"] .fone{box-shadow:0 30px 55px rgba(11,16,32,0.28),0 12px 22px rgba(108,92,231,0.2);}
+  .fone .ps{border-radius:23px;overflow:hidden;background:#0e0e14;position:relative;}
+  .fone .ps img{display:block;width:100%;}
+  .fone .island{position:absolute;top:9px;left:50%;transform:translateX(-50%);width:60px;height:16px;background:#000;border-radius:10px;z-index:2;}
+
+  /* floating tags */
+  .ft{position:absolute;font-family:'Geist';font-weight:600;font-size:16px;padding:12px 22px;border-radius:999px;z-index:5;display:flex;align-items:center;gap:9px;white-space:nowrap;}
+  .stage[data-theme="canvas"] .ft{background:#fff;color:var(--ink);box-shadow:0 14px 30px rgba(11,16,32,0.14);border:1px solid rgba(11,16,32,0.06);}
+  .stage[data-theme="dark"] .ft,.stage[data-theme="gradient"] .ft{background:rgba(255,255,255,0.09);color:var(--canvas);border:1px solid rgba(245,244,240,0.16);backdrop-filter:blur(6px);box-shadow:0 14px 30px rgba(0,0,0,0.3);}
+  .ft .dot{width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 8px var(--lime);}
+  .ft.v{border-color:transparent;background:linear-gradient(120deg,var(--violet),var(--violet-deep));color:#fff;}
+
+  /* bottom CTA bar */
+  .ctabar{position:absolute;bottom:66px;left:80px;right:80px;height:92px;border-radius:46px;display:flex;align-items:center;justify-content:space-between;padding:0 12px 0 38px;z-index:6;
+          background:linear-gradient(120deg,var(--violet),var(--violet-deep));box-shadow:0 20px 50px rgba(108,92,231,0.4);}
+  .ctabar .label{font-family:'Geist';font-weight:600;font-size:21px;color:#fff;letter-spacing:-0.01em;}
+  .ctabar .btn{display:inline-flex;align-items:center;gap:10px;background:var(--lime);color:var(--ink);font-family:'Geist';font-weight:700;font-size:17px;letter-spacing:0.01em;padding:20px 30px;border-radius:38px;box-shadow:0 8px 20px rgba(0,0,0,0.25);}
+</style>
+</head>
+<body>
+  <div class="stage" id="stage">
+    <div class="grid"></div><div class="glow"></div>
+
+    <div class="top">
+      <div class="word">zelexto<span class="studio">.studio</span></div>
+      <div class="tag" id="tag">CAFÉ WEBSITES · KOCHI</div>
+    </div>
+
+    <div class="head">
+      <div class="pre" id="pre"></div>
+      <div class="big" id="big"><span id="bigtext"></span><span class="u"></span></div>
+      <div class="post" id="post"></div>
+    </div>
+
+    <div class="mock">
+      <div class="card"><div class="bar"><span class="b b1"></span><span class="b b2"></span><span class="b b3"></span><span class="url" id="url"></span></div><img id="deskImg"></div>
+      <div class="fone"><div class="ps"><div class="island"></div><img id="mobImg"></div></div>
+      <div class="ft" id="ft1" style="top:20px;left:150px;transform:rotate(-5deg);"><span class="dot"></span>Responsive</div>
+      <div class="ft v" id="ft2" style="top:118px;right:54px;transform:rotate(6deg);">Mobile-First</div>
+      <div class="ft" id="ft3" style="bottom:150px;right:44px;transform:rotate(-4deg);"><span class="dot"></span>Fast &amp; SEO-Ready</div>
+    </div>
+
+    <div class="ctabar">
+      <div class="label" id="label">Put your café online — properly.</div>
+      <div class="btn">Book a Free Consultation <span>→</span></div>
+    </div>
+  </div>
+
+  <script>
+    const P = new URLSearchParams(location.search);
+    const cafe = P.get('cafe') || 'noir';
+    const CAFES = {
+      noir:   { theme:'dark',     pre:"Don't just post it —",       big:'GO LIVE.',            post:'A café website your brand actually owns.' },
+      analog: { theme:'dark',     pre:'Your coffee is crafted.',    big:'SO IS THIS.',         post:'A site as considered as your roast.' },
+      smash:  { theme:'dark',     pre:'Your burgers sell out.',     big:'ORDER<br>ONLINE.',    post:'Menu, location & orders in one tap.' },
+      neon:   { theme:'gradient', pre:'Way beyond the feed.',       big:'GO FUTURE.',          post:'An experience — not just a grid.' },
+      linen:  { theme:'canvas',   pre:'Slow living deserves',       big:'A REAL<br>HOME.',     post:'Not a rented Instagram grid.' },
+      bloom:  { theme:'canvas',   pre:'Fresh every morning?',       big:'SHOW IT.',            post:'A bakery site that sells the smell.' },
+      garden: { theme:'canvas',   pre:'Grow past the grid.',        big:'BLOOM<br>ONLINE.',    post:'Menu, gallery & garden, one place.' },
+      hearth: { theme:'canvas',   pre:'Regulars keep coming back.', big:'HELP THEM.',          post:'One website they can always find.' },
+      solene: { theme:'canvas',   pre:'Sunlit brunches, online.',   big:'LOOK THE<br>PART.',   post:'A café site as warm as your terrace.' },
+    };
+    const c = CAFES[cafe];
+    const stage = document.getElementById('stage');
+    stage.dataset.theme = c.theme;
+    document.getElementById('pre').textContent = c.pre;
+    document.getElementById('bigtext').innerHTML = c.big;
+    document.getElementById('post').textContent = c.post;
+    document.getElementById('url').textContent = `zelexto.studio/${cafe}`;
+    document.getElementById('deskImg').src = `shots/${cafe}/desktop-hero.png`;
+    document.getElementById('mobImg').src  = `shots/${cafe}/mobile-hero.png`;
+    // shrink big if it is a single long line
+    const big = document.getElementById('big');
+    if (c.big.length > 11 && !c.big.includes('<br>')) big.style.fontSize = '104px';
+  </script>
+</body>
+</html>

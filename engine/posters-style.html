@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500;600;700;800;900&family=Geist+Mono:wght@400;500;600&display=swap');
+  :root{--ink:#0B1020;--ink-deep:#06091A;--canvas:#F5F4F0;--violet:#6C5CE7;--violet-soft:#8B7BF0;--violet-deep:#4A3DC9;--lime:#D4FF4F;--graphite:#5B6475;--graphite-soft:#8B95A8;--red:#FF5A5F;}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html,body{background:#000;}
+  .stage{position:relative;width:1080px;height:1350px;overflow:hidden;font-family:'Geist',sans-serif;-webkit-font-smoothing:antialiased;}
+  .stage[data-theme="dark"]{background:var(--ink);}
+  .stage[data-theme="canvas"]{background:var(--canvas);}
+  .stage[data-theme="gradient"]{background:radial-gradient(125% 95% at 50% -6%,#4636b0 0%,#241d63 34%,#0e1230 70%,#0B1020 100%);}
+  .grid{position:absolute;inset:0;pointer-events:none;background-size:64px 64px;}
+  .stage[data-theme="dark"] .grid,.stage[data-theme="gradient"] .grid{background-image:linear-gradient(to right,rgba(245,244,240,0.03) 1px,transparent 1px),linear-gradient(to bottom,rgba(245,244,240,0.03) 1px,transparent 1px);}
+  .stage[data-theme="canvas"] .grid{background-image:linear-gradient(to right,rgba(11,16,32,0.035) 1px,transparent 1px),linear-gradient(to bottom,rgba(11,16,32,0.035) 1px,transparent 1px);}
+  .glow{position:absolute;width:820px;height:820px;border-radius:50%;filter:blur(34px);pointer-events:none;background:radial-gradient(circle,rgba(108,92,231,0.28),rgba(108,92,231,0) 66%);}
+  .t-primary{color:var(--canvas);} .stage[data-theme="canvas"] .t-primary{color:var(--ink);}
+  .t-mute{color:var(--graphite-soft);} .stage[data-theme="canvas"] .t-mute{color:var(--graphite);}
+  .word{font-family:'Instrument Serif';font-style:italic;font-size:27px;line-height:1;}
+  .word .studio{background:linear-gradient(90deg,var(--violet),var(--violet-soft));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;}
+  .stage[data-theme="canvas"] .word{color:var(--ink);} .stage[data-theme="dark"] .word,.stage[data-theme="gradient"] .word{color:var(--canvas);}
+  .mono{font-family:'Geist Mono';font-weight:500;letter-spacing:0.2em;text-transform:uppercase;}
+  .serif{font-family:'Instrument Serif';font-weight:400;line-height:1.0;letter-spacing:-0.02em;}
+  .em{font-style:italic;color:var(--violet-soft);} .stage[data-theme="canvas"] .em{color:var(--violet);}
+  .topbar{position:absolute;top:60px;left:80px;right:80px;display:flex;justify-content:space-between;align-items:center;z-index:8;}
+  .ctarow{display:flex;align-items:center;gap:16px;}
+  .cta{display:inline-flex;align-items:center;gap:11px;font-family:'Geist';font-weight:700;font-size:19px;padding:22px 36px;border-radius:44px;background:var(--lime);color:var(--ink);box-shadow:0 14px 34px rgba(212,255,79,0.25);}
+  .ghost{display:inline-flex;align-items:center;font-family:'Geist';font-weight:600;font-size:18px;padding:21px 30px;border-radius:44px;border:1.5px solid rgba(245,244,240,0.3);color:var(--canvas);}
+  .stage[data-theme="canvas"] .ghost{border-color:rgba(11,16,32,0.25);color:var(--ink);}
+  .phone{border-radius:34px;background:#0d0d12;padding:9px;border:1px solid rgba(245,244,240,0.12);box-shadow:0 30px 55px rgba(0,0,0,0.5),0 12px 26px rgba(108,92,231,0.36);}
+  .phone .ps{border-radius:26px;overflow:hidden;background:#0e0e14;position:relative;} .phone .ps img{display:block;width:100%;}
+  .phone .island{position:absolute;top:11px;left:50%;transform:translateX(-50%);width:64px;height:16px;background:#000;border-radius:10px;z-index:2;}
+  #root{position:absolute;inset:0;}
+</style>
+</head>
+<body>
+  <div class="stage" id="stage"><div id="root"></div></div>
+  <script>
+    const P=new URLSearchParams(location.search);
+    const cafe=P.get('cafe')||'noir';const concept=P.get('concept')||'wrapped';
+    const CAFES={noir:{theme:'dark',name:'Zelexto Café'},analog:{theme:'dark',name:'Zelexto Roastery'},smash:{theme:'dark',name:'Zelexto Smash'},neon:{theme:'gradient',name:'Zelexto Pulse'},linen:{theme:'canvas',name:'Zelexto Nordic'},bloom:{theme:'canvas',name:'Bloom Bakery'},garden:{theme:'canvas',name:'Zelexto Garden'},hearth:{theme:'canvas',name:'Zelexto Hearth'},solene:{theme:'canvas',name:'Zelexto Solene'}};
+    const c=CAFES[cafe];const to=P.get('theme');if(to)c.theme=to;
+    const desk=`shots/${cafe}/desktop-hero.png`,mob=`shots/${cafe}/mobile-hero.png`;
+    const stage=document.getElementById('stage');stage.dataset.theme=c.theme;const R=document.getElementById('root');
+    const wm=(col)=>`<div class="word" style="${col?('color:'+col):''}">zelexto<span class="studio">.studio</span></div>`;
+    const cta=(l,dark)=>`<div class="ctarow"><div class="cta">${l} <span>→</span></div><div class="ghost" ${dark?'style="border-color:rgba(245,244,240,0.3);color:#F5F4F0;"':''}>Contact</div></div>`;
+    const P_BIZ='₹14,999';
+
+    if(concept==='wrapped'){
+      stage.style.background='linear-gradient(155deg,#7A6BF0 0%,#5A48D6 44%,#2c2270 78%,#141034 100%)';
+      R.innerHTML=`<div class="topbar"><div class="word" style="color:#fff;">zelexto<span style="-webkit-text-fill-color:#D4FF4F;color:#D4FF4F;background:none;">.studio</span></div><div class="mono" style="font-size:11px;color:rgba(255,255,255,0.75);">CAFÉ · WRAPPED · MMXXVI</div></div>
+        <div style="position:absolute;top:150px;left:80px;width:920px;">
+          <div style="font-family:Geist;font-weight:800;font-size:82px;line-height:0.95;color:#fff;">Your Café,<br>Wrapped. <span style="color:var(--lime);">✦</span></div>
+        </div>
+        <div style="position:absolute;top:410px;left:80px;right:80px;display:grid;gap:20px;">
+          <div style="background:var(--lime);color:var(--ink);border-radius:24px;padding:32px 34px;display:flex;justify-content:space-between;align-items:center;">
+            <div style="max-width:560px;"><div class="mono" style="font-size:12px;opacity:0.65;">TIMES YOU APPEARED IN "CAFÉS NEAR ME"</div><div style="font-family:Geist;font-weight:800;font-size:26px;margin-top:6px;">Discovery is where it starts.</div></div>
+            <div style="font-family:Geist;font-weight:900;font-size:120px;line-height:1;">0</div>
+          </div>
+          <div style="background:rgba(255,255,255,0.12);border:1px solid rgba(255,255,255,0.2);border-radius:24px;padding:30px 34px;color:#fff;">
+            <div class="mono" style="font-size:12px;opacity:0.7;">🔁 YOUR MOST-PLAYED TRACK</div>
+            <div class="serif" style="font-size:44px;margin-top:8px;">"DM us for the menu"</div>
+          </div>
+          <div style="background:#0B1020;border-radius:24px;padding:30px 34px;color:#fff;display:flex;justify-content:space-between;align-items:center;">
+            <div><div class="mono" style="font-size:12px;color:var(--graphite-soft);">WEBSITE LOAD TIME</div><div style="font-family:Geist;font-weight:800;font-size:34px;margin-top:4px;">— you don't have one yet.</div></div>
+            <div style="font-size:52px;">🫠</div>
+          </div>
+        </div>
+        <div style="position:absolute;bottom:78px;left:80px;"><div class="ctarow"><div class="cta">Fix My Wrapped <span>→</span></div><div class="ghost" style="border-color:rgba(255,255,255,0.4);color:#fff;">Contact</div></div></div>`;
+    }
+
+    else if(concept==='receipt'){
+      R.innerHTML=`<div class="grid"></div>
+        <div class="topbar">${wm()}<div class="mono t-mute" style="font-size:11px;">ORDER CONFIRMED</div></div>
+        <div style="position:absolute;top:150px;left:50%;transform:translateX(-50%);width:600px;background:var(--canvas);color:var(--ink);border-radius:8px;padding:44px 46px;font-family:'Geist Mono';box-shadow:0 40px 80px rgba(0,0,0,0.5);">
+          <div style="text-align:center;"><div style="font-family:Instrument Serif;font-style:italic;font-size:34px;">zelexto.studio</div><div style="font-size:11px;letter-spacing:0.2em;margin-top:6px;color:#5B6475;">★ CAFÉ WEBSITE · RECEIPT ★</div></div>
+          <div style="border-top:2px dashed #c9c6bd;margin:26px 0;"></div>
+          <div style="font-size:13px;color:#5B6475;">BILLED TO</div><div style="font-size:20px;font-weight:600;margin-bottom:20px;">${c.name}</div>
+          ${[['Custom website','₹14,999'],['Mobile responsive','FREE'],['Menu · gallery · map','FREE'],['WhatsApp + bookings','FREE'],['Found on Google','PRICELESS']].map(r=>`<div style="display:flex;justify-content:space-between;font-size:17px;padding:9px 0;"><span>${r[0]}</span><span style="font-weight:600;">${r[1]}</span></div>`).join('')}
+          <div style="border-top:2px dashed #c9c6bd;margin:18px 0;"></div>
+          <div style="display:flex;justify-content:space-between;font-size:24px;font-weight:800;"><span>TOTAL</span><span>₹14,999</span></div>
+          <div style="text-align:center;font-size:14px;margin-top:14px;color:#5B6475;">YOU SAVED: 100s of walk-ins you were losing</div>
+          <div style="height:54px;margin:24px 0 10px;background:repeating-linear-gradient(90deg,#0B1020 0 3px,transparent 3px 6px,#0B1020 6px 8px,transparent 8px 13px);"></div>
+          <div style="text-align:center;font-size:12px;letter-spacing:0.2em;">THANK YOU — NOW COME AGAIN ☕</div>
+        </div>
+        <div style="position:absolute;bottom:78px;left:80px;">${cta('Build Your Site')}</div>`;
+    }
+
+    else if(concept==='search'){
+      R.innerHTML=`<div class="grid"></div><div class="glow" style="top:-160px;right:-160px;"></div>
+        <div class="topbar">${wm()}<div class="mono t-mute" style="font-size:11px;">BE THE TOP RESULT</div></div>
+        <div style="position:absolute;top:190px;left:80px;right:80px;">
+          <div style="display:flex;align-items:center;gap:14px;background:${c.theme==='canvas'?'#fff':'rgba(255,255,255,0.08)'};border:1px solid ${c.theme==='canvas'?'rgba(11,16,32,0.12)':'rgba(245,244,240,0.16)'};border-radius:999px;padding:20px 28px;">
+            <span style="font-size:22px;">🔍</span><span class="t-primary" style="font-size:22px;font-weight:500;">cafés near me</span>
+          </div>
+          <div style="margin-top:34px;background:${c.theme==='canvas'?'#fff':'rgba(255,255,255,0.06)'};border:1px solid ${c.theme==='canvas'?'rgba(11,16,32,0.1)':'rgba(245,244,240,0.14)'};border-radius:20px;padding:30px 32px;display:flex;gap:26px;align-items:center;box-shadow:0 30px 60px rgba(0,0,0,0.3);">
+            <div style="flex:1;">
+              <div class="mono t-mute" style="font-size:12px;">zelexto.studio/${cafe} · ★ SPONSORED-FREE</div>
+              <div style="color:var(--violet-soft);font-size:30px;font-weight:700;font-family:Geist;margin:6px 0 8px;">${c.name} — Coffee, Brunch & Good Wi-Fi</div>
+              <div class="t-primary" style="font-size:18px;">★★★★★ <span class="t-mute">4.9 · Open now · </span>Menu · Reserve · Directions</div>
+            </div>
+            <div style="flex:none;width:150px;"><div class="phone" style="width:150px;border-radius:24px;padding:6px;"><div class="ps" style="border-radius:20px;"><img src="${mob}"></div></div></div>
+          </div>
+          <div class="t-mute" style="font-size:20px;margin-top:26px;text-decoration:line-through;opacity:0.6;">did you mean: a café with no website?</div>
+        </div>
+        <div style="position:absolute;bottom:230px;left:80px;width:820px;"><div class="serif t-primary" style="font-size:44px;">This is where they're <span class="em">looking</span>.</div></div>
+        <div style="position:absolute;bottom:78px;left:80px;">${cta('Get Found')}</div>`;
+    }
+
+    else if(concept==='bigstat'){
+      R.innerHTML=`<div class="grid"></div><div class="glow" style="top:120px;left:50%;transform:translateX(-50%);"></div>
+        <div class="topbar">${wm()}<div class="mono t-mute" style="font-size:11px;">ALWAYS OPEN ONLINE</div></div>
+        <div style="position:absolute;top:300px;left:0;right:0;text-align:center;">
+          <div style="font-family:Geist;font-weight:900;font-size:340px;line-height:0.82;letter-spacing:-0.05em;color:var(--lime);text-shadow:0 20px 80px rgba(212,255,79,0.25);">24/7</div>
+          <div class="serif t-primary" style="font-size:60px;margin-top:24px;">Your website sells coffee<br>even when you're <span class="em">closed</span>.</div>
+          <div class="t-mute" style="font-family:Geist;font-size:22px;margin-top:20px;">Menu, bookings & orders — while you sleep.</div>
+        </div>
+        <div style="position:absolute;bottom:78px;left:0;right:0;text-align:center;"><div style="display:inline-flex;">${cta('Open 24/7')}</div></div>`;
+    }
+
+    else if(concept==='testimonial'){
+      R.innerHTML=`<div class="grid"></div><div class="glow" style="bottom:-160px;left:-140px;"></div>
+        <div class="topbar">${wm()}<div class="mono t-mute" style="font-size:11px;">FIVE STARS INCOMING</div></div>
+        <div style="position:absolute;top:200px;left:80px;width:640px;">
+          <div style="font-family:Instrument Serif;font-size:160px;line-height:0.5;color:var(--violet-soft);">"</div>
+          <div style="font-size:44px;letter-spacing:0.1em;color:var(--lime);margin:10px 0 24px;">★★★★★</div>
+          <div class="serif t-primary" style="font-size:52px;">Finally — I saw the whole menu and booked a table in <span class="em">ten seconds</span>.</div>
+          <div class="t-mute" style="font-family:Geist;font-size:20px;margin-top:28px;">— the review you'll get once<br>customers can actually find you.</div>
+        </div>
+        <div style="position:absolute;top:360px;right:110px;width:280px;transform:rotate(5deg);"><div class="phone" style="width:280px;"><div class="ps"><div class="island"></div><img src="${mob}"></div></div></div>
+        <div style="position:absolute;bottom:78px;left:80px;">${cta('Earn Reviews Like This')}</div>`;
+    }
+
+    else if(concept==='poll'){
+      R.innerHTML=`<div class="grid"></div><div class="glow" style="top:-160px;right:-160px;"></div>
+        <div class="topbar">${wm()}<div class="mono t-mute" style="font-size:11px;">QUICK POLL 📊</div></div>
+        <div style="position:absolute;top:210px;left:80px;width:920px;">
+          <div class="serif t-primary" style="font-size:72px;">How do customers find<br>your <span class="em">menu</span>?</div>
+        </div>
+        <div style="position:absolute;top:520px;left:80px;right:80px;display:grid;gap:26px;">
+          <div>
+            <div style="display:flex;justify-content:space-between;margin-bottom:12px;"><span class="t-primary" style="font-size:26px;font-weight:700;">A real website ✅</span><span style="color:var(--lime);font-size:26px;font-weight:800;">92%</span></div>
+            <div style="height:34px;border-radius:999px;background:${c.theme==='canvas'?'rgba(11,16,32,0.08)':'rgba(245,244,240,0.1)'};overflow:hidden;"><div style="height:100%;width:92%;border-radius:999px;background:var(--lime);"></div></div>
+          </div>
+          <div>
+            <div style="display:flex;justify-content:space-between;margin-bottom:12px;"><span class="t-mute" style="font-size:26px;font-weight:600;">A blurry photo from 2019 ❌</span><span class="t-mute" style="font-size:26px;font-weight:800;">8%</span></div>
+            <div style="height:34px;border-radius:999px;background:${c.theme==='canvas'?'rgba(11,16,32,0.08)':'rgba(245,244,240,0.1)'};overflow:hidden;"><div style="height:100%;width:8%;border-radius:999px;background:var(--graphite);"></div></div>
+          </div>
+          <div class="t-mute" style="font-family:Geist;font-size:20px;margin-top:8px;">Results are in. It's not close.</div>
+        </div>
+        <div style="position:absolute;bottom:78px;left:80px;">${cta('Vote With a Website')}</div>`;
+    }
+  </script>
+</body>
+</html>

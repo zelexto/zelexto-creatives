@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500;600;700;800;900&family=Geist+Mono:wght@400;500;600&display=swap');
+  :root{--ink:#0B1020;--ink-deep:#06091A;--canvas:#F5F4F0;--violet:#6C5CE7;--violet-soft:#8B7BF0;--violet-deep:#4A3DC9;--lime:#D4FF4F;--graphite:#5B6475;--graphite-soft:#8B95A8;--red:#FF5A5F;}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html,body{background:#000;}
+  .stage{position:relative;width:1080px;height:1350px;overflow:hidden;font-family:'Geist',sans-serif;-webkit-font-smoothing:antialiased;}
+  .stage[data-theme="dark"]{background:var(--ink);}
+  .stage[data-theme="canvas"]{background:var(--canvas);}
+  .stage[data-theme="gradient"]{background:radial-gradient(125% 95% at 50% -6%,#4636b0 0%,#241d63 34%,#0e1230 70%,#0B1020 100%);}
+  .stage[data-theme="violet"]{background:linear-gradient(150deg,#7A6BF0 0%,#5A48D6 46%,#3a2f8f 100%);}
+  .grid{position:absolute;inset:0;pointer-events:none;background-size:64px 64px;}
+  .stage[data-theme="dark"] .grid,.stage[data-theme="gradient"] .grid{background-image:linear-gradient(to right,rgba(245,244,240,0.03) 1px,transparent 1px),linear-gradient(to bottom,rgba(245,244,240,0.03) 1px,transparent 1px);}
+  .stage[data-theme="canvas"] .grid{background-image:linear-gradient(to right,rgba(11,16,32,0.035) 1px,transparent 1px),linear-gradient(to bottom,rgba(11,16,32,0.035) 1px,transparent 1px);}
+  .glow{position:absolute;width:820px;height:820px;border-radius:50%;filter:blur(34px);pointer-events:none;background:radial-gradient(circle,rgba(108,92,231,0.28),rgba(108,92,231,0) 66%);}
+  .t-primary{color:var(--canvas);} .stage[data-theme="canvas"] .t-primary{color:var(--ink);}
+  .t-mute{color:var(--graphite-soft);} .stage[data-theme="canvas"] .t-mute{color:var(--graphite);}
+  .stage[data-theme="violet"] .t-primary{color:#fff;} .stage[data-theme="violet"] .t-mute{color:rgba(255,255,255,0.8);}
+  .word{font-family:'Instrument Serif';font-style:italic;font-size:28px;line-height:1;}
+  .word .studio{background:linear-gradient(90deg,var(--violet),var(--violet-soft));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;}
+  .stage[data-theme="canvas"] .word{color:var(--ink);} .stage[data-theme="dark"] .word,.stage[data-theme="gradient"] .word{color:var(--canvas);}
+  .stage[data-theme="violet"] .word{color:#fff;} .stage[data-theme="violet"] .word .studio{-webkit-text-fill-color:#D4FF4F;background:none;}
+  .mono{font-family:'Geist Mono';font-weight:500;letter-spacing:0.2em;text-transform:uppercase;}
+  .serif{font-family:'Instrument Serif';font-weight:400;line-height:1.0;letter-spacing:-0.02em;}
+  .em{font-style:italic;color:var(--violet-soft);} .stage[data-theme="canvas"] .em{color:var(--violet);} .stage[data-theme="violet"] .em{color:var(--lime);}
+  .topbar{position:absolute;top:60px;left:80px;right:80px;display:flex;justify-content:space-between;align-items:center;z-index:8;}
+  .foot{position:absolute;bottom:70px;left:80px;right:80px;display:flex;justify-content:space-between;align-items:center;z-index:8;}
+  .cats{font-family:'Geist Mono';font-weight:500;font-size:11px;letter-spacing:0.2em;text-transform:uppercase;}
+  .stage[data-theme="canvas"] .cats{color:var(--graphite);} .stage[data-theme="dark"] .cats,.stage[data-theme="gradient"] .cats{color:var(--graphite);} .stage[data-theme="violet"] .cats{color:rgba(255,255,255,0.75);}
+  .pill{display:inline-flex;align-items:center;gap:9px;font-family:'Geist';font-weight:600;font-size:16px;padding:13px 22px;border-radius:999px;background:var(--lime);color:var(--ink);}
+  .savepill{display:inline-flex;align-items:center;gap:8px;font-family:'Geist Mono';font-weight:500;font-size:12px;letter-spacing:0.14em;text-transform:uppercase;}
+  #root{position:absolute;inset:0;}
+</style>
+</head>
+<body>
+  <div class="stage" id="stage"><div id="root"></div></div>
+  <script>
+    const P=new URLSearchParams(location.search);const concept=P.get('concept')||'manifesto';
+    const THEME={manifesto:'dark',services:'canvas',tagline:'violet',meme:'dark',value:'canvas',roast:'gradient',tip:'dark',process:'canvas',booking:'dark'};
+    const stage=document.getElementById('stage');stage.dataset.theme=THEME[concept]||'dark';const R=document.getElementById('root');
+    const wm=`<div class="word t-primary">zelexto<span class="studio">.studio</span></div>`;
+    const foot=(right)=>`<div class="foot">${wm}${right||'<div class="cats">WEB · APPS · BRAND · AI</div>'}</div>`;
+
+    if(concept==='manifesto'){
+      R.innerHTML=`<div class="grid"></div><div class="glow" style="top:-160px;right:-160px;"></div>
+        <div class="topbar"><div class="mono t-mute" style="font-size:12px;">ZELEXTO · DIGITAL STUDIO</div><div class="mono t-mute" style="font-size:11px;">KOCHI · MMXXVI</div></div>
+        <div style="position:absolute;top:0;bottom:0;left:80px;right:80px;display:flex;flex-direction:column;justify-content:center;">
+          <div class="serif t-primary" style="font-size:150px;">Build <span class="em">boldly</span>.<br>Ship fast.</div>
+          <div class="t-mute" style="font-family:Geist;font-size:26px;margin-top:30px;max-width:640px;">Websites, apps and brands for people who refuse to look average.</div>
+        </div>
+        ${foot()}`;
+    }
+
+    else if(concept==='services'){
+      const s=[['Websites','Fast, premium, built to convert.'],['Mobile Apps','iOS & Android, crafted end-to-end.'],['Branding','Identities that actually stick.'],['AI Products','Smart features, shipped fast.']];
+      R.innerHTML=`<div class="grid"></div>
+        <div class="topbar"><div class="mono t-mute" style="font-size:12px;">WHAT WE DO</div><div class="mono t-mute" style="font-size:11px;">/ FULL-STACK STUDIO</div></div>
+        <div style="position:absolute;top:150px;left:80px;width:920px;"><div class="serif t-primary" style="font-size:72px;">One studio.<br><span class="em">Everything</span> digital.</div></div>
+        <div style="position:absolute;top:470px;left:80px;right:80px;display:grid;grid-template-columns:1fr 1fr;gap:22px;">
+          ${s.map(x=>`<div style="background:rgba(11,16,32,0.04);border:1px solid rgba(11,16,32,0.1);border-radius:20px;padding:32px 30px;"><div style="width:34px;height:4px;border-radius:3px;background:var(--violet);margin-bottom:20px;"></div><div class="t-primary" style="font-size:30px;font-weight:700;">${x[0]}</div><div class="t-mute" style="font-size:19px;margin-top:8px;">${x[1]}</div></div>`).join('')}
+        </div>
+        ${foot('<div class="cats">DM TO START →</div>')}`;
+    }
+
+    else if(concept==='tagline'){
+      R.innerHTML=`<div class="glow" style="top:-160px;left:50%;transform:translateX(-50%);background:radial-gradient(circle,rgba(255,255,255,0.18),transparent 60%);"></div>
+        <div class="topbar"><div class="mono t-mute" style="font-size:12px;">EST · MMXXVI</div><div class="mono t-mute" style="font-size:11px;">09°56′N · KOCHI</div></div>
+        <div style="position:absolute;top:0;bottom:0;left:80px;right:80px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;">
+          <div class="serif t-primary" style="font-size:92px;">Crafted with<br><span class="em">intention</span>.<br>Built for impact.</div>
+        </div>
+        <div class="foot" style="justify-content:center;">${wm}</div>`;
+    }
+
+    else if(concept==='meme'){
+      R.innerHTML=`<div class="grid"></div>
+        <div class="topbar"><div class="mono t-mute" style="font-size:12px;">BEHIND THE STUDIO</div><div class="mono t-mute" style="font-size:11px;">↺ RELATABLE</div></div>
+        <div style="position:absolute;top:0;bottom:0;left:80px;right:80px;display:flex;flex-direction:column;justify-content:center;">
+          <div class="t-mute" style="font-family:Geist;font-size:34px;font-weight:600;">Nobody:</div>
+          <div class="t-mute" style="font-family:Geist;font-size:34px;font-weight:600;margin-top:10px;">Absolutely nobody:</div>
+          <div class="serif t-primary" style="font-size:82px;margin-top:40px;">Zelexto at 2 a.m.:<br><span class="em">nudging a button</span><br>2px to the left. 🚀</div>
+        </div>
+        ${foot('<div class="cats">CRAFT &gt; SLEEP</div>')}`;
+    }
+
+    else if(concept==='value'){
+      R.innerHTML=`<div class="grid"></div>
+        <div class="topbar"><div class="mono t-mute" style="font-size:12px;">THE HONEST PITCH</div><div class="mono t-mute" style="font-size:11px;">/ NO MARKUP</div></div>
+        <div style="position:absolute;top:0;bottom:0;left:80px;right:80px;display:flex;flex-direction:column;justify-content:center;">
+          <div class="serif t-primary" style="font-size:96px;">Big-studio work.<br><span class="em">Small</span>-studio bill.</div>
+          <div class="t-mute" style="font-family:Geist;font-size:26px;margin-top:28px;max-width:640px;">Premium design and development — without the bloated agency invoice or the six-month timeline.</div>
+        </div>
+        ${foot('<div class="cats">LET’S TALK →</div>')}`;
+    }
+
+    else if(concept==='roast'){
+      R.innerHTML=`<div class="grid"></div><div class="glow" style="bottom:-160px;right:-140px;"></div>
+        <div class="topbar"><div class="mono t-mute" style="font-size:12px;">JUST SAYING</div><div class="mono t-mute" style="font-size:11px;">😏</div></div>
+        <div style="position:absolute;top:0;bottom:0;left:80px;right:80px;display:flex;flex-direction:column;justify-content:center;">
+          <div class="serif t-primary" style="font-size:92px;">Websites so good<br>your competitors<br>will <span class="em">screenshot</span> them. 📸</div>
+          <div class="t-mute" style="font-family:Geist;font-size:24px;margin-top:28px;">Flattering, honestly.</div>
+        </div>
+        ${foot('<div class="cats">WEB · APPS · BRAND · AI</div>')}`;
+    }
+
+    else if(concept==='tip'){
+      const t=[['01','It takes more than 3 seconds to load'],['02','There’s no obvious next step (CTA)'],['03','It looks broken on a phone']];
+      R.innerHTML=`<div class="grid"></div>
+        <div class="topbar"><div class="mono" style="font-size:12px;color:var(--lime);">QUICK TIP · /01</div><div class="mono t-mute" style="font-size:11px;">SAVE FOR LATER</div></div>
+        <div style="position:absolute;top:150px;left:80px;width:920px;"><div class="serif t-primary" style="font-size:66px;">3 things quietly killing<br>your <span class="em">conversions</span>.</div></div>
+        <div style="position:absolute;top:470px;left:80px;right:80px;display:grid;gap:20px;">
+          ${t.map(x=>`<div style="display:flex;align-items:center;gap:22px;background:rgba(245,244,240,0.05);border:1px solid rgba(245,244,240,0.12);border-radius:18px;padding:26px 30px;"><div class="serif" style="font-size:44px;color:var(--violet-soft);flex:none;">${x[0]}</div><div class="t-primary" style="font-size:26px;font-weight:600;">${x[1]}</div></div>`).join('')}
+        </div>
+        ${foot('<div class="savepill" style="color:var(--lime);">Save this ↗</div>')}`;
+    }
+
+    else if(concept==='process'){
+      const st=[['01','Talk','We learn your goals'],['02','Design','We craft the look'],['03','Build','We ship it clean'],['04','Launch','You go live']];
+      R.innerHTML=`<div class="grid"></div>
+        <div class="topbar"><div class="mono t-mute" style="font-size:12px;">HOW WE WORK</div><div class="mono t-mute" style="font-size:11px;">/ SIMPLE BY DESIGN</div></div>
+        <div style="position:absolute;top:150px;left:80px;width:920px;"><div class="serif t-primary" style="font-size:74px;">From idea to<br><span class="em">launch</span>, simply.</div></div>
+        <div style="position:absolute;top:470px;left:80px;right:80px;display:grid;gap:18px;">
+          ${st.map(x=>`<div style="display:flex;align-items:baseline;gap:26px;padding:22px 0;border-bottom:1px solid rgba(11,16,32,0.12);"><div class="serif" style="font-size:40px;color:var(--violet);flex:none;width:70px;">${x[0]}</div><div class="t-primary" style="font-size:32px;font-weight:700;flex:none;width:220px;">${x[1]}</div><div class="t-mute" style="font-size:22px;">${x[2]}</div></div>`).join('')}
+        </div>
+        ${foot('<div class="cats">DM TO START →</div>')}`;
+    }
+
+    else if(concept==='booking'){
+      R.innerHTML=`<div class="grid"></div><div class="glow" style="top:-140px;left:50%;transform:translateX(-50%);"></div>
+        <div class="topbar"><div class="mono" style="font-size:12px;color:var(--lime);">● NOW BOOKING</div><div class="mono t-mute" style="font-size:11px;">2026 · KOCHI</div></div>
+        <div style="position:absolute;top:0;bottom:0;left:80px;right:80px;display:flex;flex-direction:column;justify-content:center;">
+          <div class="serif t-primary" style="font-size:120px;">Now booking<br><span class="em">2026</span>.</div>
+          <div class="t-mute" style="font-family:Geist;font-size:26px;margin-top:26px;">A few build slots left this quarter. Websites, apps & brands.</div>
+          <div style="margin-top:44px;"><span class="pill">DM to start <span>→</span></span></div>
+        </div>
+        ${foot('<div class="cats">WEB · APPS · BRAND · AI</div>')}`;
+    }
+  </script>
+</body>
+</html>

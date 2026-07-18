@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500;600;700;800;900&family=Geist+Mono:wght@400;500;600&display=swap');
+  :root{
+    --ink:#0B1020; --ink-deep:#06091A; --canvas:#F5F4F0;
+    --violet:#6C5CE7; --violet-soft:#8B7BF0; --violet-deep:#4A3DC9;
+    --lime:#D4FF4F; --graphite:#5B6475; --graphite-soft:#8B95A8; --red:#FF5A5F;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html,body{background:#000;}
+  .stage{position:relative;width:1080px;height:1350px;overflow:hidden;font-family:'Geist',sans-serif;-webkit-font-smoothing:antialiased;}
+  .stage[data-theme="dark"]{background:var(--ink);}
+  .stage[data-theme="canvas"]{background:var(--canvas);}
+  .stage[data-theme="gradient"]{background:radial-gradient(125% 95% at 50% -6%, #4636b0 0%, #241d63 34%, #0e1230 70%, #0B1020 100%);}
+  .grid{position:absolute;inset:0;pointer-events:none;background-size:64px 64px;}
+  .stage[data-theme="dark"] .grid,.stage[data-theme="gradient"] .grid{background-image:linear-gradient(to right,rgba(245,244,240,0.03) 1px,transparent 1px),linear-gradient(to bottom,rgba(245,244,240,0.03) 1px,transparent 1px);}
+  .stage[data-theme="canvas"] .grid{background-image:linear-gradient(to right,rgba(11,16,32,0.035) 1px,transparent 1px),linear-gradient(to bottom,rgba(11,16,32,0.035) 1px,transparent 1px);}
+  .glow{position:absolute;width:820px;height:820px;border-radius:50%;filter:blur(34px);pointer-events:none;background:radial-gradient(circle,rgba(108,92,231,0.28),rgba(108,92,231,0) 66%);}
+
+  .t-primary{color:var(--canvas);} .stage[data-theme="canvas"] .t-primary{color:var(--ink);}
+  .t-mute{color:var(--graphite-soft);} .stage[data-theme="canvas"] .t-mute{color:var(--graphite);}
+  .word{font-family:'Instrument Serif';font-style:italic;font-size:27px;line-height:1;}
+  .word .studio{background:linear-gradient(90deg,var(--violet),var(--violet-soft));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;}
+  .stage[data-theme="canvas"] .word{color:var(--ink);} .stage[data-theme="dark"] .word,.stage[data-theme="gradient"] .word{color:var(--canvas);}
+  .mono{font-family:'Geist Mono';font-weight:500;letter-spacing:0.2em;text-transform:uppercase;}
+  .serif{font-family:'Instrument Serif';font-weight:400;line-height:1.0;letter-spacing:-0.02em;}
+  .em{font-style:italic;color:var(--violet-soft);} .stage[data-theme="canvas"] .em{color:var(--violet);}
+  .lime{color:var(--lime);}
+
+  .topbar{position:absolute;top:60px;left:80px;right:80px;display:flex;justify-content:space-between;align-items:center;z-index:8;}
+  .ctarow{display:flex;align-items:center;gap:16px;}
+  .cta{display:inline-flex;align-items:center;gap:11px;font-family:'Geist';font-weight:700;font-size:19px;letter-spacing:0.01em;padding:22px 36px;border-radius:44px;background:var(--lime);color:var(--ink);box-shadow:0 14px 34px rgba(212,255,79,0.25);}
+  .ghost{display:inline-flex;align-items:center;gap:9px;font-family:'Geist';font-weight:600;font-size:18px;padding:21px 30px;border-radius:44px;border:1.5px solid rgba(245,244,240,0.3);color:var(--canvas);}
+  .stage[data-theme="canvas"] .ghost{border-color:rgba(11,16,32,0.25);color:var(--ink);}
+
+  .browser{border-radius:15px;overflow:hidden;border:1px solid rgba(245,244,240,0.14);box-shadow:0 40px 80px rgba(0,0,0,0.5),0 16px 40px rgba(108,92,231,0.3);background:#0e0e14;}
+  .stage[data-theme="canvas"] .browser{box-shadow:0 40px 80px rgba(11,16,32,0.22),0 14px 30px rgba(108,92,231,0.16);border-color:rgba(11,16,32,0.10);}
+  .browser .bar{height:36px;display:flex;align-items:center;gap:8px;padding:0 15px;background:#191922;}
+  .browser .bar .b{width:10px;height:10px;border-radius:50%;} .b1{background:#ff5f57;}.b2{background:#febc2e;}.b3{background:#28c840;}
+  .browser .bar .url{margin-left:12px;font-family:'Geist Mono';font-size:10.5px;color:#8B95A8;background:rgba(255,255,255,0.06);padding:5px 12px;border-radius:6px;}
+  .browser img{display:block;width:100%;}
+  .phone{border-radius:34px;background:#0d0d12;padding:9px;border:1px solid rgba(245,244,240,0.12);box-shadow:0 30px 55px rgba(0,0,0,0.5),0 12px 26px rgba(108,92,231,0.36);}
+  .phone .ps{border-radius:26px;overflow:hidden;background:#0e0e14;position:relative;} .phone .ps img{display:block;width:100%;}
+  .phone .island{position:absolute;top:11px;left:50%;transform:translateX(-50%);width:66px;height:17px;background:#000;border-radius:11px;z-index:2;}
+
+  .badge{display:inline-flex;align-items:center;gap:9px;font-family:'Geist Mono';font-weight:600;font-size:14px;letter-spacing:0.18em;text-transform:uppercase;padding:11px 20px;border-radius:999px;}
+  .badge.red{background:var(--red);color:#fff;} .badge.lime{background:var(--lime);color:var(--ink);} .badge.violet{background:var(--violet);color:#fff;}
+  .dotpulse{width:9px;height:9px;border-radius:50%;background:currentColor;}
+  #root{position:absolute;inset:0;}
+</style>
+</head>
+<body>
+  <div class="stage" id="stage"><div id="root"></div></div>
+  <script>
+    const P = new URLSearchParams(location.search);
+    const cafe = P.get('cafe') || 'noir';
+    const concept = P.get('concept') || 'ex';
+    const CAFES = {
+      noir:{theme:'dark',name:'Zelexto Café'}, analog:{theme:'dark',name:'Zelexto Roastery'},
+      smash:{theme:'dark',name:'Zelexto Smash'}, neon:{theme:'gradient',name:'Zelexto Pulse'},
+      linen:{theme:'canvas',name:'Zelexto Nordic'}, bloom:{theme:'canvas',name:'Bloom Bakery'},
+      garden:{theme:'canvas',name:'Zelexto Garden'}, hearth:{theme:'canvas',name:'Zelexto Hearth'},
+      solene:{theme:'canvas',name:'Zelexto Solene'},
+    };
+    const c = CAFES[cafe]; const desk=`shots/${cafe}/desktop-hero.png`, mob=`shots/${cafe}/mobile-hero.png`;
+    const themeOverride = P.get('theme'); if(themeOverride) c.theme = themeOverride;
+    const stage=document.getElementById('stage'); stage.dataset.theme=c.theme;
+    const R=document.getElementById('root');
+    const wm='<div class="word t-primary">zelexto<span class="studio">.studio</span></div>';
+    const grid='<div class="grid"></div>';
+    const cta=(label)=>`<div class="ctarow"><div class="cta">${label} <span>→</span></div><div class="ghost">Contact</div></div>`;
+    const P_LAND='₹9,999',P_BIZ='₹14,999',P_PREM='₹24,999+',P_STORE='₹29,999+';
+
+    if (concept==='ex') {
+      R.innerHTML = `${grid}<div class="glow" style="top:-160px;right:-180px;"></div>
+        <div class="topbar">${wm}<div class="mono t-mute" style="font-size:11px;">NO OFFENSE TO THE EX</div></div>
+        <div style="position:absolute;top:170px;left:80px;width:940px;">
+          <div class="badge violet" style="margin-bottom:26px;">☕ CAFÉ GLOW-UP</div>
+          <div class="serif t-primary" style="font-size:92px;">We'll make your café look better than your <span class="em">ex</span>.</div>
+          <div class="t-mute" style="font-family:Geist;font-size:24px;margin-top:24px;">Closure is overrated. A website that actually converts? Priceless. 💔 → 💻</div>
+        </div>
+        <div style="position:absolute;bottom:250px;right:60px;width:600px;transform:rotate(-3deg);"><div class="browser"><div class="bar"><span class="b b1"></span><span class="b b2"></span><span class="b b3"></span><span class="url">zelexto.studio/${cafe}</span></div><img src="${desk}"></div></div>
+        <div style="position:absolute;bottom:80px;left:80px;">${cta('Build Your Site')}</div>`;
+    }
+
+    else if (concept==='transfer') {
+      R.innerHTML = `${grid}<div class="glow" style="top:-160px;left:50%;transform:translateX(-50%);"></div>
+        <div class="topbar">${wm}<div class="mono t-mute" style="font-size:11px;">TRANSFER WINDOW · OPEN</div></div>
+        <div style="position:absolute;top:150px;left:80px;width:920px;">
+          <div class="badge red" style="margin-bottom:24px;"><span class="dotpulse"></span>HERE WE GO! · OFFICIAL</div>
+          <div class="serif t-primary" style="font-size:82px;">${c.name} has signed<br>with <span class="em">zelexto.studio</span>.</div>
+          <div class="t-mute" style="font-family:Geist;font-size:22px;margin-top:20px;">Deal reached. Medical passed. Menu online. ✍️🚨</div>
+        </div>
+        <div style="position:absolute;top:620px;left:80px;right:80px;background:rgba(255,255,255,0.05);border:1px solid rgba(245,244,240,0.14);border-radius:20px;padding:34px 40px;">
+          <div class="mono t-mute" style="font-size:12px;margin-bottom:22px;">OFFICIAL DEAL SHEET</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:26px 40px;">
+            <div><div class="mono t-mute" style="font-size:11px;">TRANSFER FEE</div><div class="t-primary" style="font-size:34px;font-weight:800;">${P_BIZ}</div></div>
+            <div><div class="mono t-mute" style="font-size:11px;">DELIVERED IN</div><div class="t-primary" style="font-size:34px;font-weight:800;">7 days</div></div>
+            <div><div class="mono t-mute" style="font-size:11px;">CONTRACT</div><div class="t-primary" style="font-size:34px;font-weight:800;">5 pages</div></div>
+            <div><div class="mono t-mute" style="font-size:11px;">STATUS</div><div style="font-size:34px;font-weight:800;color:var(--lime);">✅ Confirmed</div></div>
+          </div>
+        </div>
+        <div style="position:absolute;bottom:80px;left:80px;">${cta('Sign the Deal')}</div>`;
+    }
+
+    else if (concept==='scoreboard') {
+      R.innerHTML = `${grid}<div class="glow" style="top:-180px;left:50%;transform:translateX(-50%);"></div>
+        <div class="topbar">${wm}<div class="badge lime" style="font-size:12px;padding:9px 16px;">● WEBSITE OF THE MATCH</div></div>
+        <div style="position:absolute;top:230px;left:80px;right:80px;text-align:center;">
+          <div class="mono t-mute" style="font-size:13px;margin-bottom:30px;">FULL TIME</div>
+          <div style="display:flex;align-items:center;justify-content:center;gap:40px;">
+            <div style="text-align:right;width:340px;"><div class="serif t-primary" style="font-size:44px;line-height:1;">Your<br>Café</div></div>
+            <div style="display:flex;align-items:center;gap:20px;"><div style="font-size:120px;font-weight:900;color:var(--lime);font-family:Geist;">3</div><div class="t-mute" style="font-size:60px;font-weight:800;">–</div><div style="font-size:120px;font-weight:900;font-family:Geist;" class="t-mute">0</div></div>
+            <div style="text-align:left;width:340px;"><div class="serif t-mute" style="font-size:44px;line-height:1;">No<br>Website</div></div>
+          </div>
+        </div>
+        <div style="position:absolute;top:560px;left:140px;right:140px;">
+          ${[['⚽ Goal 1','A menu people can actually read'],['⚽ Goal 2','Found on Google, not just the feed'],['⚽ Goal 3','Bookings & orders, 24/7']].map(r=>`<div style="display:flex;justify-content:space-between;align-items:center;padding:18px 0;border-bottom:1px solid rgba(245,244,240,0.12);"><div class="t-primary" style="font-weight:700;font-size:20px;">${r[0]}</div><div class="t-mute" style="font-size:18px;">${r[1]}</div></div>`).join('')}
+        </div>
+        <div style="position:absolute;bottom:170px;left:80px;" class="badge violet" >🎟️ Tickets from ${P_LAND}</div>
+        <div style="position:absolute;bottom:80px;left:80px;">${cta('Kick Off')}</div>`;
+    }
+
+    else if (concept==='menu') {
+      const items=[['Landing Page','One-page. One punch.',P_LAND,false],['Business Website','Up to 5 pages. Fan favourite.',P_BIZ,true],['Premium Website','Custom & fancy.',P_PREM,false],['Online Store','Sell while you sleep.',P_STORE,false]];
+      R.innerHTML = `${grid}
+        <div class="topbar">${wm}<div class="mono t-mute" style="font-size:11px;">EST · MMXXVI · KOCHI</div></div>
+        <div style="position:absolute;top:150px;left:80px;right:80px;text-align:center;">
+          <div class="mono" style="font-size:13px;color:var(--lime);margin-bottom:14px;">✦ TODAY'S SPECIALS ✦</div>
+          <div class="serif t-primary" style="font-size:74px;">The <span class="em">Website</span> Menu</div>
+          <div class="t-mute" style="font-family:Geist;font-size:20px;margin-top:12px;">Freshly brewed. No stale templates. No hidden charges.</div>
+        </div>
+        <div style="position:absolute;top:430px;left:110px;right:110px;">
+          ${items.map(it=>`<div style="display:flex;align-items:baseline;gap:14px;padding:24px 0;border-bottom:1px dashed ${c.theme==='canvas'?'rgba(11,16,32,0.2)':'rgba(245,244,240,0.18)'};">
+            <div style="flex:none;"><div class="t-primary" style="font-size:30px;font-weight:700;font-family:Geist;">${it[0]} ${it[3]?'<span style="color:var(--lime);font-size:16px;font-weight:600;">★ most ordered</span>':''}</div><div class="t-mute" style="font-size:17px;margin-top:2px;">${it[1]}</div></div>
+            <div style="flex:1;border-bottom:2px dotted ${c.theme==='canvas'?'rgba(11,16,32,0.18)':'rgba(245,244,240,0.16)'};margin:0 6px 8px;"></div>
+            <div class="serif t-primary" style="flex:none;font-size:40px;">${it[2]}</div></div>`).join('')}
+        </div>
+        <div style="position:absolute;bottom:80px;left:0;right:0;text-align:center;"><div style="display:inline-flex;">${cta('Build Your Own Site')}</div></div>`;
+    }
+
+    else if (concept==='match') {
+      R.innerHTML = `${grid}<div class="glow" style="top:120px;left:50%;transform:translateX(-50%);"></div>
+        <div class="topbar">${wm}<div class="mono t-mute" style="font-size:11px;">SWIPE RIGHT</div></div>
+        <div style="position:absolute;top:150px;left:0;right:0;text-align:center;">
+          <div class="serif" style="font-size:88px;background:linear-gradient(90deg,var(--violet-soft),var(--lime));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;">It's a match!</div>
+          <div class="t-mute" style="font-family:Geist;font-size:23px;margin-top:8px;">Your café swiped right on a real website. 💜</div>
+        </div>
+        <div style="position:absolute;top:470px;left:0;right:0;display:flex;justify-content:center;align-items:center;gap:0;">
+          <div style="width:250px;transform:rotate(-6deg);z-index:1;"><div class="phone" style="width:250px;"><div class="ps"><div class="island"></div><img src="${mob}"></div></div></div>
+          <div style="width:90px;height:90px;border-radius:50%;background:var(--lime);display:flex;align-items:center;justify-content:center;font-size:44px;margin:0 -20px;z-index:3;box-shadow:0 0 40px rgba(212,255,79,0.5);">💜</div>
+          <div style="width:250px;transform:rotate(6deg);z-index:1;border-radius:30px;background:linear-gradient(150deg,var(--violet),var(--violet-deep));height:520px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;padding:30px;box-shadow:0 30px 55px rgba(108,92,231,0.5);">
+            <div class="serif" style="font-size:56px;">z.</div><div style="font-family:Instrument Serif;font-style:italic;font-size:30px;margin-top:8px;">zelexto.studio</div>
+            <div class="mono" style="font-size:11px;margin-top:16px;opacity:0.9;">WEB · APPS · BRAND</div>
+            <div style="margin-top:22px;font-size:15px;text-align:center;opacity:0.95;">Looking for: a café ready<br>to stop hiding online.</div>
+          </div>
+        </div>
+        <div style="position:absolute;bottom:80px;left:0;right:0;text-align:center;"><div style="display:inline-flex;">${cta('Start Building')}</div></div>`;
+    }
+
+    else if (concept==='breaking') {
+      R.innerHTML = `
+        <div style="position:absolute;inset:0;"><img src="${desk}" style="width:100%;height:100%;object-fit:cover;object-position:top center;"></div>
+        <div style="position:absolute;inset:0;background:linear-gradient(to bottom,rgba(6,9,26,0.82) 0%,rgba(6,9,26,0.3) 22%,rgba(6,9,26,0.35) 55%,rgba(6,9,26,0.95) 82%,rgba(6,9,26,0.99) 100%);"></div>
+        <div class="topbar"><div class="word" style="color:var(--canvas);">zelexto<span class="studio">.studio</span></div><div class="badge red" style="font-size:12px;"><span class="dotpulse"></span>LIVE</div></div>
+        <div style="position:absolute;bottom:250px;left:0;right:0;">
+          <div style="display:inline-block;background:var(--red);color:#fff;font-family:Geist;font-weight:800;font-size:22px;letter-spacing:0.04em;padding:12px 26px;margin-left:80px;">BREAKING NEWS</div>
+          <div style="background:rgba(6,9,26,0.72);border-top:1px solid rgba(245,244,240,0.12);padding:28px 80px;margin-top:0;">
+            <div class="serif" style="color:var(--canvas);font-size:56px;line-height:1.02;">Local café stops losing customers<br>to a <span class="em">dead Instagram link</span>.</div>
+          </div>
+          <div style="background:var(--lime);color:var(--ink);font-family:Geist Mono;font-weight:600;font-size:15px;letter-spacing:0.1em;padding:12px 80px;white-space:nowrap;overflow:hidden;">MENU NOW ONLINE • CUSTOMERS CAN ACTUALLY FIND THEM • WEBSITES FROM ${P_BIZ} • BOOKINGS UP • ★ ZELEXTO.STUDIO ★</div>
+        </div>
+        <div style="position:absolute;bottom:80px;left:80px;">${cta('Build Your Site')}</div>`;
+    }
+
+    else if (concept==='tierlist') {
+      const rows=[['S','var(--lime)','A real Zelexto website (menu, gallery, bookings)'],['A','#7CD97C','Website + Google Business profile'],['B','#F5C451','A Linktree with your menu as a PDF'],['C','#F59E51','“DM us for the menu” 🙏'],['F','var(--red)','“We’re on Instagram!” 💀']];
+      R.innerHTML = `${grid}
+        <div class="topbar">${wm}<div class="mono t-mute" style="font-size:11px;">RANK YOUR CAFÉ</div></div>
+        <div style="position:absolute;top:140px;left:80px;right:80px;">
+          <div class="serif t-primary" style="font-size:66px;margin-bottom:8px;">Café web-presence <span class="em">tier list</span></div>
+          <div class="t-mute" style="font-family:Geist;font-size:20px;margin-bottom:34px;">Be honest. Where's your café right now?</div>
+          ${rows.map(r=>`<div style="display:flex;align-items:stretch;gap:16px;margin-bottom:14px;">
+            <div style="flex:none;width:92px;border-radius:14px;background:${r[1]};color:#0B1020;font-family:Geist;font-weight:900;font-size:46px;display:flex;align-items:center;justify-content:center;">${r[0]}</div>
+            <div style="flex:1;border-radius:14px;background:${c.theme==='canvas'?'rgba(11,16,32,0.05)':'rgba(245,244,240,0.06)'};border:1px solid ${c.theme==='canvas'?'rgba(11,16,32,0.1)':'rgba(245,244,240,0.12)'};display:flex;align-items:center;padding:0 28px;"><div class="t-primary" style="font-size:23px;font-weight:600;">${r[2]}</div></div>
+          </div>`).join('')}
+        </div>
+        <div style="position:absolute;bottom:80px;left:80px;">${cta('Get to S-Tier')}</div>`;
+    }
+  </script>
+</body>
+</html>

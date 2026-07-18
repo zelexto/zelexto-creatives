@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600;700;800;900&family=Geist+Mono:wght@400;500&display=swap');
+  :root{--ink:#0B1020;--canvas:#F6F5F1;--violet:#6C5CE7;--violet-soft:#8B7BF0;--violet-deep:#4A3DC9;--lime:#C6F23A;--lime-deep:#A9D62A;--graphite:#5B6475;--graphite-soft:#8B95A8;--red:#F5566B;--sky:#7FB2F0;--peach:#F2C6A0;--teal:#3FC7B4;}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html,body{background:#000;}
+  .stage{position:relative;width:1080px;height:1350px;overflow:hidden;background:var(--canvas);font-family:'Geist',sans-serif;-webkit-font-smoothing:antialiased;}
+  .logo{position:absolute;top:56px;left:70px;font-family:'Instrument Serif';font-style:italic;font-size:30px;color:var(--ink);z-index:5;}
+  .logo .s{background:linear-gradient(90deg,var(--violet),var(--violet-soft));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;}
+  .pageno{position:absolute;top:62px;right:70px;font-family:'Geist Mono';font-size:13px;letter-spacing:0.18em;color:var(--graphite-soft);z-index:5;}
+  .head{position:absolute;top:150px;left:80px;right:80px;text-align:center;font-family:'Geist';font-weight:700;font-size:52px;line-height:1.14;letter-spacing:-0.02em;color:var(--ink);z-index:4;}
+  .head b{color:var(--violet);font-weight:800;}
+  .sub{position:absolute;left:110px;right:110px;text-align:center;font-family:'Geist';font-weight:400;font-size:26px;line-height:1.4;color:var(--graphite);z-index:4;}
+  .art{position:absolute;left:0;right:0;display:flex;justify-content:center;}
+  .swipe{position:absolute;bottom:64px;right:74px;font-family:'Geist Mono';font-size:13px;letter-spacing:0.16em;text-transform:uppercase;color:var(--graphite-soft);display:flex;align-items:center;gap:8px;z-index:5;}
+  .swipe .a{color:var(--violet);font-size:16px;}
+  .datepill{position:absolute;bottom:60px;right:70px;background:var(--ink);color:#fff;font-family:'Geist';font-weight:600;font-size:20px;padding:14px 26px;border-radius:14px;z-index:5;}
+  .cta{position:absolute;bottom:150px;left:0;right:0;text-align:center;z-index:5;}
+  .cta .btn{display:inline-flex;align-items:center;gap:12px;background:var(--ink);color:#fff;font-family:'Geist';font-weight:700;font-size:24px;padding:22px 40px;border-radius:44px;}
+  .cta .btn .a{color:var(--lime);}
+  svg{display:block;}
+</style>
+</head>
+<body>
+  <div class="stage" id="stage"></div>
+  <script>
+    const P=new URLSearchParams(location.search);const n=parseInt(P.get('slide')||'1',10);
+    const stage=document.getElementById('stage');
+    const logo=`<div class="logo">zelexto<span class="s">.studio</span></div>`;
+    const pageno=(i)=>`<div class="pageno">${String(i).padStart(2,'0')} / 08</div>`;
+    const swipe=`<div class="swipe">Swipe <span class="a">→</span></div>`;
+
+    // ---------- flat SVG scenes ----------
+    const groundEl=(cx,cy,rx)=>`<ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="20" fill="#e8e6de"/>`;
+    // simple character head+body
+    function guy(x,y,pose){ // pose: 'think','happy','shrug','point'
+      const arm = pose==='happy' ? '<path d="M96 44 q26 -30 40 -8" stroke="#6C5CE7" stroke-width="14" fill="none" stroke-linecap="round"/>' :
+                  pose==='think' ? '<path d="M92 46 q30 6 34 -18" stroke="#6C5CE7" stroke-width="14" fill="none" stroke-linecap="round"/>' :
+                  '<path d="M22 44 q-24 -6 -30 12" stroke="#6C5CE7" stroke-width="14" fill="none" stroke-linecap="round"/><path d="M96 44 q24 -6 30 12" stroke="#6C5CE7" stroke-width="14" fill="none" stroke-linecap="round"/>';
+      return `<g transform="translate(${x},${y})">
+        <rect x="14" y="30" width="92" height="96" rx="30" fill="#6C5CE7"/>
+        ${arm}
+        <circle cx="60" cy="-6" r="42" fill="#F2C6A0"/>
+        <path d="M20 -18 a40 40 0 0 1 80 0 q-40 -34 -80 0z" fill="#2b2440"/>
+        <circle cx="46" cy="-6" r="5" fill="#0B1020"/><circle cx="74" cy="-6" r="5" fill="#0B1020"/>
+        ${pose==='happy'?'<path d="M46 14 q14 14 28 0" stroke="#0B1020" stroke-width="4" fill="none" stroke-linecap="round"/>':pose==='think'?'<path d="M50 16 h20" stroke="#0B1020" stroke-width="4" stroke-linecap="round"/>':'<path d="M48 16 q12 -8 24 0" stroke="#0B1020" stroke-width="4" fill="none" stroke-linecap="round"/>'}
+      </g>`;
+    }
+
+    const SCENES={
+      // storefront with blank sign + question marks
+      cover:`<svg width="720" height="440" viewBox="0 0 720 440">
+        ${groundEl(360,410,250)}
+        <g>
+          <rect x="230" y="150" width="260" height="240" rx="10" fill="#fff" stroke="#0B1020" stroke-width="5"/>
+          <path d="M214 150 h292 l-20 44 h-252 z" fill="#6C5CE7"/>
+          <path d="M244 150 l-14 44 M300 150 l-14 44 M356 150 l-14 44 M412 150 l-14 44 M468 150 l-14 44" stroke="#fff" stroke-width="10" opacity=".6"/>
+          <rect x="286" y="86" width="148" height="52" rx="8" fill="#F6F5F1" stroke="#0B1020" stroke-width="4"/>
+          <text x="360" y="124" font-family="Geist" font-weight="800" font-size="40" fill="#8B95A8" text-anchor="middle">?</text>
+          <rect x="326" y="280" width="68" height="110" rx="6" fill="#8B7BF0"/>
+          <circle cx="380" cy="335" r="5" fill="#fff"/>
+          <rect x="252" y="230" width="56" height="46" rx="6" fill="#cfe3ff" stroke="#0B1020" stroke-width="3"/>
+          <rect x="412" y="230" width="56" height="46" rx="6" fill="#cfe3ff" stroke="#0B1020" stroke-width="3"/>
+        </g>
+        <text x="150" y="150" font-family="Geist" font-weight="800" font-size="64" fill="#6C5CE7">?</text>
+        <text x="540" y="110" font-family="Geist" font-weight="800" font-size="48" fill="#8B7BF0">?</text>
+        <text x="560" y="250" font-family="Geist" font-weight="800" font-size="72" fill="#C6F23A" stroke="#0B1020" stroke-width="2">?</text>
+        ${guy(96,300,'shrug')}
+      </svg>`,
+      // phone with search + magnifier
+      search:`<svg width="640" height="430" viewBox="0 0 640 430">
+        ${groundEl(320,405,210)}
+        <rect x="210" y="40" width="220" height="360" rx="34" fill="#0B1020"/>
+        <rect x="224" y="58" width="192" height="324" rx="22" fill="#fff"/>
+        <rect x="244" y="86" width="152" height="44" rx="22" fill="#F0EFE9" stroke="#c9c6bd" stroke-width="2"/>
+        <circle cx="266" cy="108" r="9" fill="none" stroke="#6C5CE7" stroke-width="4"/><line x1="273" y1="115" x2="282" y2="124" stroke="#6C5CE7" stroke-width="4" stroke-linecap="round"/>
+        <text x="292" y="115" font-family="Geist" font-weight="500" font-size="17" fill="#5B6475">your business…</text>
+        <rect x="244" y="150" width="152" height="30" rx="8" fill="#EDEBE4"/>
+        <rect x="244" y="192" width="152" height="30" rx="8" fill="#EDEBE4"/>
+        <rect x="244" y="234" width="110" height="30" rx="8" fill="#EDEBE4"/>
+        <g transform="translate(430,250)">
+          <circle cx="0" cy="0" r="70" fill="none" stroke="#C6F23A" stroke-width="20"/>
+          <circle cx="0" cy="0" r="52" fill="rgba(198,242,58,0.18)"/>
+          <line x1="50" y1="50" x2="104" y2="104" stroke="#C6F23A" stroke-width="26" stroke-linecap="round"/>
+          <line x1="50" y1="50" x2="104" y2="104" stroke="#0B1020" stroke-width="6" stroke-linecap="round"/>
+          <circle cx="0" cy="0" r="70" fill="none" stroke="#0B1020" stroke-width="5"/>
+        </g>
+      </svg>`,
+      // rented land: phone locked + cloud house
+      rented:`<svg width="680" height="430" viewBox="0 0 680 430">
+        ${groundEl(340,405,230)}
+        <ellipse cx="360" cy="250" rx="200" ry="70" fill="#dfe9f7"/>
+        <ellipse cx="220" cy="240" rx="70" ry="34" fill="#eaf1fb"/><ellipse cx="500" cy="248" rx="80" ry="38" fill="#eaf1fb"/>
+        <g transform="translate(300,120)">
+          <path d="M0 90 l60 -60 l60 60 z" fill="#F5566B"/>
+          <rect x="16" y="88" width="88" height="80" fill="#fff" stroke="#0B1020" stroke-width="4"/>
+          <rect x="48" y="118" width="26" height="50" fill="#8B7BF0"/>
+          <path d="M0 90 l60 -60 l60 60" fill="none" stroke="#0B1020" stroke-width="4"/>
+        </g>
+        <g transform="translate(430,150)">
+          <rect x="0" y="0" width="150" height="250" rx="26" fill="#0B1020"/>
+          <rect x="12" y="16" width="126" height="218" rx="16" fill="#20131a"/>
+          <g transform="translate(75,120)">
+            <rect x="-34" y="-6" width="68" height="52" rx="10" fill="#F5566B"/>
+            <path d="M-20 -6 v-14 a20 20 0 0 1 40 0 v14" fill="none" stroke="#F5566B" stroke-width="9"/>
+            <circle cx="0" cy="18" r="7" fill="#20131a"/>
+          </g>
+          <text x="75" y="200" font-family="Geist" font-weight="700" font-size="15" fill="#F5566B" text-anchor="middle">account locked</text>
+        </g>
+      </svg>`,
+      // 24/7: moon + laptop OPEN + zzz
+      always:`<svg width="660" height="430" viewBox="0 0 660 430">
+        ${groundEl(330,405,220)}
+        <circle cx="130" cy="110" r="56" fill="#C6F23A"/><circle cx="152" cy="96" r="52" fill="#F6F5F1"/>
+        <text x="470" y="90" font-family="Geist" font-weight="800" font-size="30" fill="#8B95A8">z</text>
+        <text x="500" y="66" font-family="Geist" font-weight="800" font-size="40" fill="#8B95A8">z</text>
+        <text x="540" y="40" font-family="Geist" font-weight="800" font-size="52" fill="#8B95A8">z</text>
+        <g transform="translate(230,180)">
+          <rect x="0" y="0" width="240" height="150" rx="12" fill="#0B1020"/>
+          <rect x="12" y="12" width="216" height="126" rx="6" fill="#141a35"/>
+          <rect x="-24" y="150" width="288" height="20" rx="8" fill="#2a3050"/>
+          <g transform="translate(120,75)">
+            <circle cx="0" cy="0" r="46" fill="rgba(198,242,58,0.16)"/>
+            <text x="0" y="10" font-family="Geist" font-weight="800" font-size="30" fill="#C6F23A" text-anchor="middle">OPEN</text>
+          </g>
+        </g>
+      </svg>`,
+      // trust: shield check vs doubt
+      trust:`<svg width="680" height="420" viewBox="0 0 680 420">
+        ${groundEl(340,400,230)}
+        <g transform="translate(360,60)">
+          <path d="M0 0 l130 34 v120 q0 120 -130 176 q-130 -56 -130 -176 v-120 z" fill="#C6F23A"/>
+          <path d="M0 0 l130 34 v120 q0 120 -130 176 q-130 -56 -130 -176 v-120 z" fill="none" stroke="#0B1020" stroke-width="5"/>
+          <path d="M-54 168 l40 42 l84 -96" fill="none" stroke="#0B1020" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <g transform="translate(120,150)">
+          <rect x="0" y="0" width="150" height="150" rx="18" fill="#fff" stroke="#c9c6bd" stroke-width="4" stroke-dasharray="10 8"/>
+          <text x="75" y="98" font-family="Geist" font-weight="800" font-size="70" fill="#c9c6bd" text-anchor="middle">?</text>
+          <text x="75" y="184" font-family="Geist" font-weight="600" font-size="17" fill="#8B95A8" text-anchor="middle">no website</text>
+        </g>
+      </svg>`,
+      // one link: phone with stacked cards
+      onelink:`<svg width="620" height="440" viewBox="0 0 620 440">
+        ${groundEl(310,415,200)}
+        <rect x="200" y="30" width="220" height="380" rx="34" fill="#0B1020"/>
+        <rect x="214" y="48" width="192" height="344" rx="22" fill="#fff"/>
+        <rect x="250" y="72" width="120" height="16" rx="8" fill="#0B1020"/>
+        ${[['Menu','#6C5CE7'],['Gallery','#3FC7B4'],['Location','#7FB2F0'],['Contact','#F5566B'],['Book a table','#C6F23A']].map((c,i)=>`<g transform="translate(236,${110+i*54})"><rect x="0" y="0" width="148" height="42" rx="11" fill="${c[1]}"/><text x="16" y="28" font-family="Geist" font-weight="700" font-size="18" fill="${c[0]==='Book a table'?'#0B1020':'#fff'}">${c[0]}</text></g>`).join('')}
+      </svg>`,
+      // bar chart
+      chart:`<svg width="760" height="420" viewBox="0 0 760 420">
+        <line x1="90" y1="360" x2="700" y2="360" stroke="#c9c6bd" stroke-width="3"/>
+        <g transform="translate(180,0)">
+          <rect x="0" y="70" width="150" height="290" rx="10" fill="#F5566B"/>
+          <text x="75" y="52" font-family="Geist" font-weight="800" font-size="26" fill="#F5566B" text-anchor="middle">Ongoing</text>
+          <text x="75" y="392" font-family="Geist" font-weight="600" font-size="19" fill="#5B6475" text-anchor="middle">Customers lost</text>
+          <text x="75" y="416" font-family="Geist" font-weight="400" font-size="15" fill="#8B95A8" text-anchor="middle">to no website</text>
+        </g>
+        <g transform="translate(430,0)">
+          <rect x="0" y="250" width="150" height="110" rx="10" fill="#A9D62A"/>
+          <text x="75" y="232" font-family="Geist" font-weight="800" font-size="26" fill="#0B1020" text-anchor="middle">₹14,999</text>
+          <text x="75" y="392" font-family="Geist" font-weight="600" font-size="19" fill="#5B6475" text-anchor="middle">A Zelexto site</text>
+          <text x="75" y="416" font-family="Geist" font-weight="400" font-size="15" fill="#8B95A8" text-anchor="middle">one-time, from</text>
+        </g>
+      </svg>`,
+      // cta rocket + happy guy
+      cta:`<svg width="620" height="400" viewBox="0 0 620 400">
+        ${groundEl(310,380,200)}
+        <g transform="translate(360,60)">
+          <path d="M40 0 c40 20 60 70 60 130 l-30 46 h-60 l-30 -46 c0 -60 20 -110 60 -130z" fill="#fff" stroke="#0B1020" stroke-width="5"/>
+          <circle cx="40" cy="86" r="24" fill="#7FB2F0" stroke="#0B1020" stroke-width="4"/>
+          <path d="M10 150 l-34 20 l24 -60z" fill="#6C5CE7" stroke="#0B1020" stroke-width="4"/>
+          <path d="M70 150 l34 20 l-24 -60z" fill="#6C5CE7" stroke="#0B1020" stroke-width="4"/>
+          <path d="M18 176 q22 60 44 0" fill="#C6F23A"/>
+          <path d="M28 176 q12 40 24 0" fill="#F5566B"/>
+        </g>
+        ${guy(80,220,'happy')}
+      </svg>`,
+    };
+
+    const S={
+      1:{kind:'cover',head:'Do you <b>really</b> need a website in 2026?',sub:'A 60-second explainer for every business owner ↓',art:'cover',artTop:560},
+      2:{kind:'point',head:'Step 1: people <b>Google</b> you.',sub:'Before they visit, call, or buy — they search your name first.',art:'search',artTop:600},
+      3:{kind:'point',head:'Instagram is <b>rented</b> land.',sub:'Algorithms change. Accounts get locked. You don’t own the audience.',art:'rented',artTop:600},
+      4:{kind:'point',head:'A website works <b>24/7</b>.',sub:'It sells while you sleep — even when the shutters are down.',art:'always',artTop:600},
+      5:{kind:'point',head:'It makes you look <b>legit</b>.',sub:'A real site builds instant trust. No site? “Are they even still open?”',art:'trust',artTop:600},
+      6:{kind:'point',head:'<b>One link</b> for everything.',sub:'Menu, photos, location, contact & bookings — all in one place.',art:'onelink',artTop:580},
+      7:{kind:'chart',head:'And it costs <b>less</b> than the customers you lose.',sub:'A complete, custom website starts at just ₹14,999.',art:'chart',artTop:640},
+      8:{kind:'cta',head:'So… do you need a website?',sub:'Zelexto builds fast, premium websites for every kind of business.',art:'cta',artTop:640},
+    };
+    const s=S[n];
+    let html=logo+pageno(n);
+    if(s.kind==='cta'){
+      html+=`<div class="head" style="top:150px;">${s.head}<br><span style="color:var(--violet);">Yes. 🚀</span></div>`;
+      html+=`<div class="art" style="top:${s.artTop}px;">${SCENES[s.art]}</div>`;
+      html+=`<div class="cta"><div class="btn">DM to start <span class="a">→</span></div></div>`;
+      html+=`<div style="position:absolute;bottom:96px;left:0;right:0;text-align:center;" class="sub">${s.sub}</div>`;
+    } else {
+      html+=`<div class="head">${s.head}</div>`;
+      html+=`<div class="sub" style="top:${s.kind==='cover'?'340':'360'}px;">${s.sub}</div>`;
+      html+=`<div class="art" style="top:${s.artTop}px;">${SCENES[s.art]}</div>`;
+      html+= n<8 ? swipe : '';
+    }
+    stage.innerHTML=html;
+  </script>
+</body>
+</html>

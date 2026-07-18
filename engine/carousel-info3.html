@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600;700;800;900&family=Geist+Mono:wght@400;500&display=swap');
+  :root{--ink:#0B1020;--canvas:#F6F5F1;--violet:#6C5CE7;--violet-soft:#8B7BF0;--violet-deep:#4A3DC9;--lime:#C6F23A;--graphite:#5B6475;--graphite-soft:#8B95A8;}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html,body{background:#000;}
+  .stage{position:relative;width:1080px;height:1350px;overflow:hidden;font-family:'Geist',sans-serif;-webkit-font-smoothing:antialiased;}
+  .stage[data-theme="canvas"]{background:var(--canvas);}
+  .stage[data-theme="dark"]{background:#0B1020;}
+  .grid{position:absolute;inset:0;pointer-events:none;background-size:60px 60px;}
+  .stage[data-theme="canvas"] .grid{background-image:linear-gradient(to right,rgba(11,16,32,0.045) 1px,transparent 1px),linear-gradient(to bottom,rgba(11,16,32,0.045) 1px,transparent 1px);}
+  .stage[data-theme="dark"] .grid{background-image:linear-gradient(to right,rgba(245,244,240,0.045) 1px,transparent 1px),linear-gradient(to bottom,rgba(245,244,240,0.045) 1px,transparent 1px);}
+  .bgglow{position:absolute;width:920px;height:920px;border-radius:50%;filter:blur(60px);pointer-events:none;}
+  .stage[data-theme="canvas"] .bgglow{background:radial-gradient(circle,rgba(108,92,231,0.12),rgba(108,92,231,0) 68%);}
+  .stage[data-theme="dark"] .bgglow{background:radial-gradient(circle,rgba(108,92,231,0.28),rgba(108,92,231,0) 68%);}
+  .logo{position:absolute;top:56px;left:70px;font-family:'Instrument Serif';font-style:italic;font-size:30px;z-index:5;}
+  .logo .s{background:linear-gradient(90deg,var(--violet),var(--violet-soft));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;}
+  .stage[data-theme="canvas"] .logo{color:var(--ink);} .stage[data-theme="dark"] .logo{color:var(--canvas);}
+  .pageno{position:absolute;top:62px;right:70px;font-family:'Geist Mono';font-size:13px;letter-spacing:0.18em;color:var(--graphite-soft);z-index:5;}
+  .head{position:absolute;top:148px;left:78px;right:78px;text-align:center;font-family:'Geist';font-weight:700;font-size:52px;line-height:1.14;letter-spacing:-0.02em;z-index:4;}
+  .stage[data-theme="canvas"] .head{color:var(--ink);} .stage[data-theme="dark"] .head{color:var(--canvas);}
+  .head b{color:var(--violet-soft);font-weight:800;} .stage[data-theme="canvas"] .head b{color:var(--violet);}
+  .sub{position:absolute;left:120px;right:120px;text-align:center;font-family:'Geist';font-weight:400;font-size:26px;line-height:1.42;z-index:4;}
+  .stage[data-theme="canvas"] .sub{color:var(--graphite);} .stage[data-theme="dark"] .sub{color:var(--graphite-soft);}
+  .art{position:absolute;left:0;right:0;display:flex;justify-content:center;z-index:3;}
+  .swipe{position:absolute;bottom:64px;right:74px;font-family:'Geist Mono';font-size:13px;letter-spacing:0.16em;text-transform:uppercase;color:var(--graphite-soft);display:flex;align-items:center;gap:8px;z-index:5;}
+  .swipe .a{color:var(--violet-soft);font-size:16px;}
+  .cta{position:absolute;bottom:150px;left:0;right:0;text-align:center;z-index:5;}
+  .cta .btn{display:inline-flex;align-items:center;gap:12px;font-family:'Geist';font-weight:700;font-size:24px;padding:22px 42px;border-radius:46px;}
+  .stage[data-theme="canvas"] .cta .btn{background:var(--ink);color:#fff;box-shadow:0 16px 34px rgba(11,16,32,0.24);}
+  .stage[data-theme="dark"] .cta .btn{background:var(--lime);color:var(--ink);box-shadow:0 16px 34px rgba(198,242,58,0.24);}
+  .cta .btn .a{color:var(--lime);} .stage[data-theme="dark"] .cta .btn .a{color:var(--ink);}
+  svg{display:block;overflow:visible;}
+</style>
+</head>
+<body>
+  <div class="stage" id="stage"></div>
+  <script>
+    const P=new URLSearchParams(location.search);const n=parseInt(P.get('slide')||'1',10);const theme=P.get('theme')||'canvas';
+
+    // ---------------- CHARACTER ----------------
+    function person(o){
+      const s=o.s||1,pose=o.pose||'stand',shirt=o.shirt||'#6C5CE7',shirtD=o.shirtD||'#4A3DC9',
+        skin='#F1C39B',skinS='#e0ad83',hair='#2a2233',pant='#2b2f45',shoe='#1c2030',expr=o.expr||'neutral';
+      // arms (shoulders ~ ±62,-232). sleeve = shirt color, hand = skin circle
+      const sleeve=(d)=>`<path d="${d}" fill="none" stroke="${shirt}" stroke-width="30" stroke-linecap="round"/>`;
+      const hand=(x,y)=>`<circle cx="${x}" cy="${y}" r="17" fill="${skin}"/>`;
+      let arms='',prop='';
+      if(pose==='think'){arms=sleeve('M-62 -232 q-30 34 -18 66')+sleeve('M62 -232 q34 20 30 60')+hand(92,-172)+`<g>${hand(-80,-166)}</g>`;}
+      else if(pose==='point'){arms=sleeve('M62 -232 q70 -6 118 -30')+hand(180,-262)+sleeve('M-62 -232 q-26 40 -18 78')+hand(-80,-154);}
+      else if(pose==='cheer'){arms=sleeve('M-62 -232 q-40 -40 -54 -92')+hand(-116,-330)+sleeve('M62 -232 q40 -40 54 -92')+hand(116,-330);}
+      else if(pose==='thumbs'){arms=sleeve('M62 -232 q54 -20 58 -74')+`<g transform="translate(120,-312)">${hand(0,0)}<rect x="-5" y="-22" width="10" height="20" rx="5" fill="${skin}"/></g>`+sleeve('M-62 -232 q-26 40 -18 78')+hand(-80,-154);}
+      else if(pose==='phone'){arms=sleeve('M-62 -232 q-14 44 8 70')+sleeve('M62 -232 q14 44 -8 70')+hand(-30,-168)+hand(30,-168);prop=o.prop||'';}
+      else if(pose==='sleep'){/* handled separately */}
+      else {arms=sleeve('M-62 -232 q-24 40 -18 82')+hand(-80,-150)+sleeve('M62 -232 q24 40 18 82')+hand(80,-150);}
+      // face
+      const eye=(x)=> expr==='sleepy'?`<path d="M${x-9} -312 q9 8 18 0" stroke="#2a2233" stroke-width="4" fill="none" stroke-linecap="round"/>`
+        : `<circle cx="${x}" cy="-312" r="6.5" fill="#2a2233"/><circle cx="${x+2.5}" cy="-314" r="2.2" fill="#fff"/>`;
+      const brow=(x,dir)=>`<path d="M${x-11} ${-330+ (dir==='up'? (x<0?-3:3):0)} q11 ${dir==='worry'?4:-6} 22 ${dir==='up'?(x<0?3:-3):0}" stroke="#2a2233" stroke-width="4" fill="none" stroke-linecap="round"/>`;
+      let mouth,brows;
+      if(expr==='happy'){mouth=`<path d="M-15 -288 q15 20 30 0" stroke="#2a2233" stroke-width="4.5" fill="none" stroke-linecap="round"/>`;brows=brow(-16,'')+brow(16,'');}
+      else if(expr==='think'){mouth=`<path d="M-10 -286 q12 -4 22 0" stroke="#2a2233" stroke-width="4.5" fill="none" stroke-linecap="round"/>`;brows=brow(-16,'up')+brow(16,'');}
+      else if(expr==='worry'){mouth=`<ellipse cx="0" cy="-284" rx="9" ry="7" fill="#2a2233"/>`;brows=brow(-16,'worry')+brow(16,'worry');}
+      else if(expr==='sleepy'){mouth=`<ellipse cx="0" cy="-284" rx="7" ry="9" fill="#2a2233"/>`;brows='';}
+      else {mouth=`<path d="M-13 -286 q13 10 26 0" stroke="#2a2233" stroke-width="4.5" fill="none" stroke-linecap="round"/>`;brows=brow(-16,'')+brow(16,'');}
+
+      return `<g transform="translate(${o.x},${o.y}) scale(${s})">
+        <ellipse cx="0" cy="8" rx="96" ry="18" fill="#0B1020" opacity="0.14"/>
+        <!-- legs -->
+        <rect x="-44" y="-118" width="36" height="120" rx="16" fill="${pant}"/>
+        <rect x="8" y="-118" width="36" height="120" rx="16" fill="${pant}"/>
+        <path d="M-44 -6 h36 v10 a18 12 0 0 1 -36 0z" fill="${shoe}"/>
+        <path d="M8 -6 h36 v10 a18 12 0 0 1 36 0z" fill="${shoe}" transform="translate(-36,0)"/>
+        ${arms}
+        <!-- torso -->
+        <path d="M-78 -244 q78 -34 156 0 l-14 138 q-64 26 -128 0z" fill="${shirt}"/>
+        <path d="M-78 -244 q78 -34 156 0 l-6 58 q-72 22 -144 0z" fill="#ffffff" opacity="0.10"/>
+        <path d="M0 -252 l-20 20 q20 10 40 0z" fill="${shirtD}"/>
+        ${prop}
+        <!-- neck+head -->
+        <rect x="-15" y="-276" width="30" height="34" rx="10" fill="${skinS}"/>
+        <ellipse cx="0" cy="-318" rx="50" ry="55" fill="${skin}"/>
+        <ellipse cx="-50" cy="-315" rx="9" ry="12" fill="${skinS}"/><ellipse cx="50" cy="-315" rx="9" ry="12" fill="${skinS}"/>
+        <path d="M-50 -330 q4 -58 50 -58 q46 0 50 58 q-20 -22 -50 -22 q-30 0 -50 22z" fill="${hair}"/>
+        <path d="M-50 -330 q10 -14 24 -16 q-6 10 -4 20 z" fill="${hair}"/>
+        ${brows}${eye(-18)}${eye(18)}${mouth}
+      </g>`;
+    }
+
+    // ---------------- OBJECTS ----------------
+    const OBJ={
+      browserQ:(cx,cy)=>`<g transform="translate(${cx},${cy})">
+        <defs><linearGradient id="q" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8B7BF0"/><stop offset="1" stop-color="#4A3DC9"/></linearGradient>
+        <clipPath id="wc"><rect x="-150" y="-110" width="300" height="215" rx="18"/></clipPath>
+        <filter id="dsb" x="-50%" y="-50%" width="200%" height="200%"><feDropShadow dx="0" dy="20" stdDeviation="22" flood-color="#4A3DC9" flood-opacity=".3"/></filter></defs>
+        <g filter="url(#dsb)"><rect x="-150" y="-110" width="300" height="215" rx="18" fill="#fff"/></g>
+        <g clip-path="url(#wc)"><rect x="-150" y="-110" width="300" height="42" fill="#f3f4f9"/>
+        <circle cx="-128" cy="-89" r="6" fill="#ff5f57"/><circle cx="-108" cy="-89" r="6" fill="#febc2e"/><circle cx="-88" cy="-89" r="6" fill="#28c840"/>
+        <rect x="-50" y="-98" width="180" height="18" rx="9" fill="#e7e9f2"/>
+        <text x="0" y="42" font-family="Geist" font-weight="900" font-size="110" fill="url(#q)" text-anchor="middle">?</text></g></g>`,
+      pin:(cx,cy,scale=1)=>`<g transform="translate(${cx},${cy}) scale(${scale})"><defs><linearGradient id="pin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5566B"/><stop offset="1" stop-color="#c9243c"/></linearGradient>
+        <filter id="dsp" x="-50%" y="-50%" width="200%" height="200%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#c9243c" flood-opacity=".35"/></filter></defs>
+        <g filter="url(#dsp)"><path d="M0 0 c-42 0 -76 34 -76 76 c0 56 76 108 76 108 c0 0 76 -52 76 -108 c0 -42 -34 -76 -76 -76z" fill="url(#pin)"/><circle cx="0" cy="76" r="30" fill="#fff"/><circle cx="0" cy="76" r="15" fill="#F5566B"/></g></g>`,
+      badge:(cx,cy)=>`<g transform="translate(${cx},${cy})"><defs><linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8B7BF0"/><stop offset="1" stop-color="#4A3DC9"/></linearGradient>
+        <filter id="dsbg" x="-60%" y="-60%" width="220%" height="220%"><feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#4A3DC9" flood-opacity=".4"/></filter></defs>
+        <g transform="" opacity=".5">${Array.from({length:12}).map((_,i)=>`<rect x="-3" y="-150" width="6" height="30" rx="3" fill="#8B7BF0" transform="rotate(${i*30})"/>`).join('')}</g>
+        <g filter="url(#dsbg)"><path d="M0 -104 ${Array.from({length:12}).map((_,i)=>{const a=(i+0.5)*Math.PI*2/12;const r=i%2?86:104;return `L ${(Math.sin(a)*r).toFixed(1)} ${(-Math.cos(a)*r).toFixed(1)}`}).join(' ')} Z" fill="url(#bd)"/>
+        <path d="M-38 4 l26 28 l54 -62" fill="none" stroke="#fff" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/></g></g>`,
+      linkphone:(cx,cy)=>`<g transform="translate(${cx},${cy})"><defs><linearGradient id="pf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a1e2b"/><stop offset="1" stop-color="#0B1020"/></linearGradient>
+        <filter id="dsl" x="-50%" y="-50%" width="200%" height="200%"><feDropShadow dx="0" dy="22" stdDeviation="22" flood-color="#0B1020" flood-opacity=".3"/></filter></defs>
+        <g filter="url(#dsl)"><rect x="-108" y="-190" width="216" height="392" rx="36" fill="url(#pf)"/></g>
+        <rect x="-95" y="-176" width="190" height="364" rx="26" fill="#fff"/>
+        <rect x="-26" y="-164" width="52" height="12" rx="6" fill="#0B1020"/>
+        <circle cx="0" cy="-108" r="30" fill="url(#pf)"/><text x="0" y="-98" font-family="Instrument Serif" font-style="italic" font-size="30" fill="#fff" text-anchor="middle">z.</text>
+        ${[['Menu','#6C5CE7','#fff'],['Gallery','#3FC7B4','#fff'],['Location','#7FB2F0','#0B1020'],['Contact','#F5566B','#fff'],['Book now','#C6F23A','#0B1020']].map((c,i)=>`<g transform="translate(-72,${-52+i*48})"><rect x="0" y="0" width="144" height="38" rx="11" fill="${c[1]}"/><text x="72" y="25" font-family="Geist" font-weight="700" font-size="17" fill="${c[2]}" text-anchor="middle">${c[0]}</text></g>`).join('')}</g>`,
+      lockphone:(cx,cy)=>`<g transform="translate(${cx},${cy}) rotate(-8)"><defs><linearGradient id="lp" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#20242e"/><stop offset="1" stop-color="#0B1020"/></linearGradient><linearGradient id="lk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8a97"/><stop offset="1" stop-color="#F5566B"/></linearGradient>
+        <filter id="dslp" x="-50%" y="-50%" width="200%" height="200%"><feDropShadow dx="0" dy="20" stdDeviation="20" flood-color="#0B1020" flood-opacity=".3"/></filter></defs>
+        <g filter="url(#dslp)"><rect x="-92" y="-160" width="184" height="320" rx="34" fill="url(#lp)"/></g>
+        <rect x="-78" y="-146" width="156" height="292" rx="24" fill="#2a1720"/>
+        <g transform="translate(0,-16)"><rect x="-38" y="-6" width="76" height="58" rx="13" fill="url(#lk)"/><path d="M-24 -6 v-14 a24 24 0 0 1 48 0 v14" fill="none" stroke="url(#lk)" stroke-width="11"/><circle cx="0" cy="20" r="7" fill="#2a1720"/></g>
+        <text x="0" y="86" font-family="Geist" font-weight="700" font-size="18" fill="#ff8a97" text-anchor="middle">account locked</text></g>`,
+      nightlaptop:(cx,cy)=>`<g transform="translate(${cx},${cy})"><defs><radialGradient id="og" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#C6F23A" stop-opacity=".9"/><stop offset="100%" stop-color="#C6F23A" stop-opacity="0"/></radialGradient><linearGradient id="lp2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a4066"/><stop offset="1" stop-color="#20243e"/></linearGradient></defs>
+        <circle cx="0" cy="0" r="90" fill="url(#og)"/>
+        <rect x="-105" y="-70" width="210" height="140" rx="12" fill="url(#lp2)"/><rect x="-93" y="-58" width="186" height="116" rx="7" fill="#0e1230"/>
+        <rect x="-131" y="70" width="262" height="20" rx="9" fill="#4a5080"/><rect x="-131" y="70" width="262" height="8" rx="4" fill="#5a6098"/>
+        <text x="0" y="12" font-family="Geist" font-weight="900" font-size="34" fill="#C6F23A" text-anchor="middle">OPEN</text></g>`,
+      searchphone:(cx,cy)=>`<g transform="translate(${cx},${cy})"><defs><linearGradient id="sp" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a1e2b"/><stop offset="1" stop-color="#0B1020"/></linearGradient>
+        <filter id="dss" x="-50%" y="-50%" width="200%" height="200%"><feDropShadow dx="0" dy="20" stdDeviation="20" flood-color="#0B1020" flood-opacity=".3"/></filter></defs>
+        <g filter="url(#dss)"><rect x="-96" y="-172" width="192" height="344" rx="34" fill="url(#sp)"/></g>
+        <rect x="-83" y="-158" width="166" height="316" rx="24" fill="#fff"/>
+        <rect x="-64" y="-120" width="128" height="46" rx="23" fill="#f0f1f6"/>
+        <g transform="translate(-40,-97)"><circle cx="0" cy="0" r="13" fill="none" stroke="#6C5CE7" stroke-width="5"/><line x1="9" y1="9" x2="20" y2="20" stroke="#6C5CE7" stroke-width="6" stroke-linecap="round"/></g>
+        <text x="12" y="-91" font-family="Geist" font-weight="500" font-size="16" fill="#5B6475">search…</text>
+        <rect x="-64" y="-52" width="128" height="20" rx="6" fill="#eceef5"/><rect x="-64" y="-22" width="128" height="20" rx="6" fill="#eceef5"/><rect x="-64" y="8" width="90" height="20" rx="6" fill="#eceef5"/></g>`,
+      bars:(cx,cy)=>`<g transform="translate(${cx},${cy})"><defs><linearGradient id="rb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff7a8a"/><stop offset="1" stop-color="#e23b52"/></linearGradient><linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d4ff5a"/><stop offset="1" stop-color="#a9d62a"/></linearGradient>
+        <filter id="dsc" x="-50%" y="-50%" width="200%" height="200%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#0B1020" flood-opacity=".18"/></filter></defs>
+        <line x1="-150" y1="150" x2="150" y2="150" stroke="#b9b6ad" stroke-width="4" stroke-linecap="round"/>
+        <g filter="url(#dsc)"><rect x="-130" y="-100" width="110" height="250" rx="12" fill="url(#rb)"/><rect x="-130" y="-100" width="110" height="34" rx="12" fill="#fff" opacity=".18"/></g>
+        <g filter="url(#dsc)"><rect x="24" y="60" width="110" height="90" rx="12" fill="url(#gb)"/><rect x="24" y="60" width="110" height="28" rx="12" fill="#fff" opacity=".25"/></g>
+        <g><rect x="-115" y="-140" width="80" height="34" rx="10" fill="#fff" filter="url(#dsc)"/><text x="-75" y="-117" font-family="Geist" font-weight="800" font-size="18" fill="#e23b52" text-anchor="middle">lost £££</text></g>
+        <g><rect x="42" y="18" width="74" height="34" rx="10" fill="#fff" filter="url(#dsc)"/><text x="79" y="41" font-family="Geist" font-weight="800" font-size="16" fill="#0B1020" text-anchor="middle">₹14,999</text></g></g>`,
+      rocket:(cx,cy)=>`<g transform="translate(${cx},${cy})"><defs><linearGradient id="rkb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dfe3ee"/></linearGradient><linearGradient id="rkf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8B7BF0"/><stop offset="1" stop-color="#4A3DC9"/></linearGradient><linearGradient id="rfl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C6F23A"/><stop offset="1" stop-color="#F5566B"/></linearGradient><radialGradient id="rkw" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#bfe0ff"/><stop offset="1" stop-color="#5f96e6"/></radialGradient>
+        <filter id="dsr" x="-60%" y="-60%" width="220%" height="220%"><feDropShadow dx="0" dy="22" stdDeviation="20" flood-color="#4A3DC9" flood-opacity=".32"/></filter></defs>
+        <g filter="url(#dsr)"><path d="M0 -110 c52 24 78 88 78 160 l-27 48 h-102 l-27 -48 c0 -72 26 -136 78 -160z" fill="url(#rkb)" stroke="#0B1020" stroke-width="5"/>
+        <circle cx="0" cy="16" r="28" fill="url(#rkw)" stroke="#0B1020" stroke-width="5"/><circle cx="-9" cy="7" r="7" fill="#fff" opacity=".8"/>
+        <path d="M-51 84 l-36 28 l14 -66z" fill="url(#rkf)" stroke="#0B1020" stroke-width="5"/><path d="M51 84 l36 28 l-14 -66z" fill="url(#rkf)" stroke="#0B1020" stroke-width="5"/>
+        <path d="M-27 120 q27 76 54 0 q-27 24 -54 0z" fill="url(#rfl)"/><path d="M-14 120 q14 48 28 0 q-14 14 -28 0z" fill="#fff" opacity=".7"/></g></g>`,
+    };
+    const sparkle=(x,y,c,s=1)=>`<path d="M${x} ${y-14*s} l${4*s} ${10*s} l${10*s} ${4*s} l-${10*s} ${4*s} l-${4*s} ${10*s} l-${4*s} -${10*s} l-${10*s} -${4*s} l${10*s} -${4*s}z" fill="${c}"/>`;
+    const dot=(x,y,r,c)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/>`;
+
+    // ---------------- SCENES ----------------
+    const shirtFor=(t)=>t==='dark'?{shirt:'#8B7BF0',shirtD:'#6C5CE7'}:{shirt:'#6C5CE7',shirtD:'#4A3DC9'};
+    const SC=(t)=>({
+      cover:`<svg width="800" height="500" viewBox="-400 -420 800 500">
+        ${OBJ.browserQ(150,-190)} ${person({x:-150,y:0,s:1,pose:'think',expr:'think',...shirtFor(t)})}
+        ${sparkle(-260,-300,'#C6F23A')} ${dot(300,-330,10,'#8B7BF0')} ${sparkle(300,-70,'#6C5CE7',0.8)}</svg>`,
+      search:`<svg width="760" height="500" viewBox="-380 -420 760 500">
+        ${OBJ.searchphone(150,-150)} ${OBJ.pin(150,-330,0.6)} ${person({x:-140,y:0,s:1,pose:'point',expr:'happy',...shirtFor(t)})}
+        ${dot(-300,-330,9,'#C6F23A')} ${sparkle(300,-330,'#8B7BF0',0.8)}</svg>`,
+      rented:`<svg width="760" height="500" viewBox="-380 -420 760 500">
+        ${OBJ.lockphone(150,-170)} ${person({x:-150,y:0,s:1,pose:'phone',expr:'worry',...shirtFor(t)})}
+        ${dot(-300,-320,9,'#F5566B')}</svg>`,
+      always:`<svg width="780" height="500" viewBox="-390 -420 780 500">
+        ${OBJ.nightlaptop(150,-150)} ${person({x:-160,y:0,s:1,pose:'stand',expr:'sleepy',...shirtFor(t)})}
+        <text x="-60" y="-360" font-family="Geist" font-weight="800" font-size="26" fill="#8B95A8">z</text><text x="-34" y="-386" font-family="Geist" font-weight="800" font-size="34" fill="#8B95A8">z</text></svg>`,
+      trust:`<svg width="760" height="500" viewBox="-380 -420 760 500">
+        ${OBJ.badge(150,-190)} ${person({x:-150,y:0,s:1,pose:'thumbs',expr:'happy',...shirtFor(t)})}
+        ${sparkle(280,-330,'#C6F23A')} ${dot(-300,-300,9,'#8B7BF0')}</svg>`,
+      onelink:`<svg width="760" height="500" viewBox="-380 -420 760 500">
+        ${OBJ.linkphone(160,-40)} ${person({x:-150,y:0,s:1,pose:'point',expr:'happy',...shirtFor(t)})}
+        ${dot(-300,-330,9,'#C6F23A')}</svg>`,
+      chart:`<svg width="780" height="520" viewBox="-390 -440 780 520">
+        ${OBJ.bars(160,-150)} ${person({x:-150,y:0,s:1,pose:'point',expr:'happy',...shirtFor(t)})}</svg>`,
+      cta:`<svg width="760" height="460" viewBox="-380 -400 760 460">
+        ${OBJ.rocket(150,-150)} ${person({x:-150,y:0,s:1,pose:'cheer',expr:'happy',...shirtFor(t)})}
+        ${sparkle(-260,-300,'#C6F23A')} ${dot(300,-260,9,'#8B7BF0')}</svg>`,
+    });
+
+    const S={
+      1:{kind:'cover',head:'Do you <b>really</b> need a website in 2026?',sub:'A 60-second explainer for every business owner ↓',art:'cover',artTop:560},
+      2:{kind:'point',head:'Step 1: people <b>Google</b> you.',sub:'Before they visit, call, or buy — they search your name first.',art:'search',artTop:600},
+      3:{kind:'point',head:'Instagram is <b>rented</b> land.',sub:'Algorithms change. Accounts get locked. You don’t own the audience.',art:'rented',artTop:600},
+      4:{kind:'point',head:'A website works <b>24/7</b>.',sub:'It sells while you sleep — even when the shutters are down.',art:'always',artTop:610},
+      5:{kind:'point',head:'It makes you look <b>legit</b>.',sub:'A real site builds instant trust. No site? “Are they even still open?”',art:'trust',artTop:600},
+      6:{kind:'point',head:'<b>One link</b> for everything.',sub:'Menu, photos, location, contact & bookings — all in one place.',art:'onelink',artTop:560},
+      7:{kind:'chart',head:'And it costs <b>less</b> than the customers you lose.',sub:'A complete, custom website starts at just ₹14,999.',art:'chart',artTop:600},
+      8:{kind:'cta',head:'So… do you need a website?',sub:'Zelexto builds fast, premium websites for every kind of business.',art:'cta',artTop:600},
+    };
+
+    const stage=document.getElementById('stage');stage.dataset.theme=theme;
+    const scenes=SC(theme);const s=S[n];
+    const logo=`<div class="logo">zelexto<span class="s">.studio</span></div>`;
+    let html=`<div class="grid"></div><div class="bgglow" style="top:-280px;right:-220px;"></div><div class="bgglow" style="bottom:-340px;left:-240px;"></div>`+logo+`<div class="pageno">${String(n).padStart(2,'0')} / 08</div>`;
+    if(s.kind==='cta'){
+      html+=`<div class="head" style="top:150px;">${s.head}<br><span style="color:var(--violet-soft);">Yes. 🚀</span></div>`;
+      html+=`<div class="art" style="top:${s.artTop}px;">${scenes[s.art]}</div>`;
+      html+=`<div class="cta"><div class="btn">DM to start <span class="a">→</span></div></div>`;
+      html+=`<div style="position:absolute;bottom:96px;left:0;right:0;text-align:center;" class="sub">${s.sub}</div>`;
+    }else{
+      html+=`<div class="head">${s.head}</div>`;
+      html+=`<div class="sub" style="top:${s.kind==='cover'?'338':'360'}px;">${s.sub}</div>`;
+      html+=`<div class="art" style="top:${s.artTop}px;">${scenes[s.art]}</div>`;
+      html+= n<8?`<div class="swipe">Swipe <span class="a">→</span></div>`:'';
+    }
+    stage.innerHTML=html;
+  </script>
+</body>
+</html>

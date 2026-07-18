@@ -1,0 +1,27 @@
+{
+  "name": "zelexto-creatives",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Zelexto's creative engine — HTML/CSS poster & ad templates rendered to images via headless Chrome, plus the brand rules and copy system.",
+  "scripts": {
+    "shoot": "node engine/shoot.js",
+    "posters": "node engine/render3.js",
+    "impact": "node engine/render-impact.js",
+    "layouts": "node engine/render-lib.js",
+    "fun": "node engine/render-fun-all.js",
+    "styles": "node engine/render-style.js",
+    "hooks": "node engine/render-hooks.js",
+    "brand": "node engine/render-brand.js",
+    "brand2": "node engine/render-brand2.js",
+    "carousel": "node engine/render-info3.js",
+    "ads": "node engine/render-ads.js",
+    "ads2": "node engine/render-ads2.js",
+    "ads-generic": "node engine/render-generic.js"
+  },
+  "dependencies": {
+    "puppeteer-core": "^24.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

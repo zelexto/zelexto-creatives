@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500;600;700&family=Geist+Mono:wght@400;500&display=swap');
+
+  :root{
+    --ink:#0B1020;
+    --ink-deep:#06091A;
+    --canvas:#F5F4F0;
+    --violet:#6C5CE7;
+    --violet-soft:#8B7BF0;
+    --violet-deep:#4A3DC9;
+    --lime:#D4FF4F;
+    --graphite:#5B6475;
+    --graphite-soft:#8B95A8;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html,body{background:#000;}
+
+  .stage{
+    position:relative;
+    width:1080px;height:1350px;
+    background:var(--ink);
+    overflow:hidden;
+    font-family:'Geist',sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  /* ---------- atmosphere ---------- */
+  .glow{
+    position:absolute;width:900px;height:900px;border-radius:50%;
+    top:-140px;right:-180px;
+    background:radial-gradient(circle at center, rgba(108,92,231,0.30) 0%, rgba(108,92,231,0.12) 34%, rgba(108,92,231,0) 66%);
+    filter:blur(20px);
+    pointer-events:none;
+  }
+  .glow2{
+    position:absolute;width:620px;height:620px;border-radius:50%;
+    bottom:-220px;left:-160px;
+    background:radial-gradient(circle at center, rgba(74,61,201,0.22) 0%, rgba(74,61,201,0) 62%);
+    filter:blur(24px);
+    pointer-events:none;
+  }
+  .vignette{
+    position:absolute;inset:0;
+    background:radial-gradient(120% 90% at 50% 42%, rgba(6,9,26,0) 55%, rgba(6,9,26,0.55) 100%);
+    pointer-events:none;
+  }
+
+  /* corner crosshair ticks */
+  .tick{position:absolute;color:var(--graphite);opacity:0.45;font-size:16px;font-family:'Geist Mono';}
+
+  /* ---------- header rail ---------- */
+  .header{
+    position:absolute;top:72px;left:80px;right:80px;
+    display:flex;justify-content:space-between;align-items:center;
+  }
+  .eyebrow{
+    font-family:'Geist Mono';font-weight:500;font-size:12px;letter-spacing:0.22em;
+    text-transform:uppercase;color:var(--graphite-soft);
+    display:flex;align-items:center;gap:10px;
+  }
+  .eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--lime);box-shadow:0 0 8px var(--lime);}
+  .stamp{
+    font-family:'Geist Mono';font-weight:400;font-size:11px;letter-spacing:0.20em;
+    text-transform:uppercase;color:var(--graphite);
+  }
+
+  /* ---------- headline ---------- */
+  .headline{
+    position:absolute;top:150px;left:80px;width:920px;
+    font-family:'Instrument Serif';font-weight:400;
+    font-size:78px;line-height:0.98;letter-spacing:-0.025em;
+    color:var(--canvas);
+  }
+  .headline .em{font-style:italic;color:var(--violet-soft);}
+
+  /* ---------- mockup stage ---------- */
+  .mockups{position:absolute;top:430px;left:0;width:1080px;height:470px;}
+
+  /* laptop */
+  .laptop{
+    position:absolute;top:20px;right:34px;
+    width:648px;
+    transform:rotate(6deg);
+    filter:drop-shadow(0 34px 60px rgba(108,92,231,0.32)) drop-shadow(0 10px 22px rgba(0,0,0,0.5));
+  }
+  .laptop .screen{
+    width:648px;height:405px;border-radius:14px;
+    background:#1a120c;
+    padding:10px;
+    border:1px solid rgba(245,244,240,0.10);
+  }
+  .laptop .screen img{width:100%;height:100%;object-fit:cover;object-position:top left;border-radius:6px;display:block;}
+  .laptop .base{
+    width:720px;height:16px;margin:-1px auto 0;
+    margin-left:-36px;
+    background:linear-gradient(#2a2a30,#15151b);
+    border-radius:0 0 12px 12px;
+    box-shadow:inset 0 2px 3px rgba(255,255,255,0.06);
+  }
+  .laptop .notch{
+    width:120px;height:8px;margin:0 auto;
+    background:#0d0d12;border-radius:0 0 8px 8px;
+  }
+
+  /* phone */
+  .phone{
+    position:absolute;bottom:-26px;left:96px;
+    width:224px;height:462px;
+    transform:rotate(-6deg);
+    border-radius:34px;
+    background:#0d0d12;
+    padding:9px;
+    border:1px solid rgba(245,244,240,0.12);
+    filter:drop-shadow(0 28px 50px rgba(108,92,231,0.38)) drop-shadow(0 12px 24px rgba(0,0,0,0.55));
+  }
+  .phone .pscreen{width:100%;height:100%;border-radius:26px;overflow:hidden;background:#1a120c;position:relative;}
+  .phone .pscreen img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block;}
+  .phone .island{
+    position:absolute;top:12px;left:50%;transform:translateX(-50%);
+    width:78px;height:20px;background:#000;border-radius:12px;z-index:2;
+  }
+
+  /* ---------- supporting copy ---------- */
+  .copy{
+    position:absolute;top:958px;left:80px;width:600px;
+    font-family:'Geist';font-weight:400;font-size:20px;line-height:1.55;letter-spacing:-0.01em;
+    color:var(--graphite-soft);
+  }
+  .copy b{color:var(--canvas);font-weight:500;}
+
+  /* ---------- CTA ---------- */
+  .cta{
+    position:absolute;top:1096px;left:80px;
+    display:inline-flex;align-items:center;gap:12px;
+    background:var(--lime);color:var(--ink);
+    font-family:'Geist';font-weight:600;font-size:17px;letter-spacing:0.02em;
+    padding:20px 32px;border-radius:40px;
+    box-shadow:0 14px 34px rgba(212,255,79,0.22);
+  }
+  .cta .arrow{font-size:16px;font-weight:600;}
+
+  /* ---------- footer ---------- */
+  .footer{
+    position:absolute;bottom:64px;left:80px;right:80px;
+    display:flex;justify-content:space-between;align-items:center;
+  }
+  .logo{display:flex;align-items:center;gap:14px;}
+  .logo .mark{
+    width:44px;height:44px;border-radius:50%;
+    border:1.8px solid var(--violet);
+    display:flex;align-items:center;justify-content:center;
+    position:relative;
+  }
+  .logo .mark span{
+    font-family:'Instrument Serif';font-style:italic;font-size:26px;color:var(--canvas);
+    line-height:1;transform:translateY(-1px);
+  }
+  .logo .mark .zdot{position:absolute;right:5px;top:50%;width:4px;height:4px;border-radius:50%;background:var(--canvas);transform:translateY(-50%);}
+  .logo .word{
+    font-family:'Instrument Serif';font-style:italic;font-size:27px;color:var(--canvas);letter-spacing:0;
+  }
+  .logo .word .studio{
+    background:linear-gradient(90deg,var(--violet),var(--violet-soft));
+    -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+  }
+  .footer .live{
+    display:flex;align-items:center;gap:9px;
+    font-family:'Geist Mono';font-weight:400;font-size:11px;letter-spacing:0.20em;
+    text-transform:uppercase;color:var(--graphite);
+  }
+  .footer .live .dot{width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 8px var(--lime);}
+</style>
+</head>
+<body>
+  <div class="stage">
+    <div class="glow"></div>
+    <div class="glow2"></div>
+
+    <span class="tick" style="top:60px;left:64px;">+</span>
+    <span class="tick" style="bottom:56px;right:64px;">+</span>
+
+    <!-- header -->
+    <div class="header">
+      <div class="eyebrow"><span class="dot"></span>FOR CAFÉS &amp; ROASTERIES</div>
+      <div class="stamp">WEBSITES · EST · MMXXVI</div>
+    </div>
+
+    <!-- headline -->
+    <div class="headline">
+      Your Café Deserves<br>
+      <span class="em">More</span> Than Just<br>
+      Instagram.
+    </div>
+
+    <!-- mockups -->
+    <div class="mockups">
+      <div class="laptop">
+        <div class="screen"><img src="desktop-hero.png" alt="desktop"></div>
+        <div class="base"><div class="notch"></div></div>
+      </div>
+      <div class="phone">
+        <div class="pscreen">
+          <div class="island"></div>
+          <img src="mobile-hero.png" alt="mobile">
+        </div>
+      </div>
+    </div>
+
+    <!-- supporting copy -->
+    <div class="copy">
+      Give your customers <b>one place</b> to explore your menu, gallery, location, and contact details — beautifully designed for every device.
+    </div>
+
+    <!-- CTA -->
+    <div class="cta">Book a Free Consultation <span class="arrow">→</span></div>
+
+    <!-- footer -->
+    <div class="footer">
+      <div class="logo">
+        <div class="mark"><span>z.</span><div class="zdot"></div></div>
+        <div class="word">zelexto<span class="studio">.studio</span></div>
+      </div>
+      <div class="live"><span class="dot"></span>NOW BOOKING · 09°56′N</div>
+    </div>
+  </div>
+</body>
+</html>

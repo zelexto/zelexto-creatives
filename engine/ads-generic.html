@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600;700;800;900&family=Geist+Mono:wght@400;500&display=swap');
+  :root{--ink:#0B1020;--canvas:#F5F4F0;--violet:#6C5CE7;--violet-soft:#8B7BF0;--violet-deep:#4A3DC9;--lime:#D4FF4F;--graphite:#5B6475;--graphite-soft:#8B95A8;}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html,body{background:#000;}
+  .stage{position:relative;width:1080px;height:1350px;overflow:hidden;font-family:'Geist',sans-serif;-webkit-font-smoothing:antialiased;}
+  .stage[data-theme="dark"]{background:var(--ink);} .stage[data-theme="canvas"]{background:var(--canvas);}
+  .stage[data-theme="gradient"]{background:radial-gradient(125% 95% at 50% -6%,#4636b0 0%,#241d63 34%,#0e1230 70%,#0B1020 100%);}
+  .glow{position:absolute;width:840px;height:840px;border-radius:50%;filter:blur(32px);pointer-events:none;}
+  .stage[data-theme="dark"] .glow{background:radial-gradient(circle,rgba(108,92,231,0.22),rgba(108,92,231,0) 66%);}
+  .stage[data-theme="canvas"] .glow{background:radial-gradient(circle,rgba(108,92,231,0.11),rgba(108,92,231,0) 66%);}
+  .stage[data-theme="gradient"] .glow{background:radial-gradient(circle,rgba(139,123,240,0.28),rgba(108,92,231,0) 70%);}
+  .t-primary{color:var(--canvas);} .stage[data-theme="canvas"] .t-primary{color:var(--ink);}
+  .t-mute{color:var(--graphite-soft);} .stage[data-theme="canvas"] .t-mute{color:var(--graphite);}
+  .em{font-style:italic;color:var(--violet-soft);} .stage[data-theme="canvas"] .em{color:var(--violet);}
+  .word{font-family:'Instrument Serif';font-style:italic;font-size:27px;line-height:1;}
+  .word .s{background:linear-gradient(90deg,var(--violet),var(--violet-soft));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;}
+  .stage[data-theme="canvas"] .word{color:var(--ink);} .stage[data-theme="dark"] .word,.stage[data-theme="gradient"] .word{color:var(--canvas);}
+  .eyebrow{font-family:'Geist Mono';font-weight:500;font-size:12px;letter-spacing:0.22em;text-transform:uppercase;display:flex;align-items:center;gap:10px;}
+  .stage[data-theme="canvas"] .eyebrow{color:var(--graphite);} .stage[data-theme="dark"] .eyebrow,.stage[data-theme="gradient"] .eyebrow{color:var(--graphite-soft);}
+  .eyebrow .d{width:7px;height:7px;border-radius:50%;background:var(--lime);box-shadow:0 0 8px var(--lime);}
+  .stamp{font-family:'Geist Mono';font-weight:400;font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:var(--graphite);}
+  .serif{font-family:'Instrument Serif';font-weight:400;line-height:1.02;letter-spacing:-0.025em;}
+  .cta{display:inline-flex;align-items:center;gap:11px;font-family:'Geist';font-weight:600;font-size:18px;letter-spacing:0.02em;padding:20px 34px;border-radius:44px;}
+  .stage[data-theme="dark"] .cta,.stage[data-theme="gradient"] .cta{background:var(--lime);color:var(--ink);box-shadow:0 14px 34px rgba(212,255,79,0.22);}
+  .stage[data-theme="canvas"] .cta{background:var(--ink);color:var(--canvas);box-shadow:0 14px 30px rgba(11,16,32,0.2);}
+  .stage[data-theme="canvas"] .cta .a{color:var(--lime);}
+  .chip{display:inline-flex;align-items:center;gap:9px;font-family:'Geist Mono';font-weight:500;font-size:12px;letter-spacing:0.14em;text-transform:uppercase;padding:9px 16px;border-radius:999px;border:1px solid rgba(245,244,240,0.2);color:var(--canvas);}
+  .stage[data-theme="canvas"] .chip{border-color:rgba(11,16,32,0.18);color:var(--ink);}
+  .header{position:absolute;top:70px;left:80px;right:80px;display:flex;justify-content:space-between;align-items:center;z-index:6;}
+  .footer{position:absolute;bottom:70px;left:80px;right:80px;display:flex;justify-content:space-between;align-items:center;z-index:6;}
+  .live{display:flex;align-items:center;gap:9px;font-family:'Geist Mono';font-weight:400;font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:var(--graphite);}
+  .live .d{width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 8px var(--lime);}
+  /* ---- DEVICES ---- */
+  .browser{border-radius:14px;overflow:hidden;border:1px solid rgba(245,244,240,0.13);background:#0e0e14;box-shadow:0 44px 90px rgba(0,0,0,0.5),0 18px 44px rgba(108,92,231,0.3);}
+  .stage[data-theme="canvas"] .browser{box-shadow:0 44px 90px rgba(11,16,32,0.22),0 16px 34px rgba(108,92,231,0.16);border-color:rgba(11,16,32,0.1);}
+  .browser .bar{height:36px;display:flex;align-items:center;gap:8px;padding:0 15px;background:#191922;}
+  .browser .bar .b{width:10px;height:10px;border-radius:50%;} .b1{background:#ff5f57;}.b2{background:#febc2e;}.b3{background:#28c840;}
+  .browser .bar .u{margin-left:12px;font-family:'Geist Mono';font-size:10.5px;color:#8B95A8;background:rgba(255,255,255,0.06);padding:5px 12px;border-radius:6px;}
+  .browser img{display:block;width:100%;}
+  .monitor{display:inline-block;filter:drop-shadow(0 40px 70px rgba(108,92,231,0.32)) drop-shadow(0 16px 34px rgba(0,0,0,0.5));}
+  .stage[data-theme="canvas"] .monitor{filter:drop-shadow(0 40px 70px rgba(11,16,32,0.2)) drop-shadow(0 16px 30px rgba(108,92,231,0.16));}
+  .monitor .scr{border-radius:16px;overflow:hidden;background:#101018;padding:12px;border:1px solid rgba(245,244,240,0.13);}
+  .stage[data-theme="canvas"] .monitor .scr{border-color:rgba(11,16,32,0.1);}
+  .monitor .scr img{display:block;width:100%;border-radius:7px;}
+  .monitor .neck{width:74px;height:46px;margin:-1px auto 0;background:linear-gradient(#2b3048,#1a1e30);}
+  .monitor .base{width:44%;height:16px;margin:0 auto;border-radius:0 0 16px 16px;background:linear-gradient(#2b3048,#141826);box-shadow:inset 0 2px 3px rgba(255,255,255,0.06);}
+  .laptop{display:inline-block;filter:drop-shadow(0 40px 70px rgba(108,92,231,0.3)) drop-shadow(0 14px 30px rgba(0,0,0,0.5));}
+  .stage[data-theme="canvas"] .laptop{filter:drop-shadow(0 40px 70px rgba(11,16,32,0.2)) drop-shadow(0 14px 26px rgba(108,92,231,0.16));}
+  .laptop .screen{border-radius:14px;overflow:hidden;background:#101018;padding:9px;border:1px solid rgba(245,244,240,0.12);}
+  .stage[data-theme="canvas"] .laptop .screen{border-color:rgba(11,16,32,0.1);}
+  .laptop .screen img{display:block;width:100%;border-radius:6px;}
+  .laptop .base{height:15px;margin:0 -34px;background:linear-gradient(#2a2a30,#15151b);border-radius:0 0 13px 13px;box-shadow:inset 0 2px 3px rgba(255,255,255,0.06);}
+  .laptop .base .notch{width:110px;height:7px;margin:0 auto;background:#0d0d12;border-radius:0 0 7px 7px;}
+  .phone{border-radius:32px;background:#0d0d12;padding:8px;border:1px solid rgba(245,244,240,0.12);box-shadow:0 34px 60px rgba(0,0,0,0.5),0 14px 28px rgba(108,92,231,0.36);position:relative;}
+  .stage[data-theme="canvas"] .phone{box-shadow:0 34px 60px rgba(11,16,32,0.26),0 14px 24px rgba(108,92,231,0.18);}
+  .phone .ps{border-radius:24px;overflow:hidden;background:#0e0e14;position:relative;} .phone .ps img{display:block;width:100%;}
+  .phone .isl{position:absolute;top:10px;left:50%;transform:translateX(-50%);width:56px;height:14px;background:#000;border-radius:9px;z-index:2;}
+  #root{position:absolute;inset:0;}
+</style>
+</head>
+<body>
+  <div class="stage" id="stage"><div id="root"></div></div>
+  <script>
+    const P=new URLSearchParams(location.search);const id=P.get('ad')||'G1';
+    const D=(c,u)=>`shots/${c}/desktop-hero.png`;
+    const monitor=(c,w,u)=>`<div class="monitor" style="width:${w}px;"><div class="scr"><img src="${D(c)}"></div><div class="neck"></div><div class="base"></div></div>`;
+    const laptop=(c,w,u)=>`<div class="laptop" style="width:${w}px;"><div class="screen"><img src="${D(c)}"></div><div class="base"><div class="notch"></div></div></div>`;
+    const browser=(c,w,u)=>`<div class="browser" style="width:${w}px;"><div class="bar"><span class="b b1"></span><span class="b b2"></span><span class="b b3"></span><span class="u">zelexto.studio/${u||c}</span></div><img src="${D(c)}"></div>`;
+    const phone=(c,w)=>`<div class="phone" style="width:${w}px;"><div class="ps"><div class="isl"></div><img src="shots/${c}/mobile-hero.png"></div></div>`;
+    const wm=`<div class="word">zelexto<span class="s">.studio</span></div>`;
+    const rail=(cat)=>`<div class="header"><div class="eyebrow"><span class="d"></span>${cat}</div><div class="stamp">WEB · APPS · BRAND · AI</div></div>`;
+    const foot=()=>`<div class="footer">${wm}<div class="live"><span class="d"></span>NOW BOOKING · 09°56′N</div></div>`;
+    const glows=`<div class="glow" style="top:-220px;right:-200px;"></div><div class="glow" style="bottom:-280px;left:-220px;"></div>`;
+    const ctaEl=(a)=>`<span class="cta">${a.cta} <span class="a">→</span></span>`;
+
+    function monitorHero(a){
+      return `${glows}${rail(a.cat)}
+        <div style="position:absolute;top:150px;left:80px;right:80px;text-align:center;"><div class="serif t-primary" style="font-size:${a.hs||60}px;">${a.head}</div>${a.sub?`<div class="t-mute" style="font-family:Geist;font-size:22px;margin-top:20px;max-width:720px;margin-left:auto;margin-right:auto;">${a.sub}</div>`:''}</div>
+        <div style="position:absolute;top:${a.mt||500}px;left:0;right:0;display:flex;justify-content:center;">${monitor(a.cafe,640,a.url)}</div>
+        ${a.chip?`<div style="position:absolute;bottom:250px;left:0;right:0;text-align:center;"><span class="chip">${a.chip}</span></div>`:''}
+        <div style="position:absolute;bottom:150px;left:0;right:0;text-align:center;">${ctaEl(a)}</div>
+        ${foot()}`;
+    }
+    function splitMonitor(a){
+      return `${glows}${rail(a.cat)}
+        <div style="position:absolute;top:0;bottom:0;left:80px;width:440px;display:flex;flex-direction:column;justify-content:center;">
+          <div class="serif t-primary" style="font-size:${a.hs||56}px;">${a.head}</div>
+          ${a.sub?`<div class="t-mute" style="font-family:Geist;font-size:20px;line-height:1.45;margin-top:22px;">${a.sub}</div>`:''}
+          ${a.chip?`<div style="margin-top:26px;"><span class="chip">${a.chip}</span></div>`:''}
+          <div style="margin-top:38px;">${ctaEl(a)}</div>
+        </div>
+        <div style="position:absolute;top:50%;right:-120px;transform:translateY(-50%);">${monitor(a.cafe,620,a.url)}</div>
+        ${foot()}`;
+    }
+    function trio(a){ // monitor + laptop + phone = responsive
+      const c=a.cafe;
+      return `${glows}${rail(a.cat)}
+        <div style="position:absolute;top:150px;left:80px;right:80px;text-align:center;"><div class="serif t-primary" style="font-size:${a.hs||58}px;">${a.head}</div>${a.sub?`<div class="t-mute" style="font-family:Geist;font-size:21px;margin-top:16px;">${a.sub}</div>`:''}</div>
+        <div style="position:absolute;top:520px;left:0;right:0;height:520px;">
+          <div style="position:absolute;top:0;left:50%;transform:translateX(-50%);z-index:1;">${monitor(c,520,a.url)}</div>
+          <div style="position:absolute;top:150px;left:80px;z-index:2;">${laptop(c,360)}</div>
+          <div style="position:absolute;top:150px;right:120px;z-index:3;">${phone(c,190)}</div>
+        </div>
+        <div style="position:absolute;bottom:140px;left:0;right:0;text-align:center;">${ctaEl(a)}</div>
+        ${foot()}`;
+    }
+    function laptopHero(a){
+      return `${glows}${rail(a.cat)}
+        <div style="position:absolute;top:150px;left:80px;right:80px;text-align:center;"><div class="serif t-primary" style="font-size:${a.hs||60}px;">${a.head}</div>${a.sub?`<div class="t-mute" style="font-family:Geist;font-size:22px;margin-top:20px;max-width:700px;margin-left:auto;margin-right:auto;">${a.sub}</div>`:''}</div>
+        <div style="position:absolute;top:${a.mt||540}px;left:0;right:0;display:flex;justify-content:center;transform:rotate(-2deg);">${laptop(a.cafe,720)}</div>
+        <div style="position:absolute;bottom:150px;left:0;right:0;text-align:center;">${ctaEl(a)}</div>
+        ${foot()}`;
+    }
+    function duo(a){ // laptop + phone
+      return `${glows}${rail(a.cat)}
+        <div style="position:absolute;top:150px;left:80px;width:920px;"><div class="serif t-primary" style="font-size:${a.hs||60}px;">${a.head}</div>${a.sub?`<div class="t-mute" style="font-family:Geist;font-size:21px;margin-top:18px;">${a.sub}</div>`:''}</div>
+        <div style="position:absolute;top:540px;left:0;right:0;height:470px;">
+          <div style="position:absolute;top:20px;right:110px;transform:rotate(3deg);">${laptop(a.cafe,600)}</div>
+          <div style="position:absolute;bottom:-10px;left:150px;transform:rotate(-6deg);z-index:2;">${phone(a.cafe,220)}</div>
+        </div>
+        <div style="position:absolute;bottom:150px;left:0;right:0;text-align:center;">${ctaEl(a)}</div>
+        ${foot()}`;
+    }
+    function portfolioWall(a){
+      const c=a.cafes||['neon','bloom','noir'];
+      return `${glows}${rail(a.cat)}
+        <div style="position:absolute;top:150px;left:80px;right:80px;text-align:center;"><div class="serif t-primary" style="font-size:${a.hs||64}px;">${a.head}</div></div>
+        <div style="position:absolute;top:460px;left:0;right:0;height:660px;">
+          <div style="position:absolute;top:40px;left:100px;width:520px;transform:rotate(-5deg);z-index:1;">${browser(c[0],520)}</div>
+          <div style="position:absolute;top:0;left:50%;transform:translateX(-46%);z-index:2;">${monitor(c[1],540)}</div>
+          <div style="position:absolute;top:260px;right:90px;transform:rotate(4deg);z-index:3;">${phone(c[2],210)}</div>
+        </div>
+        <div style="position:absolute;bottom:140px;left:0;right:0;text-align:center;">${ctaEl(a)}</div>
+        ${foot()}`;
+    }
+
+    // 30 GENERIC ADS ------------------------------------------------------
+    const A={
+      // PROBLEM
+      G1:{t:'monitorHero',cat:'PROBLEM',cafe:'noir',head:'Your business deserves a website<br>that looks the <span class="em">part</span>.',cta:'Book a Free Consultation'},
+      G2:{t:'splitMonitor',cat:'PROBLEM',cafe:'bloom',theme:'canvas',head:'Customers Google you.<br>What do they <span class="em">find</span>?',sub:'Old photos and a dead link — or a site that wins the click?',cta:'Get found'},
+      G3:{t:'monitorHero',cat:'PROBLEM',cafe:'analog',head:'Still running your business<br>without a <span class="em">website</span>?',cta:'Fix that'},
+      G4:{t:'splitMonitor',cat:'PROBLEM',cafe:'neon',head:'Your competitors<br>are online.<br>Are <span class="em">you</span>?',cta:'Get online'},
+      G5:{t:'laptopHero',cat:'PROBLEM',cafe:'hearth',head:'First impressions happen<br><span class="em">online</span> now.',cta:'Make yours count'},
+      G6:{t:'duo',cat:'PROBLEM',cafe:'linen',head:'An Instagram page isn’t your<br>whole <span class="em">online presence</span>.',sub:'Own a professional home customers can find, trust and buy from.',cta:'Build yours'},
+      G7:{t:'trio',cat:'PROBLEM',cafe:'garden',head:'If they can’t find you,<br>they’ll find <span class="em">someone else</span>.',cta:'Be findable'},
+      G8:{t:'trio',cat:'PROBLEM',cafe:'solene',head:'Look premium.<br><span class="em">Everywhere</span>.',cta:'See our work'},
+      G9:{t:'monitorHero',cat:'PROBLEM',cafe:'noir',head:'A website that works<br>while you <span class="em">sleep</span>.',cta:'Open 24/7'},
+      G10:{t:'splitMonitor',cat:'PROBLEM',cafe:'smash',head:'Turn searches<br>into <span class="em">customers</span>.',sub:'Get found on Google and give visitors a clear reason to buy.',cta:'Grow online'},
+      // SOLUTION
+      G11:{t:'portfolioWall',cat:'SOLUTION',cafes:['neon','bloom','noir'],head:'Websites for <span class="em">every</span> business.',cta:'See our work'},
+      G12:{t:'trio',cat:'SOLUTION',cafe:'noir',head:'One studio.<br>Web, apps & <span class="em">brand</span>.',cta:'Start a project'},
+      G13:{t:'trio',cat:'SOLUTION',cafe:'analog',head:'Your brand,<br>on every <span class="em">screen</span>.',cta:'See our work'},
+      G14:{t:'laptopHero',cat:'SOLUTION',cafe:'hearth',head:'Modern websites that<br>actually <span class="em">convert</span>.',cta:'Convert more'},
+      G15:{t:'splitMonitor',cat:'SOLUTION',cafe:'garden',head:'We design.<br>We build.<br>You <span class="em">grow</span>.',cta:'Let’s build it'},
+      G16:{t:'trio',cat:'SOLUTION',cafe:'solene',head:'Built for desktop,<br>tablet & <span class="em">mobile</span>.',cta:'See it live'},
+      G17:{t:'monitorHero',cat:'SOLUTION',cafe:'neon',head:'From idea to online<br>in <span class="em">7 days</span>.',chip:'From ₹14,999 · milestone payments',cta:'Start now'},
+      G18:{t:'splitMonitor',cat:'SOLUTION',cafe:'bloom',theme:'canvas',head:'Premium design.<br>Without the agency <span class="em">markup</span>.',sub:'Senior work, direct communication, fair pricing.',cta:'Get a quote'},
+      G19:{t:'duo',cat:'SOLUTION',cafe:'linen',head:'Your website,<br><span class="em">done right</span> the first time.',cta:'Start yours'},
+      G20:{t:'monitorHero',cat:'SOLUTION',cafe:'noir',head:'Big-studio quality.<br><span class="em">Small</span>-studio bill.',cta:'See our work'},
+      // OFFER
+      G21:{t:'monitorHero',cat:'OFFER',cafe:'garden',head:'Professional websites from',price:'₹14,999',hs:44,head2:true,cta:'Get a Free Quote'},
+      G22:{t:'splitMonitor',cat:'OFFER',cafe:'neon',head:'Now booking —<br>only <span class="em">5</span> projects<br>this month.',cta:'Claim a spot'},
+      G23:{t:'laptopHero',cat:'OFFER',cafe:'analog',head:'Free website <span class="em">audit</span><br>for 10 businesses.',sub:'We’ll show you exactly what’s costing you customers.',cta:'Claim your audit'},
+      G24:{t:'monitorHero',cat:'OFFER',cafe:'hearth',head:'Book a free consultation.<br>Leave with a <span class="em">plan</span>.',cta:'Book a Free Consultation'},
+      G25:{t:'portfolioWall',cat:'OFFER',cafes:['solene','neon','bloom'],head:'Launch offer — from <span class="em">₹14,999</span>.',cta:'Claim the offer'},
+      G26:{t:'duo',cat:'OFFER',cafe:'smash',head:'Your first website,<br><span class="em">live</span> in a week.',chip:'~7-day delivery',cta:'Get started'},
+      // TRUST
+      G27:{t:'portfolioWall',cat:'TRUST',cafes:['bloom','hearth','solene'],head:'Real businesses.<br>Real <span class="em">websites</span>.',cta:'See our work'},
+      G28:{t:'duo',cat:'TRUST',cafe:'noir',head:'Design you can <span class="em">trust</span> —<br>senior hands, no templates.',cta:'Meet the studio'},
+      G29:{t:'portfolioWall',cat:'TRUST',cafes:['neon','noir','garden'],head:'Websites we’re <span class="em">proud</span> of.',cta:'See our work'},
+      G30:{t:'splitMonitor',cat:'TRUST',cafe:'linen',theme:'canvas',head:'Senior design.<br>Direct talk.<br><span class="em">Zero</span> fluff.',sub:'The people who design it are the people you talk to.',cta:'Meet the studio'},
+    };
+    const a=A[id];const theme=a.theme||({dark:'dark'}[0]||( {noir:'dark',analog:'dark',smash:'dark',neon:'gradient',bloom:'canvas',linen:'canvas',garden:'canvas',hearth:'canvas',solene:'canvas'}[a.cafe] ))||'dark';
+    const stage=document.getElementById('stage');stage.dataset.theme=theme;
+    // special price hero for G21
+    let R={monitorHero,splitMonitor,trio,laptopHero,duo,portfolioWall}[a.t];
+    if(a.head2){ // price emphasis monitorHero
+      document.getElementById('root').innerHTML=`${glows}${rail(a.cat)}
+        <div style="position:absolute;top:160px;left:80px;right:80px;text-align:center;">
+          <div class="eyebrow" style="justify-content:center;margin-bottom:14px;color:var(--lime);"><span class="d"></span>LAUNCH OFFER</div>
+          <div class="serif t-primary" style="font-size:42px;">${a.head}</div>
+          <div style="font-family:Geist;font-weight:900;font-size:150px;line-height:0.95;color:var(--lime);text-shadow:0 20px 60px rgba(212,255,79,0.22);margin-top:2px;">${a.price}</div>
+        </div>
+        <div style="position:absolute;top:680px;left:0;right:0;display:flex;justify-content:center;">${monitor(a.cafe,450,a.url)}</div>
+        <div style="position:absolute;bottom:130px;left:0;right:0;text-align:center;">${ctaEl(a)}</div>
+        ${foot()}`;
+    } else {
+      document.getElementById('root').innerHTML=R(a);
+    }
+  </script>
+</body>
+</html>
