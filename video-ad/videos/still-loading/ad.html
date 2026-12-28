@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Zelexto — Still loading…</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../lib/core.css">
+<style>
+  /* ---------- S1: the outdated site ---------- */
+  #s1{background:#1a1d26}
+  .cap{position:absolute;left:50%;top:120px;padding:20px 34px;border-radius:999px;background:rgba(11,16,32,.92);border:1.5px solid rgba(139,123,240,.35);
+       font-family:var(--mono);font-size:30px;letter-spacing:.12em;text-transform:uppercase;color:var(--canvas);white-space:nowrap;z-index:30;box-shadow:0 20px 50px rgba(0,0,0,.5)}
+  #old{position:absolute;left:60px;top:300px;width:960px;height:1300px;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 60px 120px rgba(0,0,0,.6)}
+  #old .obar{height:64px;background:#dcdcdc;border-bottom:2px solid #b8b8b8;display:flex;align-items:center;gap:14px;padding:0 18px;font-family:Arial,sans-serif}
+  #old .obar .nav{width:40px;height:40px;border-radius:6px;display:grid;place-items:center;font-size:30px;color:#555}
+  #old .obar .url{flex:1;height:42px;background:#fff;border:1.5px solid #aaa;border-radius:6px;display:flex;align-items:center;gap:10px;padding:0 12px;font-size:21px;color:#444}
+  #old .obar .ns{color:#c0392b;font-weight:700;display:flex;align-items:center;gap:6px}
+  #old .page{position:relative;font-family:'Times New Roman',Times,serif;color:#000;background:#f4f0d0}
+  #old .hd{background:linear-gradient(#2b3a8c,#11205e);padding:22px 26px;color:#ffef5c;font-weight:900;font-size:62px;letter-spacing:2px;text-shadow:3px 3px 0 #c0392b;font-style:italic}
+  #old .hd small{display:block;color:#fff;font-size:22px;font-style:normal;text-shadow:none;letter-spacing:0;font-weight:400}
+  #old .mq{background:#000;color:#0f0;font-family:'Comic Sans MS',cursive;font-size:26px;padding:6px 0;white-space:nowrap;overflow:hidden}
+  #old .mq span{display:inline-block}
+  #old .navl{display:flex;gap:26px;padding:12px 26px;background:#ddd;font-size:24px}
+  #old .navl a{color:#00e;text-decoration:underline}
+  #old .ad{height:0;overflow:hidden;background:repeating-linear-gradient(45deg,#ff0,#ff0 20px,#f90 20px,#f90 40px);display:flex;align-items:center;justify-content:center;font:900 38px Arial;color:#c00}
+  #old .cols{display:flex;gap:18px;padding:22px 30px 22px 18px}
+  #old .left{width:330px;flex:none}
+  #old .broken{width:320px;height:240px;border:2px solid #999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#777;font:20px Arial;background:#fafafa}
+  #old .pix{width:330px;height:230px;image-rendering:pixelated;margin-top:16px;border:3px ridge #888;object-fit:cover}
+  #old .right{font-size:21px;line-height:1.25;transform:rotate(.4deg) translateX(14px)}
+  #old .right h2{font-size:40px;color:#800;margin-bottom:10px;font-family:'Comic Sans MS',cursive}
+  #old .right p{margin-bottom:12px}
+  #old .btn{display:inline-block;margin-top:8px;padding:8px 18px;background:linear-gradient(#eee,#bbb);border:2px outset #ccc;font:bold 24px Arial;color:#000}
+  #old .otab{margin:4px 18px 10px;border:3px ridge #999;border-collapse:collapse;width:924px;font-size:22px;background:#fffbe0}#old .otab th{background:#800;color:#ff0;padding:8px;font-size:26px}#old .otab td{border:1px solid #999;padding:10px 12px;color:#003}
+  #old .counter{margin:14px 18px;font:20px 'Courier New';background:#000;color:#f00;display:inline-block;padding:6px 10px;letter-spacing:3px}
+  #old .load{position:absolute;left:0;right:0;top:64px;bottom:0;background:rgba(255,255,255,.28);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;font:28px Arial;color:#333}
+  #old .spin{width:110px;height:110px;border-radius:50%;border:12px solid #ccc;border-top-color:#3a6fd8}
+  #old .pbar{width:520px;height:26px;border:2px solid #888;background:#eee;border-radius:4px;overflow:hidden}
+  #old .pbar i{display:block;height:100%;background:repeating-linear-gradient(90deg,#3a6fd8 0 18px,#5b8ae8 18px 22px)}
+  .band{position:absolute;left:-40px;right:-40px;mix-blend-mode:difference;z-index:40;display:none}
+  .cursor{position:absolute;width:56px;height:56px;z-index:60;left:0;top:0;transform-origin:8px 6px}
+
+  /* ---------- S2 ---------- */
+  #s2h{top:770px;font-size:128px}
+
+  /* ---------- S3: build ---------- */
+  #s3{background:var(--ink)}
+  #s3t{top:150px;font-size:100px}
+  #frame{position:absolute;left:70px;top:300px;width:940px;height:1200px;border-radius:22px;overflow:hidden;background:var(--canvas);
+         box-shadow:0 60px 110px rgba(20,10,80,.55),0 18px 40px rgba(0,0,0,.45);transform-origin:50% 50%}
+  #frame .bar{position:absolute;left:0;right:0;top:0;height:52px;background:#EEEDE8;display:flex;align-items:center;gap:11px;padding:0 22px;z-index:6}
+  #frame .bar i{width:15px;height:15px;border-radius:50%}
+  #frame .bar i:nth-child(1){background:#ff6158}#frame .bar i:nth-child(2){background:#ffbd2e}#frame .bar i:nth-child(3){background:#28c941}
+  #frame .bar span{margin-left:20px;flex:1;height:32px;border-radius:16px;background:#fff;font-family:var(--mono);font-size:17px;color:#7a7f8c;display:flex;align-items:center;gap:10px;padding-left:18px}
+  #frame .bar span b{color:#1e9e5a;font-weight:500}
+  #view{position:absolute;left:0;right:0;top:52px;bottom:0;overflow:hidden}
+  #gridl{position:absolute;inset:0;z-index:1}
+  #gridl i{position:absolute;top:0;bottom:0;width:1.5px;background:rgba(108,92,231,.22);transform-origin:top}
+  #page{position:absolute;left:0;top:0;width:940px;z-index:2}
+  .wf{position:absolute;border:2.5px solid var(--violet);border-radius:10px;background:rgba(108,92,231,.07);z-index:4}
+  .wf::after{content:attr(data-l);position:absolute;left:10px;top:6px;font-family:var(--mono);font-size:15px;letter-spacing:.12em;color:var(--violet);text-transform:uppercase}
+  .blk{position:absolute;overflow:hidden}
+  /* new site styles (fictional business "Sharma Interiors") */
+  .snav{display:flex;align-items:center;justify-content:space-between;padding:0 44px;height:96px;color:var(--ink)}
+  .snav .lg{font-family:var(--serif);font-size:40px;letter-spacing:-.02em}
+  .snav .lg em{color:var(--violet)}
+  .snav .lk{display:flex;gap:34px;font-size:21px;color:#3c4254}
+  .sbtn{background:var(--violet);color:#fff;border-radius:999px;font-weight:600;display:inline-flex;align-items:center;gap:10px;white-space:nowrap}
+  .shl{font-family:var(--serif);font-size:138px;line-height:.95;letter-spacing:-.03em;color:var(--ink)}
+  .shl .hl{color:var(--violet)}
+  .spara{font-size:25px;line-height:1.4;color:#4a5064}
+  .simg{border-radius:26px;overflow:hidden}
+  .simg img{width:100%;height:130%;object-fit:cover;display:block}
+  .card{border-radius:22px;overflow:hidden;background:#fff;box-shadow:0 20px 40px rgba(11,16,32,.1)}
+  .card img{width:100%;height:220px;object-fit:cover;display:block}
+  .card div{padding:16px 20px;font-size:22px;font-weight:600;color:var(--ink);display:flex;justify-content:space-between}
+  .card div span{font-family:var(--mono);font-weight:400;font-size:15px;color:#8B95A8;letter-spacing:.12em;align-self:center}
+  #sticky{position:absolute;left:28px;right:28px;bottom:26px;height:96px;border-radius:24px;background:rgba(11,16,32,.92);display:flex;align-items:center;justify-content:space-between;padding:0 18px 0 32px;z-index:5;
+          box-shadow:0 20px 50px rgba(11,16,32,.35)}
+  #sticky p{font-size:22px;color:var(--canvas)}#sticky p b{display:block;font-family:var(--serif);font-weight:400;font-size:32px}
+  #sticky .sbtn{padding:20px 30px;font-size:22px}
+  /* editor */
+  #editor{position:absolute;left:100px;width:880px;top:1010px;height:560px;border-radius:22px;background:#0d1124;border:1.5px solid rgba(139,123,240,.3);
+          box-shadow:0 50px 100px rgba(0,0,0,.6),0 0 80px rgba(108,92,231,.18);overflow:hidden;z-index:20}
+  #editor .eb{height:52px;display:flex;align-items:center;gap:10px;padding:0 20px;border-bottom:1px solid rgba(255,255,255,.07)}
+  #editor .eb i{width:13px;height:13px;border-radius:50%;background:#2a2f45}
+  #editor .eb span{margin-left:16px;font-family:var(--mono);font-size:18px;color:#c9cbe0;padding:8px 16px;background:rgba(255,255,255,.05);border-radius:8px}
+  #code{padding:22px 0;font-family:var(--mono);font-size:25px;line-height:1.62;color:#d7dae8;white-space:pre}
+  #code .ln{display:inline-block;width:62px;text-align:right;padding-right:22px;color:#4a5070}
+  .k{color:#a99cff}.f{color:#D4FF4F}.s{color:#f6c38b}.tg{color:#8bd5ff}.at{color:#b7bed6}.p{color:#7c829c}
+  /* ticks */
+  #ticks{position:absolute;left:0;right:0;top:1530px;display:flex;justify-content:center;gap:22px;z-index:10}
+  .tick{display:flex;align-items:center;gap:14px;padding:18px 28px;border-radius:999px;background:rgba(245,244,240,.07);border:1.5px solid rgba(245,244,240,.18);font-size:30px;font-weight:500;white-space:nowrap}
+  .tick svg{width:30px;height:30px;stroke:var(--violet-soft);fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+  /* mobile layout */
+  #mob{position:absolute;left:0;top:0;width:372px;z-index:3;color:var(--ink)}
+  /* S6 */
+  #s6h{top:520px;font-size:116px;line-height:1.02}
+  #chipsv{position:absolute;left:90px;right:90px;top:960px;display:flex;flex-wrap:wrap;justify-content:center;gap:24px}
+  .vchip{padding:26px 40px;border-radius:999px;background:rgba(255,255,255,.14);border:2px solid rgba(255,255,255,.35);font-size:42px;font-weight:500;white-space:nowrap;
+         box-shadow:0 24px 50px rgba(20,10,80,.3);display:flex;align-items:center;gap:16px}
+  .vchip i{width:14px;height:14px;border-radius:50%;background:var(--lime);box-shadow:0 0 10px var(--lime)}
+</style>
+</head>
+<body>
+<div id="stage">
+
+  <!-- S1 · the outdated site -->
+  <section class="scene" id="s1">
+    <div id="old">
+      <div class="obar"><div class="nav" id="backbtn">←</div><div class="nav">→</div><div class="nav">⟳</div>
+        <div class="url"><span class="ns">⚠ Not secure</span><span>sharmainteriors-online.biz/index_final2.html</span></div></div>
+      <div class="page" id="opage">
+        <div class="hd">Sharma Interiors<small>~ Best Interior Designer in Town Since Long Time ~</small></div>
+        <div class="mq"><span id="mqt">★ WELCOME TO OUR WEBSITE!!! ★ CALL NOW FOR BEST PRICE ★ WELCOME TO OUR WEBSITE!!! ★ CALL NOW ★</span></div>
+        <div class="navl"><a>Home</a><a>About Us</a><a>Gallery</a><a>Services</a><a id="contact">Contact Us</a></div>
+        <div class="ad" id="oad">!!! SPECIAL OFFER — CLICK HERE !!!</div>
+        <div class="cols">
+          <div class="left"><div class="broken"><div style="font-size:54px">🖼️</div>image_01.JPG</div><img class="pix" src="assets/old-lowres.jpg"></div>
+          <div class="right"><h2>Welcome!!!</h2>
+            <p>We are the leading interior designers providing services for home, office, shop, etc. We have many years of experiance in this field and do all type of work.</p>
+            <p>Please contact us for more details. Our office timings are 10 to 6. For enquiries please call or visit our office. Thank you for visiting.</p>
+            <span class="btn">Click Here For Gallery</span>
+          </div>
+        </div>
+        <table class="otab"><tr><th colspan="3">OUR SERVICES</th></tr><tr><td>Home Interior</td><td>Office Interior</td><td>Shop Interior</td></tr><tr><td>Modular Kitchen</td><td>False Ceiling</td><td>Painting Work</td></tr><tr><td>Furniture</td><td>Wallpaper</td><td>All Type Work</td></tr></table>
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:0 18px"><div class="counter">VISITOR NO. 004213</div><a style="color:#00e;text-decoration:underline;font-size:22px">Sign our Guestbook!</a></div>
+        <div style="text-align:center;font-size:18px;color:#555;padding:18px 0 30px">Best viewed at 800×600 · © 2009 Sharma Interiors · Site under construction 🚧</div>
+      </div>
+      <div class="load" id="oload"><div class="spin" id="spin"></div><div>Loading, please wait…</div><div class="pbar"><i id="pfill"></i></div><div id="pct" style="font:22px 'Courier New'">0%</div></div>
+    </div>
+    <div class="band" id="b0"></div><div class="band" id="b1"></div><div class="band" id="b2"></div>
+    <div class="cap" id="cap1">A customer finds you on Google…</div>
+    <div class="cap" id="cap2">…and leaves before it loads.</div>
+    <svg class="cursor" id="cur1" viewBox="0 0 24 24"><path d="M4 2l15 11-6.5 1.2L16 21l-3 1.4-3.4-6.9L4 19z" fill="#111" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/></svg>
+  </section>
+
+  <!-- S2 · statement -->
+  <section class="scene ink" id="s2">
+    <div class="dots"></div>
+    <div class="glow" id="g2" style="width:900px;height:900px;background:rgba(108,92,231,.32)"></div>
+    <div class="center serif" id="s2h"></div>
+  </section>
+
+  <!-- S3 · rebuild → new site → responsive -->
+  <section class="scene ink" id="s3">
+    <div class="dots" style="opacity:.7"></div>
+    <div class="glow" id="g3" style="width:1100px;height:900px;background:rgba(108,92,231,.3)"></div>
+    <div class="center serif" id="s3t"></div>
+    <div class="center serif" id="s3t2" style="top:150px;font-size:100px"></div>
+    <div id="frame">
+      <div class="bar" id="fbar"><i></i><i></i><i></i><span><b>🔒</b> sharmainteriors.com</span></div>
+      <div id="view">
+        <div id="gridl"></div>
+        <div id="page"></div>
+        <div id="mob"></div>
+        <div id="sticky"><p>Free site visit<b>Book this week</b></p><span class="sbtn">Book a visit →</span></div>
+      </div>
+    </div>
+    <div id="editor"><div class="eb"><i></i><i></i><i></i><span>app/page.tsx</span></div><div id="code"></div></div>
+    <div id="ticks"></div>
+    <svg class="cursor" id="cur2" viewBox="0 0 24 24"><path d="M4 2l15 11-6.5 1.2L16 21l-3 1.4-3.4-6.9L4 19z" fill="#111" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/></svg>
+  </section>
+
+  <!-- S6 · capabilities -->
+  <section class="scene violetbg" id="s6">
+    <svg class="rings" id="rg6"></svg>
+    <div class="stamp" style="left:60px;top:90px;opacity:.6">zelexto.studio</div>
+    <div class="stamp" style="right:60px;top:90px;opacity:.6">MMXXVI</div>
+    <div class="center serif" id="s6h"></div>
+    <div id="chipsv"></div>
+  </section>
+
+  <!-- S7 · end card -->
+  <section class="scene" id="s7"></section>
+</div>
+
+<script src="../../lib/core.js"></script>
+<script>
+const {$,clamp,lerp,E,P,tf,words,animWords,typeText,rings,drawRings,circleT,wipeT,endCard,boot,wordIn}=Z;
+const hash=n=>{let x=Math.sin(n*127.1+311.7)*43758.5453;return x-Math.floor(x)};
+
+/* ===== TIMELINE =====
+   S1 old site 0–4.05 · S2 statement 4.0–6.95 · S3 rebuild/new site/responsive 6.9–20.45
+   S6 capabilities 20.4–23.95 · S7 end card 23.85–28.5 */
+const END=28.5;
+
+/* ---------- S1 ---------- */
+function S1(t){
+  const old=$('#old');
+  // camera: slow push-in, jitter after layout shift
+  const push=P(t,0,4,E.lin);
+  let jx=0,jy=0;if(t>1.95&&t<2.4){const f=Math.floor(t*60);jx=(hash(f)-.5)*18;jy=(hash(f+9)-.5)*12}
+  let gl=0;if(t>3.45){const f=Math.floor(t*30);gl=1;jx+=(hash(f)-.5)*60;jy+=(hash(f+3)-.5)*20}
+  tf(old,{x:jx,y:jy+lerp(30,0,P(t,0,.6)),s:lerp(.96,1.04,push),o:P(t,0,.35),r:-.4});
+  old.style.filter=gl?`hue-rotate(${(hash(Math.floor(t*30))*180)|0}deg) contrast(1.6) saturate(1.8)`:'none';
+  // marquee
+  $('#mqt').style.transform=`translateX(${960-((t*180)%1900)}px)`;
+  // loader: spin + progress stalls at 87%
+  $('#spin').style.transform=`rotate(${t*400}deg)`;
+  const pr=Math.round(87*P(t,.2,1.7,E.out));$('#pfill').style.width=pr+'%';$('#pct').textContent=pr+'%';
+  $('#oload').style.opacity=1-P(t,2.95,3.1)*.0;
+  // layout shift: ad banner pushes content down
+  const ad=P(t,1.95,2.1,E.out);$('#oad').style.height=(ad*120)+'px';
+  // captions
+  const c1=$('#cap1'),c2=$('#cap2');
+  {const a=P(t,.3,.8),b=P(t,2.25,2.5,E.in);tf(c1,{x:-c1.offsetWidth/2,y:(1-a)*20-b*20,o:a*(1-b),blur:(1-a)*10+b*10})}
+  {const a=P(t,2.5,3.0),b=P(t,3.5,3.7,E.in);tf(c2,{x:-c2.offsetWidth/2,y:(1-a)*20,o:a*(1-b),blur:(1-a)*10+b*10})}
+  // cursor path: in → hovers "Contact Us" → misclick after shift → to back button → click
+  const cur=$('#cur1');
+  const pts=[[1100,1500,.6],[760,720,1.3],[720,700,1.95],[730,840,2.4],[150,340,3.25]];
+  let cx=pts[0][0],cy=pts[0][1];
+  for(let i=1;i<pts.length;i++){const k=P(t,pts[i-1][2],pts[i][2],E.inOut);cx=lerp(cx,pts[i][0],k);cy=lerp(cy,pts[i][1],k)}
+  const click=P(t,3.3,3.38)-P(t,3.38,3.5);
+  tf(cur,{x:cx,y:cy,s:1-click*.25,o:P(t,.6,.9)*(t>3.6?0:1)});
+  // glitch bands
+  ['#b0','#b1','#b2'].forEach((id,i)=>{const b=$(id);if(t>3.45&&t<4.05){const f=Math.floor(t*30)+i*7;b.style.display='block';
+    b.style.top=(hash(f)*1800)+'px';b.style.height=(20+hash(f+1)*140)+'px';b.style.background=['#6C5CE7','#D4FF4F','#F5F4F0'][i];
+    b.style.transform=`translateX(${(hash(f+2)-.5)*120}px)`}else b.style.display='none'});
+}
+
+/* ---------- S2 ---------- */
+const s2w=words($('#s2h'),'Your website | should *sell,* | not stall.');
+function S2(t){
+  const g=$('#g2');g.style.left=(90+Math.sin(t*.5)*120)+'px';g.style.top=(1100+Math.cos(t*.4)*100)+'px';
+  animWords(s2w,t,4.2,6.55,.12,50);
+  tf($('#s2h'),{s:1+P(t,4,7,E.lin)*.05});
+}
+
+/* ---------- S3 build: page model (site coords, 940 wide) ---------- */
+const SITE=[ // id, x,y,w,h, label, html, revealAt
+  ['nav',0,0,940,96,'nav',`<div class="snav"><div class="lg">Sharma <em>Interiors</em></div><div class="lk"><span>Projects</span><span>Studio</span><span>Journal</span></div></div>`],
+  ['h1',44,130,852,280,'h1',`<div class="shl"><span class="w">Rooms</span> <span class="w">that</span><br><span class="w it hl">breathe.</span></div>`],
+  ['para',44,440,520,110,'p',`<div class="spara">Calm, considered interiors for homes and studios across Kochi — designed around how you live.</div>`],
+  ['cta',620,450,276,84,'button',`<span class="sbtn" style="padding:24px 34px;font-size:24px">Book a visit →</span>`],
+  ['img',44,590,852,470,'image',`<div class="simg" style="width:100%;height:100%"><img src="assets/hero.jpg" id="heroimg"></div>`],
+  ['c1',44,1100,270,290,'card',`<div class="card"><img src="assets/card1.jpg"><div>Living <span>/01</span></div></div>`],
+  ['c2',335,1100,270,290,'card',`<div class="card"><img src="assets/card2.jpg"><div>Bedroom <span>/02</span></div></div>`],
+  ['c3',626,1100,270,290,'card',`<div class="card"><img src="assets/card3.jpg"><div>Studio <span>/03</span></div></div>`],
+];
+// where each block "was" on the old site (scattered, misaligned) before snapping to the grid
+const OLDPOS={nav:[-20,-10,980,140,-2],h1:[200,200,500,90,3],para:[480,620,380,260,2],cta:[60,820,240,60,-4],img:[10,330,330,240,-3],c1:[520,860,200,120,6],c2:[90,1040,300,150,-5],c3:[600,1120,250,110,4]};
+const page=$('#page'),blocks={};
+SITE.forEach(([id,x,y,w,h,l,html])=>{
+  const b=document.createElement('div');b.className='blk';b.style.cssText=`left:${x}px;top:${y}px;width:${w}px;height:${h}px`;b.innerHTML=html;page.appendChild(b);
+  const f=document.createElement('div');f.className='wf';f.dataset.l=l;page.appendChild(f);blocks[id]={b,f,x,y,w,h};
+});
+const h1w=[...blocks.h1.b.querySelectorAll('.w')];
+// grid lines
+for(let i=0;i<=12;i++){const g=document.createElement('i');g.style.left=(44+i*(852/12))+'px';$('#gridl').appendChild(g)}
+const gls=[...document.querySelectorAll('#gridl i')];
+// mobile layout (same brand, stacked)
+$('#mob').innerHTML=`
+  <div style="display:flex;justify-content:space-between;align-items:center;padding:70px 26px 16px"><div style="font-family:var(--serif);font-size:30px">Sharma <em style="color:var(--violet)">Interiors</em></div><div style="width:34px;height:3px;background:var(--ink);box-shadow:0 9px 0 var(--ink)"></div></div>
+  <div style="padding:10px 26px 0" class="shl" ><span style="font-size:84px;line-height:.95">Rooms that<br><span class="it hl">breathe.</span></span></div>
+  <div class="spara" style="font-size:19px;padding:14px 26px">Calm, considered interiors for homes and studios across Kochi.</div>
+  <div style="padding:6px 26px 18px"><span class="sbtn" style="padding:16px 24px;font-size:19px">Book a visit →</span></div>
+  <div class="simg" style="margin:0 18px;height:300px"><img src="assets/hero.jpg" style="height:100%"></div>
+  <div class="card" style="margin:18px"><img src="assets/card1.jpg"><div>Living <span>/01</span></div></div>
+  <div class="card" style="margin:18px"><img src="assets/card2.jpg"><div>Bedroom <span>/02</span></div></div>`;
+// code
+const CODE=[
+ [['k','export default function '],['f','Home'],['p','() {']],
+ [['k','  return '],['p','(']],
+ [['tg','    <Hero'],['at',' title='],['s','"Rooms that breathe."'],['tg',' />']],
+ [['tg','    <Gallery'],['at',' items='],['p','{projects}'],['tg',' animate />']],
+ [['tg','    <BookVisit'],['at',' cta='],['s','"Book a visit"'],['tg',' sticky />']],
+ [['tg','    <SEO'],['at',' title='],['s','"Interior designers in Kochi"'],['tg',' />']],
+ [['p','  )']],
+ [['p','}']],
+];
+const CODELEN=CODE.reduce((a,l)=>a+l.reduce((b,[,s])=>b+s.length,0)+1,0);
+function drawCode(n){let out='',left=n;
+  CODE.forEach((l,i)=>{if(left<=0&&i>0)return;let line=`<span class="ln">${i+1}</span>`;
+    l.forEach(([c,s])=>{const take=Math.max(0,Math.min(s.length,left));if(take>0)line+=`<span class="${c}">${s.slice(0,take).replace(/</g,'&lt;')}</span>`;left-=s.length});
+    left-=1;out+=line+(left>0||i===0?'\n':'')});
+  $('#code').innerHTML=out+'<span style="color:var(--lime)">▍</span>'}
+// ticks
+const TICK='<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg>';
+$('#ticks').innerHTML=['Loads fast','Mobile-first','SEO-ready'].map(s=>`<div class="tick">${TICK}${s}</div>`).join('');
+const ticks=[...document.querySelectorAll('.tick')];
+const t3=words($('#s3t'),"Let’s *rebuild* it.");
+const t32=words($('#s3t2'),"Every *screen.*");
+
+function S3(t){
+  const g=$('#g3');g.style.left=(0+Math.sin(t*.4)*140)+'px';g.style.top=(1150+Math.cos(t*.35)*120)+'px';
+  animWords(t3,t,7.05,11.2,.11,44);
+  animWords(t32,t,17.35,20.0,.12,44);
+  const fr=$('#frame');
+  // frame entrance + camera push; then responsive morph to phone
+  const ent=P(t,6.95,7.7,E.expo), m=P(t,17.3,18.3,E.inOut);
+  const W=lerp(940,400,m),H=lerp(1200,840,m);
+  fr.style.width=W+'px';fr.style.height=H+'px';fr.style.left=(540-W/2)+'px';fr.style.top=(lerp(900,960,m)-H/2)+'px';
+  fr.style.borderRadius=lerp(22,64,m)+'px';fr.style.padding=lerp(0,14,m)+'px';fr.style.background=m>0?`rgb(${lerp(245,11,m)|0},${lerp(244,13,m)|0},${lerp(240,22,m)|0})`:'var(--canvas)';
+  const v=$('#view');v.style.top=lerp(52,14,m)+'px';v.style.left=v.style.right=v.style.bottom=lerp(0,14,m)+'px';v.style.borderRadius=lerp(0,52,m)+'px';v.style.background='var(--canvas)';
+  $('#fbar').style.opacity=1-P(t,17.3,17.6);
+  const push=P(t,11.4,17.2,E.lin);
+  tf(fr,{s:lerp(.86,1,ent)*(1+push*.035)*(1-P(t,20.0,20.4,E.in)*.1),y:(1-ent)*80+Math.sin(t*1.1)*(m>.5?6:0),blur:(1-ent)*12,o:clamp(ent*1.5),rx:(1-ent)*8});
+  // grid lines draw, then fade when site is real
+  gls.forEach((l,i)=>{const k=P(t,7.25+i*.03,7.85+i*.03,E.out);l.style.transform=`scaleY(${k})`;l.style.opacity=1-P(t,12.2,12.8)});
+  // blocks: wireframes fly from old scattered spots into grid, then content reveals
+  SITE.forEach(([id],i)=>{const B=blocks[id],o=OLDPOS[id];
+    const k=P(t,7.55+i*.07,8.45+i*.07,E.expo);
+    const x=lerp(o[0],B.x,k),y=lerp(o[1],B.y,k),w=lerp(o[2],B.w,k),h=lerp(o[3],B.h,k),r=lerp(o[4],0,k);
+    B.f.style.left=x+'px';B.f.style.top=y+'px';B.f.style.width=w+'px';B.f.style.height=h+'px';
+    const rv=P(t,11.45+i*.1,12.05+i*.1,E.out);
+    tf(B.f,{r,o:clamp(P(t,7.45+i*.07,7.7+i*.07)*1)*(1-rv),s:1});
+    B.b.style.clipPath=`inset(${(1-rv)*100}% 0 0 0 round 0)`;
+    tf(B.b,{y:(1-rv)*30,o:rv>0?1:0});
+  });
+  // kinetic hero words
+  h1w.forEach((w,i)=>{const q=wordIn(t,11.65+i*.12,.6,60);tf(w,q)});
+  // page scroll + parallax, sticky CTA
+  const sc=P(t,12.9,15.6,E.inOut)*560;
+  tf(page,{y:-sc,o:1-P(t,17.3,17.6)});
+  const hi=$('#heroimg');if(hi)hi.style.transform=`translateY(${-90+sc*.28}px)`;
+  ['c1','c2','c3'].forEach((id,i)=>{const q=P(t,13.7+i*.15,14.4+i*.15,E.out);tf(blocks[id].b.firstChild,{y:(1-q)*120,o:t<12?1:clamp(.25+q)})});
+  {const q=P(t,12.4,12.9,E.back);tf($('#sticky'),{y:(1-q)*150,o:clamp(q*2)*(1-P(t,17.3,17.5))})}
+  const btn=$('#sticky .sbtn'),hov=P(t,15.9,16.2)*(1-P(t,16.9,17.2));btn.style.boxShadow=`0 0 0 ${hov*6}px rgba(108,92,231,.3)`;btn.style.transform=`scale(${1+hov*.04-(P(t,16.35,16.42)-P(t,16.42,16.55))*.06})`;
+  // mobile content
+  {const q=P(t,17.75,18.3);const ms=P(t,18.5,19.9,E.inOut)*620;tf($('#mob'),{o:q,y:-ms,blur:(1-q)*8})}
+  // editor
+  {const q=P(t,8.35,9.0,E.expo),x=P(t,11.05,11.5,E.in);tf($('#editor'),{y:lerp(700,0,q)+x*720,o:clamp(q*2)*(1-x),rx:(1-q)*10});
+   drawCode(Math.floor(clamp((t-8.95)/2.0)*CODELEN))}
+  // ticks
+  ticks.forEach((k,i)=>{const q=P(t,13.0+i*.35,13.6+i*.35,E.back),x=P(t,16.95,17.25,E.in);tf(k,{s:lerp(.6,1,q),o:clamp(q*2)*(1-x),y:(1-clamp(q))*30+x*20,blur:x*8})});
+  // cursor in the new site: glides to the sticky CTA and clicks
+  {const c=$('#cur2'),a=P(t,15.2,15.95,E.inOut),cl=P(t,16.35,16.42)-P(t,16.42,16.55);
+   tf(c,{x:lerp(1100,820,a),y:lerp(1300,1430,a),s:1-cl*.25,o:P(t,15.2,15.4)*(1-P(t,16.9,17.1))})}
+}
+
+/* ---------- S6 ---------- */
+const R6=rings($('#rg6'));
+const s6w=words($('#s6h'),'If it runs on a screen, | we *build* it.');
+$('#chipsv').innerHTML=['Websites','Web apps','Mobile apps','AI automation','SEO basics'].map(s=>`<div class="vchip"><i></i>${s}</div>`).join('');
+const vch=[...document.querySelectorAll('.vchip')];
+function S6(t){
+  drawRings(R6,t);
+  animWords(s6w,t,20.55,23.5,.1,46);
+  vch.forEach((c,i)=>{const q=P(t,21.2+i*.17,21.75+i*.17,E.back),x=P(t,23.45+i*.03,23.75,E.in);
+    tf(c,{s:lerp(.5,1,q)*(1-x*.1),o:clamp(q*2)*(1-x),y:(1-clamp(q))*40+Math.sin(t*1.4+i)*4,blur:(1-clamp(q*1.5))*8+x*10})});
+}
+
+/* ---------- S7 ---------- */
+const EC=endCard($('#s7'),{tag:'Your website should | *work* for you.',cta:'Get a free website audit',cats:'Websites · Apps · AI · SEO'});
+
+boot({END,scenes:[
+  {id:'s1',a:0,b:4.05,fn:S1},
+  {id:'s2',a:4.0,b:6.95,fn:S2},
+  {id:'s3',a:6.9,b:20.45,fn:S3},
+  {id:'s6',a:20.4,b:23.95,fn:S6},
+  {id:'s7',a:23.85,b:END,fn:t=>EC(t,23.85)},
+],after:t=>{
+  wipeT(t,19.85,20.45,'linear-gradient(150deg,#7A6BF0,#5A48D6 46%,#3a2f8f)');
+  circleT(t,23.4,23.9,'#0B1020');
+}});
+</script>
+</body>
+</html>
