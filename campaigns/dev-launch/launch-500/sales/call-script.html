@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<title>Zelexto — WhatsApp call script (Manglish)</title>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+@page{size:A4;margin:13mm 14mm 14mm}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#0B1020;--canvas:#F5F4F0;--violet:#6C5CE7;--vsoft:#8B7BF0;--lime:#D4FF4F;--gr:#5B6475;--grs:#8B95A8}
+body{font-family:Geist,-apple-system,Helvetica,sans-serif;color:var(--ink);font-size:9.6pt;line-height:1.45;-webkit-print-color-adjust:exact;print-color-adjust:exact;letter-spacing:-.005em}
+.hdr{background:var(--ink);color:var(--canvas);border-radius:5mm;padding:8mm 8mm 7mm;position:relative;overflow:hidden}
+.hdr:before{content:"";position:absolute;right:-40mm;top:-50mm;width:110mm;height:110mm;border-radius:50%;background:radial-gradient(circle,rgba(108,92,231,.6),rgba(108,92,231,0) 68%)}
+.mono{font-family:'Geist Mono',monospace;text-transform:uppercase;letter-spacing:.18em;font-size:7.8pt}
+.hdr .mono{color:var(--grs);position:relative}
+.hdr h1{font-family:'Instrument Serif',serif;font-weight:400;font-size:28pt;line-height:1.05;letter-spacing:-.02em;margin-top:3mm;position:relative}
+.hdr h1 em{color:var(--vsoft)}
+.hdr p{color:#C9CDD8;margin-top:3mm;max-width:150mm;position:relative}
+.rules{display:grid;grid-template-columns:repeat(4,1fr);gap:3mm;margin-top:5mm;position:relative}
+.rules div{background:#141B36;border:1px solid #262F52;border-radius:3mm;padding:3mm;font-size:8.3pt;color:#D6D9E2;line-height:1.35}
+.rules b{display:block;color:var(--lime);font-weight:600;margin-bottom:1mm}
+h2{font-family:'Instrument Serif',serif;font-weight:400;font-size:19pt;letter-spacing:-.02em;margin:7mm 0 1mm;display:flex;align-items:baseline;gap:3mm;break-after:avoid}
+h2 .n{font-style:italic;color:var(--violet)}
+h2 small{font-family:'Geist Mono',monospace;font-size:7.5pt;letter-spacing:.15em;color:var(--gr);text-transform:uppercase}
+.sub{color:var(--gr);font-size:8.8pt;margin-bottom:2.5mm}
+.msg{background:#fff;border:1px solid #E3E0D6;border-left:3px solid #25D366;border-radius:2.5mm;padding:3mm 4mm;margin:2mm 0;break-inside:avoid;white-space:pre-line}
+.msg .lbl{font-family:'Geist Mono',monospace;font-size:7pt;letter-spacing:.15em;text-transform:uppercase;color:var(--gr);display:block;margin-bottom:1mm;white-space:normal}
+.say{background:#fff;border:1px solid #E3E0D6;border-radius:2.5mm;padding:3mm 4mm;margin:2mm 0;break-inside:avoid}
+.say .lbl{font-family:'Geist Mono',monospace;font-size:7pt;letter-spacing:.15em;text-transform:uppercase;color:var(--violet);display:block;margin-bottom:1mm}
+.say q{quotes:none;display:block;font-size:10pt}
+.say q+q{margin-top:1.5mm}
+.tip{font-size:8.4pt;color:var(--gr);margin-top:1.5mm}
+.tip b{color:var(--ink)}
+table{width:100%;border-collapse:separate;border-spacing:0;margin-top:2mm;break-inside:auto}
+th{font-family:'Geist Mono',monospace;font-size:7pt;letter-spacing:.15em;text-transform:uppercase;color:var(--gr);text-align:left;font-weight:500;padding:0 3mm 1.5mm}
+td{background:#fff;border-top:1px solid #E3E0D6;padding:2.6mm 3mm;vertical-align:top;font-size:9pt}
+tr{break-inside:avoid}
+td:first-child{font-weight:600;width:33%;border-left:1px solid #E3E0D6}
+td:last-child{border-right:1px solid #E3E0D6}
+tr:last-child td{border-bottom:1px solid #E3E0D6}
+tr:first-child td:first-child{border-top-left-radius:2.5mm}tr:first-child td:last-child{border-top-right-radius:2.5mm}
+tr:last-child td:first-child{border-bottom-left-radius:2.5mm}tr:last-child td:last-child{border-bottom-right-radius:2.5mm}
+.qs{display:grid;grid-template-columns:1fr 1fr;gap:2mm 4mm;margin-top:2mm}
+.qs div{background:#fff;border:1px solid #E3E0D6;border-radius:2.5mm;padding:2.5mm 3.5mm;break-inside:avoid}
+.qs b{display:block;font-size:7.2pt;font-family:'Geist Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--violet);font-weight:500}
+.dd{display:grid;grid-template-columns:1fr 1fr;gap:4mm;margin-top:2mm;break-inside:avoid}
+.dd div{border-radius:3mm;padding:4mm}
+.do{background:#EEF9E8;border:1px solid #CFE9C2}
+.dont{background:#FBEDEC;border:1px solid #F0CFCC}
+.dd h4{font-size:9pt;margin-bottom:1.5mm}
+.dd li{margin-left:4mm;margin-bottom:1mm;font-size:8.8pt}
+.flow{display:flex;gap:2mm;margin-top:2mm;flex-wrap:wrap}
+.flow span{background:var(--ink);color:var(--canvas);border-radius:99px;padding:1.5mm 3.5mm;font-size:8.2pt}
+.flow span i{color:var(--lime);font-style:normal;font-family:'Geist Mono',monospace;margin-right:1.5mm}
+.pb{break-before:page}
+</style></head><body>
+
+<div class="hdr">
+  <div class="mono">Internal · for Akash only · do not send to clients</div>
+  <h1>WhatsApp lead → <em>soft call</em> → homepage design</h1>
+  <p>A friendly, low-pressure approach in Manglish. The goal of the call is not to "sell". It is to understand their business, recommend one plan, and agree the next step (homepage design in 48 hours).</p>
+  <div class="rules">
+    <div><b>Reply in 5 min</b>A lead replied to fast is many times more likely to book a call.</div>
+    <div><b>Listen 70%</b>Ask, then stay quiet. They should talk more than you.</div>
+    <div><b>One plan only</b>Recommend the plan that fits. Don't list all 5.</div>
+    <div><b>No discount on call 1</b>Value first. A quick discount makes the price look fake.</div>
+  </div>
+</div>
+
+<h2><span class="n">01</span> Right now: reply to "details please" <small>send in this order</small></h2>
+<p class="sub">Don't send only the PDF. A PDF with no question gets "ok 👍" and silence. Always end with a question.</p>
+
+<div class="msg"><span class="lbl">Message 1 · text</span>Hi 😊 Thanks for messaging Zelexto! Njan Akash aanu.
+Ningalude business-nu pattiya website plans-um prices-um ee PDF-il und 👇</div>
+<div class="msg"><span class="lbl">Message 2 · attach</span>📎 Zelexto-Website-Plans-2027.pdf</div>
+<div class="msg"><span class="lbl">Message 3 · the question that starts the conversation</span>Correct plan suggest cheyyan 2 chodyam:
+1️⃣ Ningalude business enthaanu? (name / Instagram link undenkil ayakkamo?)
+2️⃣ Ippo website undo, atho puthiyathu venam?</div>
+
+<p class="tip"><b>If they answer:</b> reply to their answer in 1–2 lines, then ask for the call (message 4). <b>If no reply in 4 hours:</b> send the follow-up below once. <b>If no reply in 24 hours:</b> mark "unqualified" in lead-sheet.csv and stop chasing.</p>
+
+<div class="msg"><span class="lbl">Message 4 · ask for the call</span>Super 👌 [business name] pole ulla business-nu website valare help cheyyum.
+Oru 10 minute WhatsApp call cheythaal ningalude requirement manassilaakki correct plan-um price-um fix cheythu tharaam. Innu eppozha free? Evening ok aano?</div>
+<div class="msg"><span class="lbl">Follow-up · only once, after 4 hours</span>Hi, PDF nokkiyo? 🙂 Ethu plan aanu ningalkku pattunnathu ennu doubt undenkil, oru 10 min call-il clear aakkam. Ningalkku convenient time paranjaal mathi.</div>
+
+<h2><span class="n">02</span> Before the call <small>5 minutes</small></h2>
+<div class="qs">
+  <div><b>Check them</b>Open their Instagram / Google Maps. Note what they sell, reviews, how they look online.</div>
+  <div><b>Keep ready</b>The PDF, zelexto.com/#work, and lead-sheet.csv open to take notes.</div>
+  <div><b>Find one gap</b>e.g. "No Google listing", "menu only in stories", "old website not mobile friendly".</div>
+  <div><b>Call on time</b>Quiet place, phone charged. Voice call is fine; no need for video.</div>
+</div>
+
+<h2><span class="n">03</span> The call <small>10–15 minutes</small></h2>
+<div class="flow"><span><i>1</i>Hello + permission</span><span><i>2</i>Plan the call</span><span><i>3</i>Ask & listen</span><span><i>4</i>Repeat back</span><span><i>5</i>Recommend 1 plan</span><span><i>6</i>Next step</span></div>
+
+<div class="say"><span class="lbl">1 · Hello + permission (30 sec)</span>
+<q>"Hello, [Name] alle? Njan Akash, Zelexto-il ninnu. Website-ine kurichu WhatsApp-il message ayachirunnallo. Ippo oru 10 minute samsaarikkan pattumo?"</q>
+<q>If busy: "No problem! Ethu time aanu better? Njan aa time-il vilikkam."</q></div>
+
+<div class="say"><span class="lbl">2 · Plan the call (takes the pressure off)</span>
+<q>"Njan aadyam ningalude business-ine kurichu kurachu chodikkatte. Ennittu ningalkku sharikkum enthu venam ennu nokki, correct aaya plan suggest cheyyam. Ishtapettaal mathram munnottu pokaam, no pressure 🙂"</q></div>
+
+<div class="say"><span class="lbl">3 · Ask & listen. Pick 4–5, don't interrogate</span>
+<q>• "Business-ine kurichu onnu parayamo? Ethra naal aayi? Customers kooduthalum evide ninnaanu varunnathu?"</q>
+<q>• "Ippo aalukal ningale online-il engane kandupidikkunnu? Instagram, Google, word of mouth?"</q>
+<q>• "Website vannaal, athu ningalkku enthu cheythu tharanam ennaanu aagraham? More calls? Orders? Bookings?"</q>
+<q>• "Customers sthiramaayi chodikkunna chodyangal enthokke? Menu, price, timing, location?"</q>
+<q>• "Eppozhaanu website live aakendathu? Ethenkilum season / opening / offer undo?"</q>
+<q>• "Ithu decide cheyyunnathu ningal thanne aano, atho partner-um koode undo?"</q>
+<p class="tip"><b>Tip:</b> after each answer say "okay… athu kollaam" and wait 2 seconds. People add the important details in that pause.</p></div>
+
+<div class="say"><span class="lbl">4 · Repeat back (this is where trust is built)</span>
+<q>"Appo njan manassilaakkiyath: ningalkku [problem, e.g. Instagram-il maathram aanu, Google-il kaanilla], customers [enquiry] ennu sthiramaayi chodikkunnu, [date]-nu munpu oru proper website venam. Correct alle?"</q></div>
+
+<div class="say"><span class="lbl">5 · Recommend ONE plan</span>
+<q><b>Business Website:</b> "Ningalude case-il <b>Business Website</b> aanu best. 5 pages vare: home, services/menu, gallery, about, contact. WhatsApp button, Google Maps, Google Business setup ellam und. 7 working days-il live aakum. Founding price ₹14,999 aanu, regular ₹24,999. Aadyathe 8 clients-nu maathram aanu ee price."</q>
+<q><b>Landing Page</b> (if they run ads / one service): "Ningal ads run cheyyunnathukondu, oru <b>Landing Page</b> mathi. Oru page, oru offer, oru WhatsApp button. Ad-il ninnu varunna aalukal direct aayi enquiry cheyyum. 3–4 days-il ready, ₹9,999."</q>
+<q>Then stop talking and ask: <b>"Ithu ningalkku ok aayi thonnunnundo?"</b></q></div>
+
+<div class="say"><span class="lbl">6 · Next step (soft close)</span>
+<q>"Ningalkku interest undenkil, njan aadyam ningalude <b>homepage design</b> cheythu 48 hours-il ayakkam. Athu kandittu ishtapettaal mathram 50% advance thannu build start cheyyam. Ishtapettillenkil oru problem-um illa. Appo ningalude logo-um kurachu photos-um WhatsApp-il ayakkamo?"</q>
+<q>If they hesitate: "Sure, aalochichittu paranjaal mathi. Njan ee call-inte summary-um price-um WhatsApp-il ayakkam. [Day]-nu onnu check cheyyatte?"</q></div>
+
+<p class="tip"><b>Only offer the free homepage design to qualified leads:</b> a real business, needs a site within about 60 days, and didn't reject the price range. Don't offer it to someone who only wants free work.</p>
+
+<h2><span class="n">04</span> When they push back <small>stay calm, agree first, then answer</small></h2>
+<table>
+<tr><th>They say</th><th>You say (Manglish)</th></tr>
+<tr><td>"Price kurachu kooduthal aanu."</td><td>"Manassilaakum 🙂 Website oru one-time investment aanu, varshangalolam use cheyyam. Ithil design, mobile, Google setup ellam und, pinne hidden charges illa. Budget tight aanenkil, ₹9,999-nte Landing Page vechu start cheythittu pinne expand cheyyam. Ethaanu better?"</td></tr>
+<tr><td>"Ente friend ₹5,000-nu cheythu tharaam ennu paranju."</td><td>"Athu nalla option aakam. Onnu maathram check cheyyuka: custom design aano template aano, mobile-il nannaayi work cheyyumo, Google setup undo, launch kazhinjaal support undo. Njangal ithellaam fixed price-il writing-il tharum. Compare cheythu decide cheythaal mathi."</td></tr>
+<tr><td>"Aalochichittu parayam."</td><td>"Sure, theerchayaayum. Ethu bhaagam aanu aalochikkendathu? Price aano, timing aano? Athu ippo thanne clear aakkan pattumenkil njan help cheyyam." (If still unsure: send the summary and fix a follow-up day.)</td></tr>
+<tr><td>"Instagram undallo, website enthina?"</td><td>"Instagram nallathaanu, athu continue cheyyanam. Pakshe Google-il search cheyyunna aalukal ningale kaanilla. Menu, timing, location ellam oru link-il kittilla. Pinne Instagram account-inu enthenkilum pattiyaal ellam pokum. Website ningalude own aanu."</td></tr>
+<tr><td>"Free aayi sample cheythu tharumo?"</td><td>"Confirm aaya projects-nu njangal homepage design aadyam cheythu kaanikkum, athu kandittu mathram advance tharendathulloo. Athaanu njangalude no-risk process."</td></tr>
+<tr><td>"Next month nokkaam."</td><td>"Ok, no problem. Oru kaaryam: founding price aadyathe 8 clients-nu maathram aanu. Ippo slot book cheythittu next month start cheyyanamenkil athum pattum. Njan [date]-nu onnu message cheyyatte?"</td></tr>
+<tr><td>"Partner / family-yodu chodikkanam."</td><td>"Athu correct aanu. Njan ee PDF-um oru short summary-um ayakkam, avarkku kaanikkam. Venamenkil avarum koode ulla oru call-um cheyyam."</td></tr>
+<tr><td>"Google-il first varumo?"</td><td>"Honest aayi parayaam: aarkkum Google-il #1 guarantee cheyyan pattilla. Pakshe njangal basic SEO-um Google Business Profile-um correct aayi set cheyyum. Ningalude area-il search cheyyunnavarkku ningale kandupidikkan athu valare help cheyyum."</td></tr>
+<tr><td>"Maintenance / hosting ethra aakum?"</td><td>"Business Website muthal ulla plans-il aadya varshathe domain-um hosting-um included aanu, monthly fee illa. Randaam varsham muthal domain renewal maathram (~₹1,500), allenkil ₹3,999/yr Care plan edukkaam, appo ellaam njangal nokkum."</td></tr>
+</table>
+
+<h2><span class="n">05</span> After the call <small>within 1 hour</small></h2>
+<div class="msg"><span class="lbl">Summary message · send after every call</span>Thanks [Name], samsaarichathil valare santhosham 🙏
+Summary:
+✅ Plan: [Business Website / Landing Page], ₹[price] (founding price)
+✅ Live: [date]-inullil
+✅ Next: Njan homepage design [day]-nullil ayakkam
+📎 Ningalude logo + 4–5 photos + services/menu list ayakkamo?
+Enthenkilum doubt undenkil eppo venamenkilum message cheyyu.</div>
+<div class="qs">
+  <div><b>Log it</b>Update lead-sheet.csv: status → call booked / design sent / won / lost, plus one line of notes.</div>
+  <div><b>Follow-up rhythm</b>Day 1 → Day 3 → Day 7, then stop. Each message gives something new (a design idea, an example), never just "any update?".</div>
+</div>
+
+<h2><span class="n">06</span> Tone check</h2>
+<div class="dd">
+  <div class="do"><h4>✅ Do</h4><ul>
+    <li>Use their name 2–3 times</li><li>Talk about customers, calls and orders</li><li>Smile while talking. It can be heard</li><li>Say "njangal" (we), like a studio</li><li>Be honest about concept designs</li></ul></div>
+  <div class="dont"><h4>❌ Don't</h4><ul>
+    <li>Use tech words (React, hosting server, SEO algorithm)</li><li>Promise Google #1 or "guaranteed customers"</li><li>Give a discount just because they paused</li><li>Send long voice notes or many messages in a row</li><li>Argue about price. Offer the Landing Page instead</li></ul></div>
+</div>
+
+</body></html>

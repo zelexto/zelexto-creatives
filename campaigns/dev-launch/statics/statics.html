@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Zelexto · dev-launch statics</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600;700;800;900&family=Geist+Mono:wght@400;500&family=Noto+Sans+Malayalam:wght@500;700;800;900&family=Noto+Serif+Malayalam:wght@600;700;800&display=swap');
+:root{--ink:#0B1020;--ink-deep:#06091A;--canvas:#F5F4F0;--violet:#6C5CE7;--violet-soft:#8B7BF0;--violet-deep:#4A3DC9;--lime:#D4FF4F;--graphite:#5B6475;--graphite-soft:#8B95A8}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{background:#222}
+body{font-family:Geist,system-ui,sans-serif}
+.stage{width:1080px;height:1350px;position:relative;overflow:hidden;color:var(--canvas)}
+.stage.story{height:1920px}
+.dark{background:var(--ink)}
+.canvas{background:var(--canvas);color:var(--ink)}
+.gradient{background:radial-gradient(125% 95% at 50% -6%,#4636b0,#241d63 34%,#0e1230 70%,#0B1020)}
+.violet{background:linear-gradient(150deg,#7A6BF0,#5A48D6 46%,#3a2f8f)}
+.grid:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(245,244,240,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(245,244,240,.04) 1px,transparent 1px);background-size:64px 64px;pointer-events:none}
+.canvas.grid:before{background-image:linear-gradient(rgba(11,16,32,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(11,16,32,.05) 1px,transparent 1px)}
+.glow{position:absolute;border-radius:50%;filter:blur(40px);opacity:.55;pointer-events:none}
+.serif{font-family:'Instrument Serif',serif;font-weight:400;letter-spacing:-.025em;line-height:1}
+.em{font-style:italic;color:var(--violet-soft)}
+.canvas .em{color:var(--violet)}
+.violet .em{color:var(--lime)}
+.mono{font-family:'Geist Mono',monospace;text-transform:uppercase;letter-spacing:.2em;font-size:19px}
+.ml{font-family:'Noto Sans Malayalam','Malayalam Sangam MN',sans-serif;letter-spacing:0}
+.mlserif{font-family:'Noto Serif Malayalam','Malayalam Sangam MN',serif;letter-spacing:0;line-height:1.25}
+.logo{position:absolute;left:64px;bottom:58px;font-family:'Instrument Serif',serif;font-style:italic;font-size:40px;letter-spacing:-.01em}
+.logo span{background:linear-gradient(90deg,#6C5CE7,#8B7BF0);-webkit-background-clip:text;color:transparent}
+.violet .logo span{background:none;color:var(--lime)}
+.stamp{position:absolute;right:64px;bottom:66px;opacity:.7}
+.top{position:absolute;left:64px;right:64px;top:60px;display:flex;justify-content:space-between;align-items:center}
+.dot{display:inline-block;width:14px;height:14px;border-radius:50%;background:var(--lime);box-shadow:0 0 12px var(--lime);margin-right:12px;vertical-align:middle}
+.cta{display:inline-flex;align-items:center;gap:14px;background:var(--lime);color:var(--ink);font-weight:800;font-size:34px;padding:24px 38px;border-radius:999px;letter-spacing:-.01em}
+.cta svg{width:34px;height:34px}
+.pill{display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-radius:999px;border:1.5px solid rgba(245,244,240,.22);font-size:25px;font-weight:600;background:rgba(245,244,240,.06)}
+.canvas .pill{border-color:rgba(11,16,32,.15);background:rgba(11,16,32,.04)}
+.tagc{position:absolute;font-family:'Geist Mono',monospace;font-size:17px;letter-spacing:.18em;text-transform:uppercase;background:var(--ink);color:var(--canvas);padding:9px 14px;border-radius:8px;border:1px solid rgba(245,244,240,.25);z-index:9}
+/* devices */
+.laptop{position:absolute}
+.laptop .scr{background:#0d0f17;border-radius:22px 22px 0 0;padding:14px;box-shadow:inset 0 0 0 2px #2a2d38}
+.laptop .scr img{display:block;width:100%;border-radius:8px}
+.laptop .base{height:26px;margin:0 -44px;background:linear-gradient(#cfd2da,#9aa0ad);border-radius:0 0 26px 26px;position:relative}
+.laptop .base:after{content:"";position:absolute;left:50%;top:0;transform:translateX(-50%);width:150px;height:9px;background:#8a909c;border-radius:0 0 10px 10px}
+.shadow-d{filter:drop-shadow(0 40px 70px rgba(108,92,231,.32)) drop-shadow(0 16px 34px rgba(0,0,0,.5))}
+.shadow-c{filter:drop-shadow(0 34px 50px rgba(11,16,32,.22)) drop-shadow(0 10px 20px rgba(108,92,231,.18))}
+.phone{position:absolute;background:#0d0f17;border-radius:56px;padding:14px;box-shadow:inset 0 0 0 2px #30333f}
+.phone .in{border-radius:44px;overflow:hidden;position:relative;height:100%;background:#fff}
+.phone .in img{display:block;width:100%}
+.phone .isl{position:absolute;top:14px;left:50%;transform:translateX(-50%);width:110px;height:32px;background:#000;border-radius:20px;z-index:3}
+.price{display:inline-flex;align-items:baseline;gap:18px}
+.price .now{font-family:'Instrument Serif',serif;font-size:118px;letter-spacing:-.03em;line-height:1}
+.price .was{font-size:38px;text-decoration:line-through;opacity:.55;font-weight:600}
+.small{font-size:24px;opacity:.75}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script>
+const q = new URLSearchParams(location.search);
+const AD = q.get('ad') || 'S1';
+const FMT = q.get('fmt') || 'feed';
+const H = FMT === 'story' ? 1920 : 1350;
+const W = '../../../video-ad/assets/work/';
+const WA = `<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg>`;
+const logo = `<div class="logo">zelexto<span>.studio</span></div>`;
+const stamp = (n) => `<div class="stamp mono">/${n} · MMXXVI</div>`;
+const laptop = (img, x, y, w, extra='') => `<div class="laptop ${extra}" style="left:${x}px;top:${y}px;width:${w}px"><div class="scr"><img src="${W+img}"></div><div class="base"></div></div>`;
+const phone = (img, x, y, w, h, extra='', style='') => `<div class="phone ${extra}" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;${style}"><div class="isl"></div><div class="in"><img src="${W+img}"></div></div>`;
+const conceptTag = (x, y) => `<div class="tagc" style="left:${x}px;top:${y}px">Concept build</div>`;
+const S = FMT === 'story';
+const dy = S ? 200 : 0;   // push content down in stories (safe zone)
+
+const ADS = {
+/* ---------- S1 · Fixed price, fixed date (EN) ---------- */
+S1: () => `<div class="stage dark grid ${S?'story':''}">
+  <div class="glow" style="width:760px;height:760px;background:#6C5CE7;left:380px;top:${260+dy}px"></div>
+  <div class="top" style="top:${60+(S?200:0)}px"><span class="mono"><span class="dot"></span>Kochi · Founding offer</span><span class="mono">8 slots</span></div>
+  <div class="serif" style="position:absolute;left:58px;top:${130+dy}px;font-size:${S?250:236}px;line-height:.88">Live in<br><span class="em">7 days.</span></div>
+  ${laptop('hearthside.jpg', 350, 585+dy, 680, 'shadow-d')}
+  ${conceptTag(380, 555+dy)}
+  ${phone('pulse-mobile.jpg', 96, 590+dy, 215, 440, 'shadow-d', 'transform:rotate(-6deg)')}
+  <div style="position:absolute;left:64px;top:${1068+dy}px;right:64px">
+        <div style="display:flex;align-items:flex-end;justify-content:space-between">
+      <div><div class="small" style="margin-bottom:6px">Business website · fixed price, in writing</div>
+      <div class="price"><span class="now" style="font-size:100px">₹14,999</span><span class="was">₹24,999</span></div></div>
+    </div>
+  </div>
+  ${S?`<div style="position:absolute;left:64px;top:1440px"><span class="cta">${WA}Message us on WhatsApp</span></div>`:''}
+  ${logo}${stamp('01')}
+</div>`,
+
+/* ---------- S1-ML · Malayalam ---------- */
+'S1-ML': () => `<div class="stage dark grid ${S?'story':''}">
+  <div class="glow" style="width:760px;height:760px;background:#6C5CE7;left:380px;top:${260+dy}px"></div>
+  <div class="top" style="top:${60+(S?200:0)}px"><span class="mono"><span class="dot"></span>Kochi · Founding offer</span><span class="mono">8 slots</span></div>
+  <div class="mlserif" style="position:absolute;left:62px;right:60px;top:${120+dy}px;font-size:${S?90:86}px;font-weight:800;line-height:1.2">നിങ്ങളുടെ വെബ്സൈറ്റ്<br><span style="color:var(--violet-soft)">7 ദിവസത്തിൽ</span> റെഡി.</div>
+  ${laptop('hearthside.jpg', 350, 590+dy, 680, 'shadow-d')}
+  ${conceptTag(380, 560+dy)}
+  ${phone('pulse-mobile.jpg', 96, 610+dy, 215, 430, 'shadow-d', 'transform:rotate(-6deg)')}
+  <div style="position:absolute;left:64px;top:${1068+dy}px;right:64px">
+        <div class="small ml" style="margin-bottom:6px;font-weight:600">ഫിക്സഡ് വില · എഴുതി ഉറപ്പ്</div>
+    <div class="price"><span class="now" style="font-size:100px">₹14,999</span><span class="was">₹24,999</span></div>
+  </div>
+  ${S?`<div style="position:absolute;left:64px;top:1440px"><span class="cta ml" style="font-size:32px">${WA}WhatsApp-ൽ മെസ്സേജ് ചെയ്യൂ</span></div>`:''}
+  ${logo}${stamp('01')}
+</div>`,
+
+/* ---------- S2 · 72-hour landing page (violet field, phone scroll) ---------- */
+S2: () => `<div class="stage violet ${S?'story':''}">
+  <div class="serif" style="position:absolute;right:-40px;top:${S?260:40}px;font-size:${S?820:760}px;line-height:.8;color:rgba(255,255,255,.10);font-style:italic">72</div>
+  <div class="top" style="top:${60+(S?200:0)}px"><span class="mono"><span class="dot"></span>Landing pages</span><span class="mono">from ₹9,999</span></div>
+  <div class="serif" style="position:absolute;left:62px;top:${150+dy}px;width:560px;font-size:${S?118:110}px;line-height:.96">Running ads?<br>Your landing page in <span class="em">72</span> hours.</div>
+  <div style="position:absolute;left:600px;top:${110+dy}px;width:400px;height:${S?1300:1180}px;">
+    ${phone('fieldnotes-mobile.jpg', 0, 0, 380, 790, 'shadow-d', 'transform:rotate(5deg)')}
+  </div>
+  ${conceptTag(640, 90+dy)}
+  <div style="position:absolute;left:64px;top:${720+dy}px;width:520px;display:flex;flex-direction:column;gap:14px">
+    <span class="pill" style="border-color:rgba(255,255,255,.3);width:max-content">✓ Built to convert, not just look good</span>
+    <span class="pill" style="border-color:rgba(255,255,255,.3);width:max-content">✓ WhatsApp + form, wired up</span>
+    <span class="pill" style="border-color:rgba(255,255,255,.3);width:max-content">✓ Meta Pixel tracking ready</span>
+    <span class="pill" style="border-color:rgba(255,255,255,.3);width:max-content">✓ Fast on mobile</span>
+  </div>
+  <div style="position:absolute;left:64px;top:${1050+dy}px">
+    <div class="small" style="margin-bottom:4px">Founding price</div>
+    <div class="price"><span class="now" style="font-size:104px">₹9,999</span><span class="was">₹14,999</span></div>
+  </div>
+  ${S?`<div style="position:absolute;left:64px;top:1440px"><span class="cta">${WA}Message us on WhatsApp</span></div>`:''}
+  ${logo}${stamp('02')}
+</div>`,
+
+'S2-ML': () => `<div class="stage violet ${S?'story':''}">
+  <div class="serif" style="position:absolute;right:-40px;top:${S?260:40}px;font-size:${S?820:760}px;line-height:.8;color:rgba(255,255,255,.10);font-style:italic">72</div>
+  <div class="top" style="top:${60+(S?200:0)}px"><span class="mono"><span class="dot"></span>Landing pages</span><span class="mono">from ₹9,999</span></div>
+  <div class="mlserif" style="position:absolute;left:62px;top:${140+dy}px;width:560px;font-size:68px;font-weight:800;line-height:1.25">ആഡ്സ് റൺ ചെയ്യുന്നുണ്ടോ?<br>ലാൻഡിംഗ് പേജ് <span style="color:var(--lime)">72</span> മണിക്കൂറിൽ.</div>
+  <div style="position:absolute;left:600px;top:${110+dy}px;width:400px;height:1180px;">
+    ${phone('fieldnotes-mobile.jpg', 0, 0, 380, 790, 'shadow-d', 'transform:rotate(5deg)')}
+  </div>
+  ${conceptTag(640, 90+dy)}
+  <div class="ml" style="position:absolute;left:64px;top:${720+dy}px;width:520px;display:flex;flex-direction:column;gap:14px">
+    <span class="pill" style="border-color:rgba(255,255,255,.3);width:max-content">✓ കൂടുതൽ എൻക്വയറികൾക്കായി</span>
+    <span class="pill" style="border-color:rgba(255,255,255,.3);width:max-content">✓ WhatsApp + ഫോം</span>
+    <span class="pill" style="border-color:rgba(255,255,255,.3);width:max-content">✓ Meta Pixel ട്രാക്കിംഗ്</span>
+    <span class="pill" style="border-color:rgba(255,255,255,.3);width:max-content">✓ മൊബൈലിൽ വേഗത</span>
+  </div>
+  <div style="position:absolute;left:64px;top:${1050+dy}px">
+    <div class="small ml" style="margin-bottom:4px;font-weight:600">ഫൗണ്ടിംഗ് വില</div>
+    <div class="price"><span class="now" style="font-size:104px">₹9,999</span><span class="was">₹14,999</span></div>
+  </div>
+  ${S?`<div style="position:absolute;left:64px;top:1440px"><span class="cta ml" style="font-size:32px">${WA}WhatsApp-ൽ മെസ്സേജ് ചെയ്യൂ</span></div>`:''}
+  ${logo}${stamp('02')}
+</div>`,
+
+/* ---------- S3 · Instagram isn't your whole online presence (rented vs owned split) ---------- */
+S3: () => `<div class="stage canvas grid ${S?'story':''}">
+  <div class="top" style="top:${60+(S?200:0)}px;color:var(--ink)"><span class="mono"><span class="dot"></span>Rented vs owned</span><span class="mono">Kochi</span></div>
+  <div class="serif" style="position:absolute;left:62px;right:62px;top:${140+dy}px;font-size:${S?118:108}px;line-height:.98">An Instagram page isn't your <span class="em">whole</span> online presence.</div>
+  <div style="position:absolute;left:64px;right:64px;top:${500+dy}px;height:600px;display:grid;grid-template-columns:1fr 1fr;gap:28px">
+    <div style="background:#EAE7DF;border-radius:28px;position:relative;overflow:hidden">
+      <div class="mono" style="position:absolute;left:28px;top:26px;font-size:17px;color:var(--graphite)">Rented</div>
+      <div style="position:absolute;left:50%;top:80px;transform:translateX(-50%);width:250px;height:440px;background:#fff;border-radius:34px;border:10px solid #0d0f17;padding:18px 12px;overflow:hidden" class="shadow-c">
+        <div style="display:flex;gap:10px;align-items:center;margin-bottom:12px"><div style="width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg,#e4a36a,#c45a3a)"></div><div><div style="width:90px;height:9px;background:#ddd;border-radius:5px;margin-bottom:6px"></div><div style="width:60px;height:8px;background:#eee;border-radius:5px"></div></div></div>
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:4px">${Array.from({length:12},(_,i)=>`<div style="aspect-ratio:1;background:hsl(${20+i*9},${40+i%3*10}%,${62+i%4*6}%)"></div>`).join('')}</div>
+      </div>
+      ${['Menu?','Open now?','Prices?','How do I book?'].map((t,i)=>`<div style="position:absolute;${i%2?'right':'left'}:16px;top:${110+i*110}px;background:var(--ink);color:var(--canvas);font-weight:600;font-size:22px;padding:10px 16px;border-radius:18px ${i%2?'18px 4px':'4px 18px'} 18px">${t}</div>`).join('')}
+      <div style="position:absolute;left:28px;right:28px;bottom:26px;font-size:22px;color:var(--graphite);font-weight:500">Algorithm decides who sees you</div>
+    </div>
+    <div style="background:var(--ink);color:var(--canvas);border-radius:28px;position:relative;overflow:hidden">
+      <div class="glow" style="width:400px;height:400px;background:#6C5CE7;right:-120px;top:-60px;opacity:.5"></div>
+      <div class="mono" style="position:absolute;left:28px;top:26px;font-size:17px;color:var(--lime)">Owned</div>
+      ${laptop('hearthside.jpg', 40, 110, 380, 'shadow-d')}
+      <div class="tagc" style="left:56px;top:84px;font-size:14px">Concept</div>
+      <div style="position:absolute;left:28px;right:28px;top:${S?440:400}px;display:flex;flex-direction:column;gap:10px;font-size:22px;font-weight:600">
+        <span>✓ Menu, prices, hours</span><span>✓ One-tap WhatsApp</span><span>✓ Found on Google</span>
+      </div>
+      <div style="position:absolute;left:28px;right:28px;bottom:26px;font-size:22px;color:var(--graphite-soft);font-weight:500">Yours, 24/7</div>
+    </div>
+  </div>
+  <div style="position:absolute;left:64px;top:${1140+dy}px;font-size:30px;font-weight:700">Business website from ₹14,999 · live in 7 days</div>
+  ${S?`<div style="position:absolute;left:64px;top:1440px"><span class="cta">${WA}Message us on WhatsApp</span></div>`:''}
+  ${logo}${stamp('03')}
+</div>`,
+
+/* ---------- S4 · UAE (pedestal laptop) ---------- */
+S4: () => `<div class="stage gradient ${S?'story':''}">
+  <div class="top" style="top:${60+(S?200:0)}px"><span class="mono"><span class="dot"></span>UAE · Dubai · Sharjah · Abu Dhabi</span></div>
+  <div class="serif" style="position:absolute;left:62px;right:62px;top:${140+dy}px;font-size:${S?124:116}px;line-height:.96">A website your customers <span class="em">trust.</span></div>
+  <div style="position:absolute;left:50%;transform:translateX(-50%);top:${770+dy}px;width:720px;height:150px;border-radius:50%;background:radial-gradient(closest-side,#2a2366,#141235);box-shadow:0 0 90px rgba(108,92,231,.45)"></div>
+  <div style="position:absolute;left:50%;transform:translateX(-50%);top:${845+dy}px;width:720px;height:210px;background:linear-gradient(90deg,#17143f,#2b2470 50%,#17143f);border-radius:0 0 50% 50%/0 0 60px 60px"></div>
+  ${laptop('halcyon.jpg', 230, 420+dy, 620, 'shadow-d')}
+  ${conceptTag(250, 392+dy)}
+  <div style="position:absolute;left:64px;right:64px;top:${1080+dy-(S?10:0)}px;display:flex;gap:12px;flex-wrap:wrap"><span class="pill">English + Arabic ready</span><span class="pill">WhatsApp built in</span><span class="pill">Live in 7 days</span></div>
+  <div style="position:absolute;left:64px;top:${1170+dy-(S?35:0)}px;font-size:30px;font-weight:600"><span style="opacity:.75">Business website from</span> <span class="serif" style="font-size:64px">AED 4,400</span> <span style="opacity:.55;text-decoration:line-through;font-size:28px">AED 6,500</span></div>
+  ${S?`<div style="position:absolute;left:64px;top:1440px"><span class="cta">${WA}Message us on WhatsApp</span></div>`:''}
+  ${logo}${stamp('04')}
+</div>`,
+
+/* ---------- Carousel C5 · See your homepage before you pay (4 slides, 4:5) ---------- */
+C1: () => `<div class="stage dark grid">
+  <div class="glow" style="width:700px;height:700px;background:#6C5CE7;left:300px;top:420px"></div>
+  <div class="top"><span class="mono"><span class="dot"></span>How we work</span><span class="mono">1 / 4</span></div>
+  <div class="serif" style="position:absolute;left:62px;right:62px;top:150px;font-size:150px;line-height:.92">See your <span class="em">homepage</span> before you pay.</div>
+  ${laptop('verde.jpg', 200, 600, 700, 'shadow-d')}
+  ${conceptTag(220, 572)}
+  <div class="mono" style="position:absolute;right:64px;top:1180px;font-size:20px">Swipe →</div>
+  ${logo}
+</div>`,
+C2: () => `<div class="stage canvas grid">
+  <div class="top" style="color:var(--ink)"><span class="mono"><span class="dot"></span>3 steps</span><span class="mono">2 / 4</span></div>
+  <div class="serif" style="position:absolute;left:62px;top:140px;font-size:104px;line-height:.95">No risk. <span class="em">Just</span> results.</div>
+  ${[['01','Message us on WhatsApp','Tell us about your business. A real person replies within 15 minutes, 9am–9pm.'],
+     ['02','See your homepage design','For qualified projects, we design your homepage first, usually within 48 hours.'],
+     ['03','Love it? Then we build','Pay 50% to start. Your site goes live in 7 working days. The rest at launch.']].map(([n,t,d],i)=>`
+     <div style="position:absolute;left:64px;right:64px;top:${380+i*270}px;display:flex;gap:34px;align-items:flex-start;padding:34px;border-radius:26px;background:${i===1?'var(--ink)':'#EAE7DF'};color:${i===1?'var(--canvas)':'var(--ink)'}">
+       <div class="serif" style="font-size:96px;line-height:.8;${i===1?'color:var(--lime)':'color:var(--violet)'};font-style:italic">${n}</div>
+       <div><div style="font-size:40px;font-weight:800;letter-spacing:-.01em;margin-bottom:8px">${t}</div><div style="font-size:26px;line-height:1.35;opacity:.75">${d}</div></div>
+     </div>`).join('')}
+  ${logo}
+</div>`,
+C3: () => `<div class="stage gradient">
+  <div class="top"><span class="mono"><span class="dot"></span>What you get</span><span class="mono">3 / 4</span></div>
+  <div class="serif" style="position:absolute;left:62px;top:140px;font-size:104px;line-height:.95">Custom. Fast. <span class="em">Yours.</span></div>
+  ${laptop('hearthside.jpg', 300, 360, 700, 'shadow-d')}
+  ${phone('pulse-mobile.jpg', 90, 430, 240, 500, 'shadow-d', 'transform:rotate(-5deg)')}
+  ${conceptTag(320, 332)}
+  <div style="position:absolute;left:64px;right:64px;top:1000px;display:grid;grid-template-columns:1fr 1fr;gap:14px 24px;font-size:28px;font-weight:600">
+    <span>✓ Custom design, no templates</span><span>✓ Up to 5 pages</span>
+    <span>✓ WhatsApp + contact form</span><span>✓ Basic SEO + Google profile</span>
+    <span>✓ Mobile-first, fast</span><span>✓ SSL, hosting setup, launch</span>
+  </div>
+  ${logo}
+</div>`,
+C4: () => `<div class="stage violet">
+  <div class="top"><span class="mono"><span class="dot"></span>Founding offer</span><span class="mono">4 / 4</span></div>
+  <div class="serif" style="position:absolute;left:62px;right:62px;top:150px;font-size:118px;line-height:.95">8 founding clients. <span class="em">Founding</span> price.</div>
+  <div style="position:absolute;left:64px;right:64px;top:520px;background:rgba(11,16,32,.35);border:1.5px solid rgba(255,255,255,.18);border-radius:30px;padding:44px 46px">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;padding-bottom:28px;border-bottom:1px solid rgba(255,255,255,.15)">
+      <div><div style="font-size:30px;font-weight:700">Business website</div><div class="small">5 pages · 7 working days</div></div>
+      <div class="price"><span class="now" style="font-size:96px">₹14,999</span><span class="was" style="font-size:30px">₹24,999</span></div>
+    </div>
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;padding-top:28px">
+      <div><div style="font-size:30px;font-weight:700">Landing page</div><div class="small">1 page · 3–4 days</div></div>
+      <div class="price"><span class="now" style="font-size:96px">₹9,999</span><span class="was" style="font-size:30px">₹14,999</span></div>
+    </div>
+  </div>
+  <div style="position:absolute;left:64px;right:64px;top:1000px;font-size:25px;opacity:.85;line-height:1.4">In return: a short testimonial and permission to show your site as our work.</div>
+  <div style="position:absolute;left:64px;top:1110px"><span class="cta">${WA}Message us on WhatsApp</span></div>
+  ${logo}
+</div>`,
+};
+document.getElementById('root').innerHTML = (ADS[AD] || ADS.S1)();
+</script>
+</body>
+</html>

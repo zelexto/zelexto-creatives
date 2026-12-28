@@ -1,0 +1,197 @@
+{
+ "date": "2026-12-23",
+ "pillar": "MYTH",
+ "title": "An Instagram page isn’t your whole online presence",
+ "scenes": [
+  {
+   "type": "phone",
+   "dur": 2.6,
+   "title": "Your café is | on *Instagram.*",
+   "concept": true,
+   "img": "./assets/profile.jpg",
+   "scroll": [
+    {
+     "to": 180,
+     "at": 1.0,
+     "dur": 1.2
+    }
+   ],
+   "pad": "270px 60px 250px"
+  },
+  {
+   "type": "chips",
+   "dur": 4.0,
+   "tr": "zoom",
+   "style": "sticker",
+   "title": "Then customers *ask…*",
+   "pad": "270px 60px 250px",
+   "items": [
+    "Menu?",
+    "Open now?",
+    "Prices?",
+    "How do I book?",
+    "Where are you?"
+   ],
+   "at": 0.35,
+   "under": {
+    "type": "phone",
+    "img": "./assets/profile.jpg",
+    "dim": 0.3,
+    "blur": 4
+   }
+  },
+  {
+   "type": "statement",
+   "dur": 3.0,
+   "tr": "whip",
+   "bg": "black",
+   "text": "An Instagram page | isn’t your *whole* | online presence.",
+   "size": 120,
+   "zoom": 0.14,
+   "pad": "270px 60px 250px"
+  },
+  {
+   "type": "versus",
+   "dur": 3.6,
+   "tr": "push",
+   "title": "Rented vs *owned.*",
+   "winner": "right",
+   "pad": "270px 60px 250px",
+   "left": {
+    "label": "Rented",
+    "img": "./assets/profile.jpg"
+   },
+   "right": {
+    "label": "Owned",
+    "site": {
+     "style": "clean",
+     "accent": "#8b6f47",
+     "blocks": [
+      {
+       "type": "nav",
+       "brand": "Your *Café*",
+       "links": []
+      },
+      {
+       "type": "hero",
+       "title": "Open now · | 8am–10pm",
+       "sub": "Menu · Map · WhatsApp",
+       "cta": "Book a table",
+       "size": 34
+      },
+      {
+       "type": "price",
+       "items": [
+        [
+         "Filter coffee",
+         "₹60"
+        ],
+        [
+         "Breakfast",
+         "₹180"
+        ],
+        [
+         "Banana bread",
+         "₹90"
+        ]
+       ]
+      },
+      {
+       "type": "button",
+       "text": "Chat on WhatsApp"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "type": "phone",
+   "dur": 3.2,
+   "tr": "circle",
+   "title": "One link. | *Everything.*",
+   "concept": true,
+   "site": {
+    "style": "clean",
+    "accent": "#8b6f47",
+    "blocks": [
+     {
+      "type": "nav",
+      "brand": "Your *Café*",
+      "links": []
+     },
+     {
+      "type": "hero",
+      "title": "Slow mornings, | crafted *coffee.*",
+      "sub": "Filter coffee & fresh bakes",
+      "cta": "Book a table",
+      "size": 40
+     },
+     {
+      "type": "facts",
+      "items": [
+       [
+        "clock",
+        "Open now",
+        "8am–10pm"
+       ],
+       [
+        "pin",
+        "Find us",
+        "Map"
+       ],
+       [
+        "rupee",
+        "Menu",
+        "Prices"
+       ]
+      ]
+     },
+     {
+      "type": "price",
+      "items": [
+       [
+        "Filter coffee",
+        "₹60"
+       ],
+       [
+        "Breakfast plate",
+        "₹180"
+       ],
+       [
+        "Banana bread",
+        "₹90"
+       ]
+      ]
+     },
+     {
+      "type": "button",
+      "text": "Chat on WhatsApp"
+     }
+    ]
+   },
+   "scroll": [
+    {
+     "to": 240,
+     "at": 1.2,
+     "dur": 1.2
+    }
+   ],
+   "taps": [
+    {
+     "x": 186,
+     "y": 600,
+     "at": 2.6
+    }
+   ],
+   "pad": "270px 60px 250px"
+  }
+ ],
+ "end": {
+  "tag": "Business website | from ₹14,999. | *Live* in 7 days.",
+  "cta": "Message us on WhatsApp",
+  "icon": "whatsapp",
+  "cats": "Founding price · 8 slots",
+  "foot": "zelexto.studio · Kochi",
+  "ctaTop": 1385
+ }
+}

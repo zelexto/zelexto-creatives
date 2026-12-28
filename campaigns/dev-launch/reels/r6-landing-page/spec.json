@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-24",
+ "pillar": "BUILD",
+ "title": "Landing page angle · English VO",
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 4.79,
+   "label": "For businesses running ads",
+   "labelDot": false,
+   "text": "Running ads? | Sending them | to your *profile?*",
+   "size": 124,
+   "zoom": 0.08,
+   "bg": "gradient",
+   "pad": "270px 60px 250px"
+  },
+  {
+   "type": "chips",
+   "dur": 6.02,
+   "tr": "zoom",
+   "style": "sticker",
+   "title": "Then they *scroll* away.",
+   "items": [
+    "Price?",
+    "Details?",
+    "How do I order?",
+    "…bye."
+   ],
+   "at": 0.6,
+   "under": {
+    "type": "phone",
+    "img": "./assets/profile.jpg",
+    "dim": 0.3,
+    "blur": 4
+   },
+   "pad": "270px 60px 250px",
+   "voAt": 0.3,
+   "vo": "They tap, they scroll, they can’t find the price, and they’re gone. And you paid for that click."
+  },
+  {
+   "type": "phone",
+   "dur": 7.45,
+   "tr": "whip",
+   "title": "One page. One *job.*",
+   "concept": true,
+   "scroll": [
+    {
+     "to": 90,
+     "at": 0.8,
+     "dur": 1.0
+    }
+   ],
+   "taps": [
+    {
+     "x": 175,
+     "y": 322,
+     "at": 3.4
+    }
+   ],
+   "pad": "270px 60px 250px",
+   "voAt": 0.3,
+   "vo": "A landing page fixes that. One page, one offer, and one big button that takes them straight to your WhatsApp.",
+   "site": {
+    "style": "clean",
+    "accent": "#C2603A",
+    "blocks": [
+     {
+      "type": "nav",
+      "brand": "Thira",
+      "links": []
+     },
+     {
+      "type": "hero",
+      "title": "Weekend brunch, | just *₹499.*",
+      "sub": "Sat & Sun · 9am – 1pm · Fort Kochi",
+      "cta": "Book on WhatsApp",
+      "size": 40
+     },
+     {
+      "type": "img",
+      "src": "./assets/toast.jpg",
+      "h": 220
+     },
+     {
+      "type": "facts",
+      "items": [
+       [
+        "clock",
+        "Sat – Sun",
+        "9 to 1"
+       ],
+       [
+        "pin",
+        "Fort Kochi",
+        "Beach rd"
+       ]
+      ]
+     },
+     {
+      "type": "button",
+      "text": "Book on WhatsApp"
+     }
+    ]
+   }
+  },
+  {
+   "type": "steps",
+   "dur": 7.57,
+   "tr": "push",
+   "title": "How it *works.*",
+   "items": [
+    "Message us on WhatsApp",
+    "See your design",
+    "Live in 72 hours"
+   ],
+   "pad": "270px 60px 250px",
+   "voAt": 0.3,
+   "vo": "Here’s how it works. Message us on WhatsApp. See your design. And your page goes live in 72 hours.",
+   "size": 64
+  },
+  {
+   "type": "statement",
+   "dur": 7.25,
+   "tr": "zoom",
+   "bg": "violet",
+   "label": "Landing page · founding price · 8 slots",
+   "text": "From | *₹9,999.*",
+   "size": 200,
+   "zoom": 0.1,
+   "pad": "270px 60px 250px",
+   "voAt": 0.3,
+   "vo": "Founding price, from ₹9,999. Only for our first eight clients."
+  }
+ ],
+ "end": {
+  "tag": "Make every | click *count.*",
+  "cta": "Message us on WhatsApp",
+  "icon": "whatsapp",
+  "cats": "Landing page · from ₹9,999",
+  "foot": "zelexto.studio · Kochi",
+  "ctaTop": 1385,
+  "dur": 4.55
+ }
+}

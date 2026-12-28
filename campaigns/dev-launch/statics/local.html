@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Zelexto · local-style statics (L1–L4)</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@500;600;700&family=Poppins:ital,wght@0,600;0,700;0,800;0,900;1,700;1,800;1,900&family=Playfair+Display:wght@800;900&family=Noto+Sans+Malayalam:wght@700;800;900&family=Instrument+Serif:ital@0;1&family=Geist+Mono:wght@500&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{background:#222}
+.stage{width:1080px;height:1350px;position:relative;overflow:hidden;display:flex;flex-direction:column;font-family:Poppins,sans-serif}
+.stage.story{height:1920px;justify-content:center}
+.inner{position:relative;height:1350px;width:1080px;display:flex;flex-direction:column;flex:none}
+.L1 .inner,.L4 .inner{align-items:center}
+.ml{font-family:'Noto Sans Malayalam',sans-serif;letter-spacing:0}
+.wm{font-family:'Instrument Serif',serif;font-style:italic;font-size:42px;letter-spacing:-.01em}
+.concept{position:absolute;font-family:'Geist Mono',monospace;font-size:15px;letter-spacing:.16em;text-transform:uppercase;background:rgba(0,0,0,.78);color:#fff;padding:7px 12px;border-radius:7px;z-index:20}
+.wa{width:1em;height:1em;vertical-align:-.12em}
+/* browser + devices */
+.br{position:absolute;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.br .bar{height:30px;background:#eef0f3;display:flex;align-items:center;gap:8px;padding-left:14px}
+.br .bar i{width:11px;height:11px;border-radius:50%;background:#ff5f57}.br .bar i:nth-child(2){background:#febc2e}.br .bar i:nth-child(3){background:#28c840}
+.br img{display:block;width:100%}
+.lap{position:absolute}
+.lap .scr{background:#0d0f17;border-radius:20px 20px 0 0;padding:13px;box-shadow:inset 0 0 0 2px #2a2d38}
+.lap .scr img{display:block;width:100%;border-radius:6px}
+.lap .base{height:24px;margin:0 -40px;background:linear-gradient(#d5d8df,#9aa0ad);border-radius:0 0 24px 24px;position:relative}
+.lap .base:after{content:"";position:absolute;left:50%;top:0;transform:translateX(-50%);width:140px;height:8px;background:#8a909c;border-radius:0 0 10px 10px}
+.ph{position:absolute;background:#0d0f17;border-radius:50px;padding:12px;box-shadow:inset 0 0 0 2px #30333f,0 30px 60px rgba(0,0,0,.4)}
+.ph .in{border-radius:39px;overflow:hidden;height:100%;background:#fff;position:relative}
+.ph .in img{display:block;width:100%}
+.ph .isl{position:absolute;top:12px;left:50%;transform:translateX(-50%);width:96px;height:28px;background:#000;border-radius:18px;z-index:3}
+
+/* ---------- L1: dark green + yellow, Malayalam ---------- */
+.L1{background:radial-gradient(90% 60% at 50% 45%,#16302b,#0b1a17 70%,#07110f);color:#fff;align-items:center}
+.L1 .top{width:100%;display:flex;justify-content:space-between;align-items:center;padding:44px 60px 0}
+.L1 .top .site{font-size:24px;opacity:.85}
+.tag{position:relative;margin-top:16px;transform:rotate(-6deg);text-align:center}
+.tag .ribbon{display:inline-block;background:#FFD21F;color:#111;font-family:Oswald;font-weight:700;font-size:30px;padding:6px 26px;letter-spacing:.04em}
+.tag .box{background:#0a0a0a;border:3px solid #FFD21F;padding:10px 46px 14px;margin-top:-4px}
+.tag .was{font-family:Oswald;font-size:30px;color:#ddd;text-decoration:line-through;text-decoration-color:#ff4a4a;text-decoration-thickness:3px}
+.tag .now{font-family:Anton;font-size:80px;line-height:1;letter-spacing:.01em}
+.tag .book{display:inline-block;background:#FFD21F;color:#111;font-family:Oswald;font-weight:700;font-size:24px;padding:4px 22px;letter-spacing:.08em}
+.L1 h1{text-align:center;margin-top:18px;line-height:1.12;font-weight:900}
+.L1 h1 .w{display:block;font-size:74px}
+.L1 h1 .y{display:block;font-size:122px;color:#FFD21F;line-height:1.05;text-shadow:0 8px 0 #8a6d00}
+.L1 .pills{display:grid;grid-template-columns:1fr 1fr;gap:12px 16px;margin-top:20px}
+.L1 .pills div{border:2.5px solid rgba(255,255,255,.85);border-radius:12px;font-family:Oswald;font-weight:600;font-size:28px;text-align:center;padding:4px 24px;letter-spacing:.02em}
+.L1 .stack{position:relative;width:100%;flex:1}
+.L1 .foot{width:100%;display:flex;justify-content:space-between;align-items:center;padding:0 60px 36px;position:relative;z-index:5;font-size:24px}
+.L1 .foot .phn{border:2px solid #fff;border-radius:999px;padding:6px 20px;font-weight:600}
+
+/* ---------- L2: white, clean, icon row ---------- */
+.L2{background:#fff;color:#141414}
+.L2 .deco1{position:absolute;left:-40px;top:300px;width:150px;height:200px;border:6px solid #F5C842;border-radius:18px}
+.L2 .deco2{position:absolute;left:-70px;top:340px;width:150px;height:200px;border:6px solid #F08BB0;border-radius:18px}
+.L2 .top{display:flex;justify-content:space-between;align-items:center;padding:52px 60px 0}
+.L2 .badge{display:flex;align-items:center;gap:14px;background:#fff;box-shadow:0 8px 30px rgba(0,0,0,.08);border-radius:16px;padding:12px 20px;font-size:20px;font-weight:700;line-height:1.25}
+.L2 .badge b{color:#6C5CE7}
+.L2 .hero{padding:34px 0 0 60px;width:690px;text-align:center}
+.L2 .k1{font-size:58px;font-weight:600;line-height:1}
+.L2 .k2{font-size:140px;font-weight:900;letter-spacing:-.04em;line-height:1.02}
+.L2 .k3{font-size:50px;font-weight:700}
+.L2 .k3 b{color:#6C5CE7}
+.L2 .pricebox{display:inline-block;background:#F5C842;border-radius:18px;padding:12px 40px 4px;margin-top:22px;box-shadow:0 10px 30px rgba(245,200,66,.45)}
+.L2 .pricebox small{display:block;font-size:26px;font-weight:700;letter-spacing:.06em}
+.L2 .pricebox span{font-size:104px;font-weight:900;letter-spacing:-.03em;line-height:1.05}
+.L2 .pricebox sup{font-size:44px}
+.L2 .chips{display:flex;justify-content:center;gap:14px;margin-top:24px}
+.L2 .chips div{display:flex;align-items:center;gap:10px;font-size:23px;font-weight:600;background:#fff;box-shadow:0 6px 22px rgba(0,0,0,.08);border-radius:12px;padding:10px 16px}
+.L2 .chips svg{width:28px;height:28px;color:#6C5CE7}
+.L2 .pf{margin:30px 0 0 60px;width:640px;text-align:center}
+.L2 .pf h4{font-size:26px;font-weight:600;display:flex;align-items:center;gap:18px;justify-content:center}
+.L2 .pf h4:before,.L2 .pf h4:after{content:"";height:2px;width:150px;background:#ddd}
+.L2 .icons{display:grid;grid-template-columns:repeat(3,1fr);row-gap:18px;margin-top:16px}
+.L2 .icons div{text-align:center;font-size:21px;font-weight:600;line-height:1.25}
+.L2 .icons svg{display:block;margin:0 auto 6px;width:46px;height:46px;color:#6C5CE7}
+.L2 .phone-wrap{position:absolute;right:56px;top:300px}
+.L2 .cta{display:flex;align-items:center;gap:18px;margin:30px 0 0 60px;width:640px;background:#25D366;color:#fff;border-radius:22px;padding:18px 26px;box-shadow:0 14px 30px rgba(37,211,102,.35)}
+.L2 .cta svg.big{width:56px;height:56px}
+.L2 .cta b{display:block;font-size:32px;font-weight:800;letter-spacing:.01em}
+.L2 .cta span{font-size:21px;opacity:.95}
+.L2 .fine{position:absolute;left:60px;right:60px;bottom:34px;display:flex;justify-content:space-between;font-size:19px;color:#666}
+
+
+/* ---------- L3: split problem / solution ---------- */
+.L3{background:#120d3a;color:#fff}
+.L3.story{background:linear-gradient(#120d3a 0 40%,#1b1464 60%)}
+.L3 .split{position:relative;height:760px;display:flex}
+.L3 .left{width:50%;background:linear-gradient(160deg,#cfcfd4,#8a8a93);color:#111;position:relative;clip-path:polygon(0 0,100% 0,88% 100%,0 100%);filter:grayscale(1)}
+.L3 .right{position:absolute;inset:0 0 0 44%;background:radial-gradient(90% 80% at 70% 30%,#5a3df0,#2b1f9a 55%,#16104f)}
+.L3 .brand{position:absolute;left:44px;top:40px;font-size:40px}
+.L3 .q{position:absolute;left:36px;top:120px;background:#1b1b1f;color:#fff;transform:rotate(-4deg);padding:16px 26px;font-style:italic;font-weight:900;font-size:50px;line-height:1.08;box-shadow:8px 8px 0 #6C5CE7}
+.L3 .board{position:absolute;left:36px;top:330px;width:440px;background:#2c2f2c;border:12px solid #6b4f33;border-radius:8px;padding:22px 24px;transform:rotate(-3deg);font-family:'Patrick Hand','Comic Sans MS',cursive;color:#f2f2f2;font-size:27px;line-height:1.6;white-space:nowrap;box-shadow:0 20px 40px rgba(0,0,0,.35)}
+.L3 .board div:before{content:"☐ ";}
+.L3 .t2{position:absolute;right:36px;top:70px;text-align:right;font-style:italic;font-weight:900;font-size:62px;line-height:1.05}
+.L3 .t2 span{display:inline-block;background:linear-gradient(90deg,#8B7BF0,#4AA8FF);padding:0 22px;border-radius:16px;margin-top:6px}
+.L3 .arrow{position:absolute;left:400px;top:250px;width:170px}
+.L3 .band{background:#fff;color:#1b1464;margin:0 120px;border-radius:999px;text-align:center;font-style:italic;font-weight:900;font-size:40px;padding:10px 0;margin-top:-40px;position:relative;z-index:5}
+.L3 .prow{display:flex;justify-content:center;gap:16px;margin-top:18px}
+.L3 .prow div{background:linear-gradient(90deg,#8B7BF0,#4AA8FF);border-radius:999px;font-weight:800;font-style:italic;font-size:30px;padding:10px 26px}
+.L3 .prow b{font-size:40px;font-style:normal}
+.L3 .msg{display:flex;align-items:center;justify-content:center;gap:14px;margin:20px 110px 0;border:3px solid #8B7BF0;border-radius:999px;background:#2b1f9a;font-weight:800;font-size:30px;padding:12px 0}
+.L3 .gets{background:#1b1464;margin-top:24px;flex:1;padding:22px 60px 0;text-align:center}
+.L3 .gets h3{font-size:38px;font-weight:800}
+.L3 .gets .g{display:grid;grid-template-columns:1fr 1fr;gap:14px 20px;margin-top:16px}
+.L3 .gets .g div{background:#fff;color:#1b1464;border-radius:999px;font-weight:800;font-size:27px;padding:9px 18px;display:flex;align-items:center;gap:12px}
+.L3 .gets .g div:before{content:"✓";display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;background:#6C5CE7;color:#fff;font-size:24px}
+.L3 .gets p{color:#8fb7ff;font-weight:700;font-size:26px;margin-top:16px}
+.L3 .gets .wmb{margin-top:14px;font-size:24px;opacity:.8}
+
+/* ---------- L4: Kerala red, Malayalam + Website ---------- */
+.L4{background:radial-gradient(100% 70% at 50% 30%,#b3262c,#8e1a20 60%,#6a1015);color:#fff;align-items:center}
+.L4 .palm{position:absolute;opacity:.22;left:-60px;top:560px;width:300px}
+.L4 .studio{font-family:'Playfair Display',serif;font-weight:800;font-size:34px;letter-spacing:.06em;margin-top:48px}
+.L4 .l1{font-weight:900;font-size:90px;line-height:1.2;margin-top:4px;white-space:nowrap}
+.L4 .l2{font-family:'Playfair Display',serif;font-weight:900;font-size:220px;line-height:.92;letter-spacing:-.02em}
+.L4 .l3{font-weight:900;font-size:96px;line-height:1.1;align-self:flex-end;margin-right:60px}
+.L4 .dev{position:relative;width:100%;flex:1}
+.L4 .circ{position:absolute;right:14px;border:3px solid #f0a08a;border-radius:50%;padding:24px 20px;font-size:25px;font-weight:600;line-height:1.25;transform:rotate(-6deg);text-align:center;width:250px}
+.L4 .contact{text-align:center;font-size:36px;font-weight:600;line-height:1.4;padding-bottom:36px;position:relative;z-index:5}
+.L4 .contact small{display:block;font-size:26px;opacity:.85;font-weight:500}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script>
+const q=new URLSearchParams(location.search), AD=q.get('ad')||'L1', FMT=q.get('fmt')||'feed', ST=FMT==='story';
+const IMG='local-img/';
+const WA='<svg class="wa" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.4-1.5-.9-.8-1.5-1.8-1.6-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.8.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>';
+const ico={
+ cafe:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><path d="M6 2v2M10 2v2M14 2v2"/></svg>',
+ clinic:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M12 8v8M8 12h8"/></svg>',
+ shop:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18M16 10a4 4 0 0 1-8 0"/></svg>',
+ salon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg>',
+ home:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/><path d="M9 22V12h6v10"/></svg>',
+ hotel:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4v16M2 8h18a2 2 0 0 1 2 2v10M2 17h20M6 8v9"/></svg>',
+ lock:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>',
+ bolt:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></svg>',
+ search:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>'
+};
+const br=(src,css,c)=>`<div class="br" style="${css}"><div class="bar"><i></i><i></i><i></i></div><img src="${IMG+src}"></div>`;
+const lap=(src,css)=>`<div class="lap" style="${css}"><div class="scr"><img src="${IMG+src}"></div><div class="base"></div></div>`;
+const ph=(src,css)=>`<div class="ph" style="${css}"><div class="in"><div class="isl"></div><img src="${IMG+src}"></div></div>`;
+const PHONE='+91 85900 90380';
+let h='';
+
+if(AD==='L1'){h=`<div class="stage L1 ${ST?'story':''}"><div class="inner">
+ <div class="top"><div class="wm">zelexto<span style="color:#FFD21F">.studio</span></div><div class="site">zelexto.com</div></div>
+ <div class="tag"><div class="ribbon">FOUNDING OFFER · 8 SLOTS</div><div class="box"><div class="was">₹24,999/-</div><div class="now">₹14,999/-</div></div><div class="book">BOOK ON WHATSAPP</div></div>
+ <h1 class="ml"><span class="w">കുറഞ്ഞ ചെലവിൽ</span><span class="w">7 ദിവസത്തിനുള്ളിൽ</span><span class="y">വെബ്സൈറ്റ്</span></h1>
+ <div class="pills"><div>FREE SSL CERTIFICATE</div><div>MOBILE FRIENDLY</div><div>WHATSAPP BUTTON</div><div>BASIC SEO + GOOGLE</div></div>
+ <div class="stack">
+  ${br('hearthside.jpg','left:90px;top:40px;width:380px;transform:rotate(-7deg)')}
+  ${br('halcyon.jpg','right:90px;top:40px;width:380px;transform:rotate(7deg)')}
+  ${br('thira-desktop-fold.jpg','left:50%;top:18px;width:440px;margin-left:-220px;z-index:3')}
+  <div class="concept" style="left:50%;margin-left:60px;top:250px">Concept builds</div>
+ </div>
+ <div class="foot"><div>📍 Kerala · fixed price in writing</div><div class="phn">${WA} ${PHONE}</div></div>
+</div></div>`;}
+
+if(AD==='L2'){h=`<div class="stage L2 ${ST?'story':''}"><div class="inner">
+ <div class="deco1"></div><div class="deco2"></div>
+ <div class="top"><div class="wm">zelexto<span style="color:#6C5CE7">.studio</span></div>
+  <div class="badge">${ico.bolt.replace('<svg','<svg style="width:40px;height:40px;color:#6C5CE7"')}<div>LIVE IN<br><b>7 WORKING DAYS</b><br>FIXED PRICE</div></div></div>
+ <div class="hero"><div class="k1">Professional</div><div class="k2">Website</div><div class="k3">For <b>Every Business</b></div>
+  <div class="pricebox"><small>STARTING AT</small><span>₹14,999<sup>*</sup></span></div>
+  <div class="chips"><div>${ico.lock} Free SSL</div><div>${ico.search} Google-ready SEO</div></div></div>
+ <div class="phone-wrap">${ph('thira-mobile-fold.jpg','position:relative;width:300px;height:620px;transform:rotate(4deg)')}<div class="concept" style="left:40px;bottom:30px">Concept build</div></div>
+ <div class="pf"><h4>Perfect For</h4><div class="icons">
+  <div>${ico.cafe}Cafés &amp;<br>Restaurants</div><div>${ico.clinic}Clinics &amp;<br>Doctors</div><div>${ico.shop}Shops &amp;<br>Boutiques</div><div>${ico.salon}Salons &amp;<br>Spas</div><div>${ico.home}Real<br>Estate</div><div>${ico.hotel}Hotels &amp;<br>Homestays</div></div></div>
+ <div class="cta">${WA.replace('class="wa"','class="big"')}<div><b>MESSAGE US ON WHATSAPP</b><span>A real person replies in 15 minutes (9am–9pm)</span></div></div>
+ <div class="fine"><span>*Founding price, first 8 clients. Domain &amp; hosting at cost.</span><span>${PHONE}</span></div>
+</div></div>`;}
+
+if(AD==='L3'){h=`<div class="stage L3 ${ST?'story':''}"><div class="inner">
+ <div class="split">
+  <div class="left"><div class="q">Still waiting<br>for customers?</div>
+   <div class="board"><div>Not on Google</div><div>Only Instagram, no website</div><div>Same DMs every day</div><div>Losing to competitors</div></div></div>
+  <div class="right"></div>
+  <div class="brand wm" style="color:#fff;left:auto;right:40px;top:auto;bottom:30px;font-size:34px">zelexto<span style="color:#8B7BF0">.studio</span></div>
+  <div class="t2">Turn searches<br>into <span>customers</span></div>
+  <svg class="arrow" viewBox="0 0 170 120" fill="none"><path d="M10 110 C 40 30, 100 20, 150 40" stroke="#fff" stroke-width="9" stroke-linecap="round"/><path d="M128 18 L160 42 L124 60" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  ${lap('thira-desktop-fold.jpg','left:540px;top:330px;width:380px')}
+  ${ph('thira-mobile-fold.jpg','left:870px;top:350px;width:170px;height:350px;border-radius:32px;padding:8px')}
+  <div class="concept" style="left:560px;top:300px">Concept build</div>
+ </div>
+ <div class="band">Websites &amp; Landing Pages</div>
+ <div class="prow"><div>Websites from <b>₹14,999</b></div><div>Landing pages from <b>₹9,999</b></div></div>
+ <div class="msg">${WA} Message us for a free homepage design →</div>
+ <div class="gets"><h3>What Your Website Gets</h3>
+  <div class="g"><div>Mobile-Friendly Design</div><div>WhatsApp Chat Button</div><div>Google Maps Location</div><div>Menu / Service Gallery</div></div>
+  <p>For Cafés • Clinics • Shops • Salons • Restaurants • + More</p>
+  <div class="wmb">${PHONE} · zelexto.com</div></div>
+</div></div>`;}
+
+if(AD==='L4'){h=`<div class="stage L4 ${ST?'story':''}"><div class="inner">
+ <svg class="palm" viewBox="0 0 100 160" fill="#3a0507"><path d="M48 160 C 50 120, 52 90, 50 60 L 54 60 C 56 90, 56 120, 54 160Z"/><path d="M52 60 C 30 40, 10 45, 0 60 C 15 48, 35 50, 52 62Z"/><path d="M52 60 C 70 38, 92 42, 100 58 C 86 48, 68 50, 52 62Z"/><path d="M52 60 C 40 30, 20 20, 8 26 C 26 26, 40 40, 52 62Z"/><path d="M52 60 C 62 28, 82 18, 96 24 C 78 26, 64 40, 52 62Z"/><path d="M52 60 C 50 30, 56 10, 66 2 C 60 18, 58 38, 53 62Z"/></svg>
+ <div class="studio">ZELEXTO STUDIO</div>
+ <div class="l1 ml">കുറഞ്ഞ ചെലവിൽ</div>
+ <div class="l2">Website</div>
+ <div class="l3 ml">ചെയ്യാം.</div>
+ <div class="dev">
+  ${lap('thira-desktop-fold.jpg','left:90px;top:24px;width:560px')}
+  ${ph('thira-mobile-fold.jpg','left:660px;top:70px;width:190px;height:360px;border-radius:36px;padding:9px')}
+  <div class="circ" style="top:20px">Websites for<br>Kerala cafés &amp;<br>restaurants</div>
+  <div class="concept" style="left:90px;top:10px">Concept build</div>
+ </div>
+ <div class="contact">${WA} WhatsApp: ${PHONE}<small>From ₹14,999 · live in 7 days · zelexto.com</small></div>
+</div></div>`;}
+
+document.getElementById('root').innerHTML=h;
+</script>
+</body>
+</html>

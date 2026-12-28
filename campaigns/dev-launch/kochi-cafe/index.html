@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thira Coffee House · Fort Kochi (concept)</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap');
+:root{--cream:#F4EEE3;--paper:#FBF8F2;--teal:#17332D;--teal2:#21463E;--terra:#C2603A;--ink:#1C1A17;--mute:#6F675C;--line:rgba(28,26,23,.12)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--cream);color:var(--ink);font-family:Geist,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.serif{font-family:'Instrument Serif',serif;font-weight:400;letter-spacing:-.02em;line-height:.98}
+.it{font-style:italic;color:var(--terra)}
+.mono{font-family:'Geist Mono',monospace;font-size:11.5px;letter-spacing:.18em;text-transform:uppercase}
+.wrap{max-width:1180px;margin:0 auto;padding:0 40px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 24px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none}
+.btn.dark{background:var(--teal);color:var(--cream)}
+.btn.wa{background:#1FA855;color:#fff}
+.btn.line{border:1.5px solid var(--line);color:var(--ink)}
+.wa svg{width:18px;height:18px}
+/* nav */
+nav{display:flex;align-items:center;justify-content:space-between;padding:26px 0}
+.brand{font-family:'Instrument Serif',serif;font-size:32px;letter-spacing:-.02em}
+.brand small{font-family:'Geist Mono',monospace;font-size:10px;letter-spacing:.2em;margin-left:8px;color:var(--mute);vertical-align:middle}
+.links{display:flex;gap:32px;font-size:14.5px;font-weight:500}
+.open{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;padding:9px 14px;border-radius:999px;background:var(--paper);border:1px solid var(--line)}
+.open i{width:8px;height:8px;border-radius:50%;background:#1FA855;box-shadow:0 0 0 4px rgba(31,168,85,.15)}
+/* hero */
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center;padding:40px 0 80px}
+.hero h1{font-size:92px;margin:22px 0 24px}
+.hero p{font-size:18px;line-height:1.6;color:var(--mute);max-width:460px}
+.hero .ctas{display:flex;gap:12px;margin-top:34px}
+.facts{display:flex;gap:40px;margin-top:46px;padding-top:26px;border-top:1px solid var(--line)}
+.facts b{display:block;font-family:'Instrument Serif',serif;font-weight:400;font-size:24px;margin-top:6px}
+.art{position:relative;height:600px}
+.art .main{position:absolute;inset:0 0 0 40px;border-radius:220px 220px 26px 26px;overflow:hidden}
+.art .circ{position:absolute;left:-10px;bottom:40px;width:210px;height:210px;border-radius:50%;overflow:hidden;border:8px solid var(--cream)}
+.art .tag{position:absolute;right:-14px;top:70px;background:var(--paper);padding:14px 18px;border-radius:16px;box-shadow:0 18px 40px rgba(23,51,45,.16);font-size:13px}
+.art .tag b{font-family:'Instrument Serif',serif;font-weight:400;font-size:22px;display:block}
+/* marquee */
+.strip{background:var(--teal);color:var(--cream);padding:22px 0;overflow:hidden;white-space:nowrap}
+.strip span{font-family:'Instrument Serif',serif;font-size:34px;font-style:italic;margin-right:28px}
+.strip em{font-style:normal;color:var(--terra);margin-right:28px;font-size:26px}
+/* menu */
+section{padding:110px 0}
+.head{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:44px}
+.head h2{font-size:72px;margin-top:14px}
+.head p{max-width:340px;color:var(--mute);line-height:1.6}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.card{background:var(--paper);border-radius:22px;overflow:hidden;border:1px solid var(--line)}
+.card .ph{height:250px}
+.card .b{padding:22px 22px 24px}
+.card .r{display:flex;justify-content:space-between;align-items:baseline}
+.card h3{font-family:'Instrument Serif',serif;font-weight:400;font-size:28px}
+.card .pr{font-weight:600;font-size:16px}
+.card p{color:var(--mute);font-size:14.5px;line-height:1.55;margin-top:8px}
+.card .k{margin-top:16px;color:var(--terra)}
+/* space */
+.space{background:var(--teal);color:var(--cream)}
+.space .in{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.space .ph{height:520px;border-radius:26px;overflow:hidden}
+.space h2{font-size:66px;margin:16px 0 22px}
+.space .it{color:#E59A73}
+.space p{color:rgba(244,238,227,.72);line-height:1.7;font-size:17px}
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:34px}
+.feat div{border:1px solid rgba(244,238,227,.16);border-radius:16px;padding:18px}
+.feat b{font-family:'Instrument Serif',serif;font-weight:400;font-size:24px;display:block;margin-bottom:4px}
+.feat span{font-size:14px;color:rgba(244,238,227,.65)}
+/* visit */
+.visit{display:grid;grid-template-columns:1fr 1.15fr;gap:40px}
+.hours{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:38px}
+.hours h2{font-size:64px;margin:14px 0 26px}
+.row{display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--line);font-size:16px}
+.row b{font-weight:600}
+.map{border-radius:24px;overflow:hidden;position:relative;background:#E6DDCB;min-height:460px}
+.map .pin{position:absolute;left:52%;top:44%;transform:translate(-50%,-100%);text-align:center}
+.map .pin div{background:var(--teal);color:var(--cream);padding:10px 16px;border-radius:12px;font-weight:600;font-size:14px;white-space:nowrap}
+.map .pin i{display:block;width:16px;height:16px;background:var(--terra);border:3px solid #fff;border-radius:50%;margin:8px auto 0;box-shadow:0 0 0 8px rgba(194,96,58,.2)}
+.map .dir{position:absolute;left:24px;bottom:24px}
+/* cta */
+.cta{background:var(--terra);color:var(--cream);border-radius:30px;padding:70px;display:flex;justify-content:space-between;align-items:center}
+.cta h2{font-size:84px}
+.cta .it{color:var(--teal)}
+footer{padding:50px 0 60px;display:flex;justify-content:space-between;color:var(--mute);font-size:14px}
+.float{position:fixed;right:26px;bottom:26px;width:62px;height:62px;border-radius:50%;background:#1FA855;display:grid;place-items:center;box-shadow:0 14px 30px rgba(31,168,85,.4);z-index:20}
+.float svg{width:30px;height:30px;color:#fff}
+@media (max-width:700px){
+  .wrap{padding:0 20px}
+  nav{padding:18px 0}.links{display:none}.brand{font-size:28px}
+  nav .btn{display:none}
+  .hero{grid-template-columns:1fr;gap:34px;padding:14px 0 54px}
+  .hero h1{font-size:62px;margin:16px 0 16px}
+  .hero p{font-size:16px}
+  .hero .ctas{flex-direction:column;margin-top:24px}.hero .btn{justify-content:center}
+  .facts{gap:18px;margin-top:28px}.facts b{font-size:19px}
+  .art{height:440px}.art .main{inset:0 0 0 18px}.art .circ{width:140px;height:140px;bottom:24px;left:-4px}.art .tag{right:-4px}
+  .strip span{font-size:26px}
+  section{padding:70px 0}
+  .head{flex-direction:column;align-items:flex-start;gap:12px}.head h2{font-size:50px}
+  .grid{grid-template-columns:1fr;gap:18px}.card .ph{height:220px}
+  .space .in{grid-template-columns:1fr;gap:30px}.space .ph{height:300px}.space h2{font-size:52px}
+  .feat{grid-template-columns:1fr 1fr;gap:10px}
+  .visit{grid-template-columns:1fr}.hours{padding:26px}.hours h2{font-size:48px}.map{min-height:340px}
+  .cta{flex-direction:column;align-items:flex-start;gap:26px;padding:40px 28px}.cta h2{font-size:54px}
+  footer{flex-direction:column;gap:10px}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></symbol></svg>
+<div class="wrap">
+  <nav>
+    <div class="brand">Thira<small>FORT KOCHI</small></div>
+    <div class="links"><span>Menu</span><span>Our space</span><span>Visit</span></div>
+    <div style="display:flex;gap:12px;align-items:center"><span class="open"><i></i>Open now · till 10pm</span><a class="btn wa"><svg><use href="#wa"/></svg>Order</a></div>
+  </nav>
+  <div class="hero">
+    <div>
+      <span class="mono">Coffee house · Fort Kochi, Kerala</span>
+      <h1 class="serif">Filter kaapi,<br>slow <span class="it">mornings.</span></h1>
+      <p>A small coffee house on a quiet lane in Fort Kochi. Kerala-grown coffee, fresh bakes every morning and a table by the window.</p>
+      <div class="ctas"><a class="btn dark">See the menu →</a><a class="btn wa"><svg><use href="#wa"/></svg>Order on WhatsApp</a></div>
+      <div class="facts"><div><span class="mono">Today</span><b>8am – 10pm</b></div><div><span class="mono">Breakfast</span><b>Till noon</b></div><div><span class="mono">Bakes</span><b>Fresh daily</b></div></div>
+    </div>
+    <div class="art">
+      <div class="main"><img src="img/counter.jpg" alt=""></div>
+      <div class="circ"><img src="img/latte.jpg" alt=""></div>
+      <div class="tag"><span class="mono">This week</span><b>Cardamom cold brew</b></div>
+    </div>
+  </div>
+</div>
+<div class="strip"><span>Filter kaapi</span><em>✦</em><span>Cardamom cold brew</span><em>✦</em><span>Banana bread</span><em>✦</em><span>Egg toast</span><em>✦</em><span>Pour-over</span><em>✦</em><span>Pistachio cake</span><em>✦</em></div>
+<section><div class="wrap">
+  <div class="head"><div><span class="mono">The menu</span><h2 class="serif">Small menu, <span class="it">made well.</span></h2></div><p>Six things our regulars order most. Order ahead on WhatsApp and it'll be waiting at the counter.</p></div>
+  <div class="grid">
+    <div class="card"><div class="ph"><img src="img/pourover.jpg" alt=""></div><div class="b"><div class="r"><h3>Kerala pour-over</h3><span class="pr">₹180</span></div><p>Single-estate Wayanad beans, brewed slow, bright and clean.</p><div class="mono k">Coffee</div></div></div>
+    <div class="card"><div class="ph"><img src="img/coldbrew.jpg" alt=""></div><div class="b"><div class="r"><h3>Cardamom cold brew</h3><span class="pr">₹190</span></div><p>Steeped overnight with green cardamom, over ice with milk.</p><div class="mono k">Cold</div></div></div>
+    <div class="card"><div class="ph"><img src="img/latte.jpg" alt=""></div><div class="b"><div class="r"><h3>Kaapi latte</h3><span class="pr">₹150</span></div><p>Our house blend with a little chicory, the way Kerala likes it.</p><div class="mono k">Coffee</div></div></div>
+    <div class="card"><div class="ph"><img src="img/toast.jpg" alt=""></div><div class="b"><div class="r"><h3>Egg &amp; avocado toast</h3><span class="pr">₹260</span></div><p>Sourdough, smashed avocado, a runny egg and chilli flakes.</p><div class="mono k">Breakfast</div></div></div>
+    <div class="card"><div class="ph"><img src="img/cake.jpg" alt=""></div><div class="b"><div class="r"><h3>Pistachio berry cake</h3><span class="pr">₹220</span></div><p>Light sponge, pistachio cream and fresh raspberries.</p><div class="mono k">Bakes</div></div></div>
+    <div class="card"><div class="ph"><img src="img/cupcakes.jpg" alt=""></div><div class="b"><div class="r"><h3>Coconut cupcakes</h3><span class="pr">₹90</span></div><p>Tender coconut sponge with whipped frosting. Baked every morning.</p><div class="mono k">Bakes</div></div></div>
+  </div>
+</div></section>
+<section class="space"><div class="wrap in">
+  <div class="ph"><img src="img/room.jpg" alt=""></div>
+  <div><span class="mono">Our space</span><h2 class="serif">A room with <span class="it">time</span> in it.</h2>
+    <p>Long tables, window seats and quiet corners. Come for a coffee, stay for a chapter. Laptops welcome on weekdays.</p>
+    <div class="feat"><div><b>Window seats</b><span>Morning light till 11</span></div><div><b>Power points</b><span>At every table</span></div><div><b>Books</b><span>Borrow one, bring one</span></div><div><b>Pre-order</b><span>On WhatsApp</span></div></div>
+  </div>
+</div></section>
+<section><div class="wrap visit">
+  <div class="hours"><span class="mono">Visit us</span><h2 class="serif">Come <span class="it">say hi.</span></h2>
+    <div class="row"><span>Monday – Friday</span><b>8am – 10pm</b></div>
+    <div class="row"><span>Saturday – Sunday</span><b>7am – 11pm</b></div>
+    <div class="row"><span>Breakfast</span><b>Till noon</b></div>
+    <div class="row" style="border:0"><span>Fort Kochi, Kerala</span><b>Near the beach road</b></div>
+    <div style="display:flex;gap:10px;margin-top:22px"><a class="btn dark">Get directions</a><a class="btn wa"><svg><use href="#wa"/></svg>WhatsApp</a></div>
+  </div>
+  <div class="map">
+    <svg viewBox="0 0 600 460" preserveAspectRatio="xMidYMid slice" style="position:absolute;inset:0;width:100%;height:100%">
+      <rect width="600" height="460" fill="#E6DDCB"/>
+      <path d="M0 330 C120 300 200 360 320 330 S520 280 600 300 L600 460 L0 460Z" fill="#B9D2CC"/>
+      <path d="M0 360 C140 330 230 390 340 362 S520 310 600 330" stroke="#A5C4BD" stroke-width="3" fill="none"/>
+      <g stroke="#F6F1E7" stroke-width="14" fill="none" stroke-linecap="round"><path d="M40 40 L560 120"/><path d="M90 0 L210 320"/><path d="M380 0 L330 320"/><path d="M0 210 L600 230"/><path d="M480 60 L600 280"/></g>
+      <g stroke="#F6F1E7" stroke-width="6" fill="none"><path d="M140 120 L460 160"/><path d="M250 40 L270 300"/><path d="M60 280 L540 290"/></g>
+      <g fill="#D8CDB6"><rect x="110" y="140" width="80" height="50" rx="6"/><rect x="410" y="250" width="70" height="30" rx="6"/><rect x="420" y="150" width="90" height="56" rx="6"/><rect x="40" y="230" width="60" height="40" rx="6"/></g>
+      <text x="470" y="400" font-family="Geist Mono" font-size="12" letter-spacing="3" fill="#5C7F77">ARABIAN SEA</text>
+    </svg>
+    <div class="pin"><div>Thira Coffee House</div><i></i></div>
+    <a class="btn line dir" style="background:var(--paper)">Open in Maps ↗</a>
+  </div>
+</div></section>
+<div class="wrap"><div class="cta"><h2 class="serif">Table for two?<br><span class="it">WhatsApp</span> us.</h2><a class="btn wa" style="background:var(--teal)"><svg><use href="#wa"/></svg>Message Thira</a></div>
+<footer><span>© 2026 Thira Coffee House · Fort Kochi</span><span>Concept website by zelexto.studio</span></footer></div>
+<a class="float"><svg><use href="#wa"/></svg></a>
+</body>
+</html>

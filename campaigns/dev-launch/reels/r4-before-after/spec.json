@@ -1,0 +1,184 @@
+{
+ "date": "2026-12-24",
+ "pillar": "BUILD",
+ "title": "Before / After · English VO",
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 4.45,
+   "label": "Before / after",
+   "labelDot": false,
+   "concept": true,
+   "photo": "./assets/room.jpg",
+   "photoDim": 0.3,
+   "text": "Is your website | still stuck | in *2015?*",
+   "size": 130,
+   "zoom": 0.08,
+   "pad": "270px 60px 250px"
+  },
+  {
+   "type": "browser",
+   "dur": 6.52,
+   "tr": "whip",
+   "title": "Slow. Old. *Not* mobile.",
+   "concept": true,
+   "url": "yourcafe.in",
+   "site": {
+    "style": "messy",
+    "accent": "#ff00cc",
+    "blocks": [
+     {
+      "type": "nav",
+      "brand": "YOUR CAFE",
+      "links": [
+       "Home",
+       "About Us",
+       "Gallery",
+       "Contact"
+      ]
+     },
+     {
+      "type": "marquee",
+      "text": "WELCOME TO OUR WEBSITE!!! BEST COFFEE IN TOWN!!!"
+     },
+     {
+      "type": "hero",
+      "title": "Welcome To Our Cafe",
+      "sub": "Click here to see our menu (PDF, 8 MB)",
+      "cta": "CLICK HERE"
+     },
+     {
+      "type": "img",
+      "h": 260
+     },
+     {
+      "type": "p",
+      "text": "Site best viewed in Internet Explorer at 1024x768. Under construction."
+     },
+     {
+      "type": "foot",
+      "text": "© 2015 All rights reserved"
+     }
+    ]
+   },
+   "scroll": [
+    {
+     "to": 300,
+     "at": 1.2,
+     "dur": 1.6
+    }
+   ],
+   "pad": "270px 60px 250px",
+   "voAt": 0.3,
+   "vo": "Tiny text, slow pages, and it breaks on a phone. So customers just give up and leave."
+  },
+  {
+   "type": "versus",
+   "dur": 6.47,
+   "tr": "push",
+   "title": "Same café. | New *first* impression.",
+   "winner": "right",
+   "concept": true,
+   "pad": "270px 60px 250px",
+   "left": {
+    "label": "Before",
+    "site": {
+     "style": "messy",
+     "accent": "#ff00cc",
+     "blocks": [
+      {
+       "type": "nav",
+       "brand": "YOUR CAFE",
+       "links": [
+        "Home",
+        "About Us",
+        "Gallery",
+        "Contact"
+       ]
+      },
+      {
+       "type": "marquee",
+       "text": "WELCOME TO OUR WEBSITE!!! BEST COFFEE IN TOWN!!!"
+      },
+      {
+       "type": "hero",
+       "title": "Welcome To Our Cafe",
+       "sub": "Click here to see our menu (PDF, 8 MB)",
+       "cta": "CLICK HERE"
+      },
+      {
+       "type": "img",
+       "h": 260
+      },
+      {
+       "type": "p",
+       "text": "Site best viewed in Internet Explorer at 1024x768. Under construction."
+      },
+      {
+       "type": "foot",
+       "text": "© 2015 All rights reserved"
+      }
+     ]
+    }
+   },
+   "right": {
+    "label": "After",
+    "img": "./assets/thira-mobile.jpg"
+   },
+   "voAt": 0.3,
+   "vo": "Same café. Same menu. But now, the first impression actually matches the food."
+  },
+  {
+   "type": "phone",
+   "dur": 5.0,
+   "tr": "circle",
+   "title": "Made for *phones.*",
+   "concept": true,
+   "img": "./assets/thira-mobile.jpg",
+   "scroll": [
+    {
+     "to": 1500,
+     "at": 0.4,
+     "dur": 1.6
+    },
+    {
+     "to": 0,
+     "at": 2.3,
+     "dur": 0.8
+    }
+   ],
+   "taps": [
+    {
+     "x": 186,
+     "y": 428,
+     "at": 3.4
+    }
+   ],
+   "pad": "270px 60px 250px",
+   "voAt": 0.3,
+   "vo": "And it works beautifully on a phone, with WhatsApp just one tap away."
+  },
+  {
+   "type": "statement",
+   "dur": 7.47,
+   "tr": "zoom",
+   "bg": "violet",
+   "label": "Business website · from ₹14,999",
+   "text": "Live in | *7 days.*",
+   "size": 190,
+   "zoom": 0.1,
+   "pad": "270px 60px 250px",
+   "voAt": 0.3,
+   "vo": "We’ll rebuild yours in seven days. Business websites start at ₹14,999."
+  }
+ ],
+ "end": {
+  "tag": "Ready for | your *after?*",
+  "cta": "Message us on WhatsApp",
+  "icon": "whatsapp",
+  "cats": "Business website · from ₹14,999",
+  "foot": "zelexto.studio · Kochi",
+  "ctaTop": 1385,
+  "dur": 4.4
+ }
+}

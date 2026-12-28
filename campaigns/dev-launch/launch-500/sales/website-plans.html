@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<title>Zelexto — Website Plans</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#0B1020;--deep:#06091A;--canvas:#F5F4F0;--violet:#6C5CE7;--vsoft:#8B7BF0;--vdeep:#4A3DC9;--lime:#D4FF4F;--gr:#5B6475;--grs:#8B95A8}
+body{font-family:Geist,-apple-system,Helvetica,sans-serif;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact;letter-spacing:-.01em}
+.page{width:210mm;height:297mm;position:relative;overflow:hidden;page-break-after:always}
+.page:last-child{page-break-after:auto}
+.serif{font-family:'Instrument Serif',Georgia,serif;font-weight:400}
+.it{font-style:italic}
+.mono{font-family:'Geist Mono',monospace;text-transform:uppercase;letter-spacing:.2em;font-size:8.5pt}
+/* page 1 */
+.p1{background:var(--ink);color:var(--canvas);padding:16mm 15mm 12mm}
+.p1:before{content:"";position:absolute;right:-60mm;top:-70mm;width:170mm;height:170mm;border-radius:50%;background:radial-gradient(circle,rgba(108,92,231,.55),rgba(108,92,231,0) 68%)}
+.top{display:flex;justify-content:space-between;align-items:center;position:relative}
+.logo{font-family:'Instrument Serif',serif;font-style:italic;font-size:22pt;letter-spacing:-.02em}
+.logo span{color:var(--vsoft)}
+.top .mono{color:var(--grs)}
+h1{font-size:41pt;line-height:1.02;letter-spacing:-.025em;margin-top:14mm;position:relative;max-width:165mm}
+h1 em{color:var(--vsoft)}
+.lead{font-size:11.5pt;color:#C9CDD8;margin-top:5mm;max-width:150mm;line-height:1.5;position:relative}
+.lead b{color:var(--canvas);font-weight:600}
+.badge{display:inline-flex;align-items:center;gap:7px;margin-top:6mm;border:1px solid rgba(212,255,79,.5);color:var(--lime);border-radius:99px;padding:5px 12px;font-family:'Geist Mono',monospace;font-size:8pt;letter-spacing:.15em;text-transform:uppercase;position:relative}
+.badge i{width:7px;height:7px;border-radius:50%;background:var(--lime);display:block}
+.plans{display:grid;grid-template-columns:1fr 1.12fr 1fr;gap:4mm;margin-top:9mm;position:relative}
+.card{border-radius:5mm;padding:6mm 5mm 5mm;background:#121831;border:1px solid #232B4A;display:flex;flex-direction:column}
+.card.hero{background:var(--canvas);color:var(--ink);border:none;box-shadow:0 0 0 2px var(--violet)}
+.tag{position:absolute;transform:translateY(-9.5mm);background:var(--lime);color:var(--ink);font-size:7.5pt;font-weight:600;padding:3px 10px;border-radius:99px;letter-spacing:.02em}
+.card h3{font-family:'Instrument Serif',serif;font-weight:400;font-size:19pt;letter-spacing:-.02em;line-height:1}
+.for{font-size:8.5pt;color:var(--grs);margin-top:2mm;line-height:1.4;min-height:12mm}
+.hero .for{color:var(--gr)}
+.price{margin-top:4mm;font-family:'Instrument Serif',serif;font-size:30pt;letter-spacing:-.02em;line-height:1}
+.price small{font-family:Geist;font-size:8.5pt;letter-spacing:0;color:var(--grs);margin-right:3px;vertical-align:middle}
+.hero .price small{color:var(--gr)}
+.was{font-size:8.5pt;color:var(--grs);margin-top:1.5mm}
+.was s{opacity:.9}
+.hero .was{color:var(--gr)}
+.time{margin-top:3mm;font-size:8.5pt;font-weight:600;color:var(--lime);font-family:'Geist Mono',monospace;letter-spacing:.08em;text-transform:uppercase}
+.hero .time{color:var(--violet)}
+ul{list-style:none;margin-top:4mm;border-top:1px solid #232B4A;padding-top:3.5mm}
+.hero ul{border-color:#DDDAD0}
+li{font-size:8.6pt;line-height:1.35;padding-left:13px;position:relative;margin-bottom:2mm;color:#D6D9E2}
+.hero li{color:#2A3042}
+li:before{content:"";position:absolute;left:0;top:5px;width:6px;height:6px;border-radius:50%;background:var(--vsoft)}
+.hero li:before{background:var(--violet)}
+.custom{margin-top:4mm;border-radius:5mm;border:1px dashed #3A4370;padding:4.5mm 5mm;display:flex;justify-content:space-between;align-items:center;position:relative}
+.custom h4{font-family:'Instrument Serif',serif;font-weight:400;font-size:16pt}
+.custom p{font-size:8.6pt;color:var(--grs);margin-top:1mm;max-width:120mm;line-height:1.4}
+.custom .q{font-family:'Instrument Serif',serif;font-style:italic;font-size:18pt;color:var(--vsoft)}
+.foot1{position:absolute;left:15mm;right:15mm;bottom:11mm;display:flex;justify-content:space-between;font-size:8pt;color:var(--grs);border-top:1px solid #232B4A;padding-top:3mm}
+/* page 2 */
+.p2{background:var(--canvas);padding:15mm 15mm 0}
+.p2 .top .mono{color:var(--gr)}
+.p2 .logo span{color:var(--violet)}
+h2{font-family:'Instrument Serif',serif;font-weight:400;font-size:25pt;letter-spacing:-.02em;margin-top:9mm;line-height:1.05}
+h2 em{color:var(--violet)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:3.5mm;margin-top:5mm}
+.step{background:#fff;border-radius:4mm;padding:4.5mm 4mm;border:1px solid #E6E3DA}
+.step .n{font-family:'Instrument Serif',serif;font-style:italic;font-size:22pt;color:var(--violet);line-height:1}
+.step h5{font-size:9.5pt;font-weight:600;margin-top:2mm}
+.step p{font-size:8.3pt;color:var(--gr);margin-top:1.5mm;line-height:1.4}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:5mm;margin-top:6mm}
+.box{background:#fff;border:1px solid #E6E3DA;border-radius:4mm;padding:5mm}
+.box h6{font-family:'Geist Mono',monospace;font-size:8pt;letter-spacing:.18em;text-transform:uppercase;color:var(--gr);font-weight:500}
+.box ul{border:none;padding:0;margin-top:3mm}
+.box li{color:#2A3042}
+.box li:before{background:var(--violet)}
+.gal{display:grid;grid-template-columns:1.5fr 1fr 1fr;grid-template-rows:31mm 31mm;gap:3mm;margin-top:4mm}
+.gal div{border-radius:3mm;background-size:cover;background-position:top left;position:relative;border:1px solid #E1DED4}
+.gal div:first-child{grid-row:span 2}
+.gal span{position:absolute;left:2mm;bottom:2mm;background:rgba(11,16,32,.82);color:#fff;font-size:7pt;padding:2px 6px;border-radius:99px}
+.note{font-size:7.8pt;color:var(--gr);margin-top:2mm}
+.cta{position:absolute;left:0;right:0;bottom:0;background:var(--ink);color:var(--canvas);padding:9mm 15mm 10mm;display:flex;justify-content:space-between;align-items:flex-end}
+.cta h3{font-family:'Instrument Serif',serif;font-weight:400;font-size:24pt;line-height:1.05;letter-spacing:-.02em}
+.cta h3 em{color:var(--vsoft)}
+.cta p{font-size:9pt;color:var(--grs);margin-top:2mm}
+.contact{text-align:right;font-size:9.5pt;line-height:1.7}
+.wa{display:inline-block;background:var(--lime);color:var(--ink);font-weight:600;padding:7px 14px;border-radius:99px;font-size:10.5pt;margin-bottom:2mm}
+</style></head><body>
+
+<!-- PAGE 1 -->
+<section class="page p1">
+  <div class="top">
+    <div class="logo">zelexto<span>.studio</span></div>
+    <div class="mono">Website plans · Kochi · 2026</div>
+  </div>
+  <h1 class="serif">A website that brings you <em class="it">customers,</em> live in 7 days.</h1>
+  <p class="lead">Custom design, built for phones first, with WhatsApp built in. <b>A fixed price agreed in writing</b>, so there are no surprises later.</p>
+  <div class="badge"><i></i>Founding prices · first 8 clients only</div>
+
+  <div class="plans">
+    <div class="card">
+      <h3>Landing Page</h3>
+      <p class="for">For businesses running Instagram or Facebook ads, launches or a single service.</p>
+      <div class="price"><small>from</small>₹9,999</div>
+      <div class="was">Regular <s>₹14,999</s></div>
+      <div class="time">Live in 3–4 days</div>
+      <ul>
+        <li>One focused page, one clear offer</li>
+        <li>WhatsApp button and enquiry form</li>
+        <li>Mobile-first, fast loading</li>
+        <li>Meta Pixel and Google Analytics set up</li>
+        <li>SSL security and launch</li>
+        <li>2 rounds of changes</li>
+      </ul>
+    </div>
+
+    <div class="card hero">
+      <span class="tag">Most chosen</span>
+      <h3>Business Website</h3>
+      <p class="for">For cafés, restaurants, clinics, shops, salons, homestays and real estate.</p>
+      <div class="price"><small>from</small>₹14,999</div>
+      <div class="was">Regular <s>₹24,999</s></div>
+      <div class="time">Live in 7 working days</div>
+      <ul>
+        <li>Up to 5 pages, custom design (no templates)</li>
+        <li>Works on phone, tablet and desktop</li>
+        <li>WhatsApp, call and Google Maps buttons</li>
+        <li>Contact form and social links</li>
+        <li>Basic SEO and Google Business Profile setup</li>
+        <li>Speed optimised, SSL security</li>
+        <li>2 rounds of changes and launch support</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Online Store</h3>
+      <p class="for">For selling products online and taking orders directly.</p>
+      <div class="price"><small>from</small>₹29,999</div>
+      <div class="was">&nbsp;</div>
+      <div class="time">Timeline after a call</div>
+      <ul>
+        <li>Everything in Business Website</li>
+        <li>Product catalogue and categories</li>
+        <li>Cart and checkout</li>
+        <li>Online payments (UPI, cards)</li>
+        <li>Order notifications</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="custom">
+    <div>
+      <h4>Custom &amp; AI</h4>
+      <p>Web apps, booking systems, AI chat assistants, WhatsApp automation and integrations with the tools you already use.</p>
+    </div>
+    <div class="q">Quote after a call</div>
+  </div>
+
+  <div class="foot1">
+    <span>Domain and hosting are billed at actual cost (usually ₹1,500–3,000 a year).</span>
+    <span>zelexto.com</span>
+  </div>
+</section>
+
+<!-- PAGE 2 -->
+<section class="page p2">
+  <div class="top">
+    <div class="logo">zelexto<span>.studio</span></div>
+    <div class="mono">How it works</div>
+  </div>
+
+  <h2>Simple, fixed and <em class="it">no risk</em> to start.</h2>
+  <div class="steps">
+    <div class="step"><div class="n">01</div><h5>Free 15-min call</h5><p>We understand your business, your customers and what the website must do.</p></div>
+    <div class="step"><div class="n">02</div><h5>Fixed quote</h5><p>You get the plan, price and launch date in writing. No hidden charges.</p></div>
+    <div class="step"><div class="n">03</div><h5>Homepage first</h5><p>For confirmed projects we design your homepage within 48 hours. The build starts only if you like it.</p></div>
+    <div class="step"><div class="n">04</div><h5>Build &amp; launch</h5><p>We build, you review (2 rounds of changes), then we put it live and set up Google.</p></div>
+  </div>
+
+  <div class="two">
+    <div class="box">
+      <h6>Payment</h6>
+      <ul>
+        <li><b>50%</b> when the build starts</li>
+        <li><b>50%</b> at launch, after you approve the site</li>
+        <li>UPI or bank transfer, invoice provided</li>
+      </ul>
+    </div>
+    <div class="box">
+      <h6>What we need from you</h6>
+      <ul>
+        <li>Your logo and photos (we can suggest what to shoot)</li>
+        <li>Business details: services, menu, prices, timings</li>
+        <li>Rough text. We polish the wording for you</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2 style="font-size:20pt;margin-top:7mm">Designs from <em class="it">our studio</em></h2>
+  <div class="gal">
+    <div style="background-image:url('../../statics/local-img/thira-desktop-fold.jpg')"><span>Café website</span></div>
+    <div style="background-image:url('../../statics/local-img/hearthside.jpg')"><span>Restaurant</span></div>
+    <div style="background-image:url('../../statics/local-img/verde.jpg')"><span>Homestay</span></div>
+    <div style="background-image:url('../../statics/local-img/halcyon.jpg')"><span>Resort</span></div>
+    <div style="background-image:url('../../statics/local-img/velocity.jpg')"><span>Automotive</span></div>
+  </div>
+  <p class="note">Concept designs made in-house to show our style. Your website is designed from scratch for your brand. More at zelexto.com/#work</p>
+
+  <div class="cta">
+    <div>
+      <h3>Let's plan your website<br>in a <em class="it">15-minute call.</em></h3>
+      <p>Founding prices are for our first 8 clients only.</p>
+    </div>
+    <div class="contact">
+      <div class="wa">WhatsApp +91 85900 90380</div><br>
+      hello@zelexto.com · zelexto.com<br>
+      Kochi, Kerala
+    </div>
+  </div>
+</section>
+</body></html>
