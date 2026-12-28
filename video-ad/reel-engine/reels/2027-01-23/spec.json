@@ -1,0 +1,165 @@
+{
+  "date": "2027-01-23",
+  "pillar": "FUN",
+  "title": "Our CRM: leads_FINAL_v7.xlsx",
+  "scenes": [
+    {
+      "type": "hook",
+      "dur": 2.6,
+      "bg": "black",
+      "label": "Owner · at the desk · dramatic zoom",
+      "labelDot": true,
+      "text": "Our *CRM:* | leads_FINAL_v7.xlsx",
+      "size": 130,
+      "stagger": 0.05,
+      "zoom": 0.14,
+      "sfx": [
+        {
+          "t": 0.9,
+          "k": "scratch"
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "dur": 5.2,
+      "tr": "whip",
+      "lines": [
+        {
+          "who": "Owner",
+          "text": "Did anyone call back the lead from *Tuesday?*",
+          "at": 0.3
+        },
+        {
+          "who": "Staff",
+          "text": "Check the *sheet.*",
+          "at": 2.2
+        },
+        {
+          "who": "Owner",
+          "text": "WHICH *sheet?*",
+          "at": 3.6
+        }
+      ],
+      "cast": {
+        "Owner": {
+          "side": "left",
+          "initial": "O"
+        },
+        "Staff": {
+          "side": "right",
+          "initial": "S"
+        }
+      },
+      "size": 56
+    },
+    {
+      "type": "chips",
+      "dur": 3.4,
+      "tr": "push",
+      "title": "\"Check the sheet.\" | Which *one?*",
+      "style": "sticker",
+      "items": [
+        "leads.xlsx",
+        "leads_new.xlsx",
+        "leads_FINAL.xlsx",
+        "leads_FINAL_use this one.xlsx"
+      ],
+      "at": 0.3,
+      "gap": 0.42,
+      "size": 54
+    },
+    {
+      "type": "statement",
+      "dur": 3.6,
+      "tr": "zoom",
+      "bg": "black",
+      "kicker": "Every phone number in the sheet",
+      "text": "*9.19E+11*",
+      "size": 200,
+      "punch": true,
+      "shake": true,
+      "vo": "Why is every phone number in scientific notation?",
+      "voAt": 0.9,
+      "sfx": [
+        {
+          "t": 0.3,
+          "k": "error"
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "dur": 5.4,
+      "tr": "whip",
+      "lines": [
+        {
+          "who": "Owner",
+          "text": "What does *yellow* mean?",
+          "at": 0.3
+        },
+        {
+          "who": "Staff",
+          "text": "Only Ramesh *knew.*",
+          "at": 1.6
+        },
+        {
+          "who": "Owner",
+          "text": "Where's *Ramesh?*",
+          "at": 2.9
+        },
+        {
+          "who": "Staff",
+          "text": "Left in *March.*",
+          "at": 4.0
+        }
+      ],
+      "cast": {
+        "Owner": {
+          "side": "left",
+          "initial": "O"
+        },
+        "Staff": {
+          "side": "right",
+          "initial": "S"
+        }
+      },
+      "size": 56,
+      "sfx": [
+        {
+          "t": 4.0,
+          "k": "scratch"
+        }
+      ]
+    },
+    {
+      "type": "statement",
+      "dur": 4.6,
+      "tr": "push",
+      "bg": "gradient",
+      "kicker": "Someone sorted ONE column",
+      "text": "So the caterer's number | is now the *customer's?*",
+      "size": 120,
+      "zoom": 0.12,
+      "after": {
+        "text": "Slow-motion despair.",
+        "at": 2.6
+      },
+      "sfx": [
+        {
+          "t": 2.6,
+          "k": "scratch"
+        }
+      ]
+    }
+  ],
+  "end": {
+    "tag": "Excel is great. | It's just not a *CRM.*",
+    "cta": "Share with a founder",
+    "icon": "share",
+    "dur": 4.4
+  },
+  "audio": {
+    "mood": "comic"
+  }
+}

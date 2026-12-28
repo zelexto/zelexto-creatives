@@ -1,0 +1,122 @@
+{
+  "date": "2027-01-12",
+  "pillar": "PULSE",
+  "title": "AI wrote it. Who fixes it?",
+  "scenes": [
+    {
+      "type": "code",
+      "dur": 3.6,
+      "terminal": true,
+      "title": "AI wrote it. | Who *fixes* it?",
+      "titleSize": 110,
+      "lines": [
+        "$ agent \"build the booking app\"",
+        "# writing files…",
+        "✓ created app/book/page.tsx",
+        "✓ created api/payments.ts",
+        "✓ looks done"
+      ],
+      "cps": 48,
+      "at": 0.3
+    },
+    {
+      "type": "captions",
+      "dur": 4.6,
+      "tr": "push",
+      "speaker": "Founder",
+      "lines": [
+        {
+          "text": "Coding agents can write a lot of *code* now.",
+          "at": 0.25
+        },
+        {
+          "text": "We use them *too.*",
+          "at": 2.7
+        }
+      ],
+      "maxChars": 48,
+      "size": 84
+    },
+    {
+      "type": "versus",
+      "dur": 5.4,
+      "tr": "whip",
+      "title": "A demo isn't a | *product.*",
+      "left": {
+        "label": "Demo",
+        "items": [
+          "Works once",
+          "One happy path",
+          "Looks slick"
+        ]
+      },
+      "right": {
+        "label": "Product",
+        "items": [
+          "  Customer data safe?",
+          "  Tested properly?",
+          "  Holds up next year?"
+        ]
+      },
+      "vo": "But a demo that works once isn't a product your customers can trust.",
+      "voAt": 0.5
+    },
+    {
+      "type": "chips",
+      "dur": 6.4,
+      "tr": "push",
+      "title": "Architecture. Security. | Testing. *Judgment.*",
+      "titleSize": 88,
+      "items": [
+        "Architecture",
+        "Security",
+        "Testing",
+        "Judgment"
+      ],
+      "icons": [
+        "server",
+        "lock",
+        "check",
+        "eye"
+      ],
+      "at": 0.6,
+      "gap": 0.6,
+      "size": 60,
+      "vo": "Someone still decides how it's built, keeps customer data safe, tests it properly and says no to bad ideas.",
+      "voAt": 0.5
+    },
+    {
+      "type": "captions",
+      "dur": 5.0,
+      "tr": "zoom",
+      "speaker": "Founder",
+      "lines": [
+        {
+          "text": "AI makes us *faster.*",
+          "at": 0.25
+        },
+        {
+          "text": "A person is still responsible for what *ships.*",
+          "at": 2.0
+        }
+      ],
+      "sfx": [
+        {
+          "t": 0.05,
+          "k": "glitch"
+        }
+      ],
+      "maxChars": 48,
+      "size": 84
+    }
+  ],
+  "end": {
+    "tag": "AI speeds us up. | Humans sign *off.*",
+    "cta": "Share with a founder",
+    "icon": "share",
+    "dur": 4.4
+  },
+  "audio": {
+    "mood": "dark"
+  }
+}

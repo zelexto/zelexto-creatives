@@ -1,0 +1,222 @@
+{
+  "date": "2027-01-18",
+  "pillar": "MYTH",
+  "title": "Myth: custom software is for big companies",
+  "scenes": [
+    {
+      "type": "chips",
+      "dur": 3.0,
+      "title": "Too small for custom | software? *Wrong.*",
+      "titleSize": 100,
+      "style": "sticker",
+      "items": [
+        "stock_FINAL.xlsx",
+        "orders_new(2).xlsx",
+        "staff_leave_REAL.xlsx",
+        "stock_FINAL_v2.xlsx"
+      ],
+      "at": 0.3,
+      "gap": 0.42
+    },
+    {
+      "type": "steps",
+      "dur": 5.4,
+      "tr": "whip",
+      "title": "Copy. Paste. Check. *Repeat.*",
+      "titleSize": 88,
+      "items": [
+        "Copy from orders_new(2)",
+        "Paste into stock_FINAL",
+        "Read the WhatsApp photo of the order",
+        "Type it in by hand",
+        "*Repeat* tomorrow"
+      ],
+      "numbers": false,
+      "at": 0.4,
+      "size": 58,
+      "sfx": [
+        {
+          "t": 0.4,
+          "k": "tick"
+        },
+        {
+          "t": 1.4,
+          "k": "tick"
+        },
+        {
+          "t": 2.4,
+          "k": "tick"
+        },
+        {
+          "t": 3.4,
+          "k": "tick"
+        },
+        {
+          "t": 4.4,
+          "k": "tick"
+        }
+      ]
+    },
+    {
+      "type": "stamp",
+      "dur": 4.2,
+      "tr": "zoom",
+      "bg": "canvas",
+      "subject": "CUSTOM SOFTWARE IS | FOR BIG COMPANIES",
+      "stamp": "MYTH",
+      "color": "red",
+      "text": "Custom doesn't mean *huge.*",
+      "size": 92,
+      "vo": "Custom doesn't have to mean huge or expensive.",
+      "voAt": 1.9
+    },
+    {
+      "type": "browser",
+      "dur": 5.4,
+      "tr": "wipe",
+      "title": "Reality: one simple tool, | built for your *process.*",
+      "titleSize": 84,
+      "url": "app.yourshop.in",
+      "site": {
+        "blocks": [
+          {
+            "type": "nav",
+            "brand": "Shop*Desk*",
+            "links": [
+              "Orders",
+              "Stock",
+              "Staff"
+            ]
+          },
+          {
+            "type": "hero",
+            "title": "Good morning. | Here's *today.*",
+            "size": 72
+          },
+          {
+            "type": "facts",
+            "items": [
+              [
+                "cart",
+                "Orders",
+                "12 new · 3 to pack"
+              ],
+              [
+                "db",
+                "Stock",
+                "Rice 25 kg · running low"
+              ],
+              [
+                "user",
+                "Staff",
+                "2 on leave today"
+              ]
+            ]
+          },
+          {
+            "type": "sec",
+            "text": "Recent orders"
+          },
+          {
+            "type": "price",
+            "items": [
+              [
+                "#1042 · Anu Stores",
+                "Packed"
+              ],
+              [
+                "#1043 · Walk-in",
+                "New"
+              ],
+              [
+                "#1044 · Hotel order",
+                "New"
+              ]
+            ]
+          }
+        ]
+      },
+      "cursor": [
+        {
+          "x": 760,
+          "y": 700,
+          "at": 1.2
+        },
+        {
+          "x": 640,
+          "y": 92,
+          "at": 2.6,
+          "click": true
+        }
+      ],
+      "scroll": [
+        {
+          "to": 220,
+          "at": 3.0,
+          "dur": 1.2
+        }
+      ],
+      "concept": true,
+      "demo": "Demo data",
+      "height": 1000
+    },
+    {
+      "type": "phone",
+      "dur": 4.8,
+      "tr": "push",
+      "title": "Your team updates. | You see *everything.*",
+      "titleSize": 84,
+      "site": {
+        "blocks": [
+          {
+            "type": "nav",
+            "brand": "Shop*Desk*",
+            "links": [
+              "Stock"
+            ]
+          },
+          {
+            "type": "hero",
+            "title": "Update *stock*",
+            "size": 54
+          },
+          {
+            "type": "form",
+            "fields": [
+              "Item: Rice 25 kg",
+              "New quantity: 40"
+            ],
+            "cta": "Save"
+          },
+          {
+            "type": "facts",
+            "items": [
+              [
+                "check",
+                "Synced",
+                "Live"
+              ]
+            ]
+          }
+        ]
+      },
+      "taps": [
+        {
+          "x": 140,
+          "y": 500,
+          "at": 2.0
+        }
+      ],
+      "vo": "Staff update it on their phone. You see it straight away.",
+      "voAt": 0.5,
+      "concept": true,
+      "demo": "Demo data"
+    }
+  ],
+  "end": {
+    "tag": "Retire your *spreadsheets.*",
+    "cta": "DM \"BUILD\"",
+    "icon": "dm",
+    "dur": 4.4
+  }
+}

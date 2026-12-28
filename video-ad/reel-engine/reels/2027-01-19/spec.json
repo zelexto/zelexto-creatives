@@ -1,0 +1,165 @@
+{
+  "date": "2027-01-19",
+  "pillar": "PULSE",
+  "title": "Your AI agent has your password?",
+  "scenes": [
+    {
+      "type": "notifs",
+      "dur": 2.8,
+      "bg": "black",
+      "title": "Your AI agent has | your *password?*",
+      "time": "9:41",
+      "date": "Tuesday, 19 January",
+      "wallpaper": "violet",
+      "items": [
+        {
+          "app": "AI agent",
+          "icon": "key",
+          "title": "Full admin access granted",
+          "body": "Email · Bank · Payments · Calendar",
+          "ago": "now",
+          "at": 0.5
+        }
+      ],
+      "concept": true,
+      "sfx": [
+        {
+          "t": 0.5,
+          "k": "error"
+        }
+      ]
+    },
+    {
+      "type": "chips",
+      "dur": 4.6,
+      "tr": "whip",
+      "title": "Agents now log in, | book and *pay.*",
+      "items": [
+        "Log in",
+        "Book",
+        "Pay by UPI",
+        "Buy"
+      ],
+      "icons": [
+        "lock",
+        "cal",
+        "rupee",
+        "cart"
+      ],
+      "at": 0.5,
+      "gap": 0.45,
+      "vo": "AI agents are starting to do real work: logging in, booking, even paying.",
+      "voAt": 0.6,
+      "size": 62
+    },
+    {
+      "type": "captions",
+      "dur": 5.0,
+      "tr": "zoom",
+      "bg": "black",
+      "speaker": "Founder",
+      "lines": [
+        {
+          "text": "Would you give an intern your bank *login?*",
+          "at": 0.25
+        },
+        {
+          "text": "So why give it to an *agent?*",
+          "at": 2.8
+        }
+      ],
+      "size": 100,
+      "sfx": [
+        {
+          "t": 0.05,
+          "k": "scratch"
+        }
+      ],
+      "maxChars": 60
+    },
+    {
+      "type": "checklist",
+      "dur": 6.6,
+      "tr": "push",
+      "title": "Treat it like *staff.*",
+      "cardTitle": "Agent access rules",
+      "items": [
+        "Its own login",
+        "Least access",
+        "Log everything",
+        "Human *approval* for risky actions"
+      ],
+      "size": 54,
+      "at": 0.6,
+      "gap": 1.1,
+      "vo": "Own login. Only the access it needs. Log everything. A human approves anything risky.",
+      "voAt": 0.7
+    },
+    {
+      "type": "chat",
+      "dur": 5.6,
+      "tr": "whip",
+      "title": "Read: yes. | Pay: ask me *first.*",
+      "titleSize": 88,
+      "header": {
+        "name": "Accounts agent",
+        "status": "AI agent · limited access"
+      },
+      "messages": [
+        {
+          "sys": "Today · 10:12 AM"
+        },
+        {
+          "from": "ai",
+          "text": "Read today's invoices and filed them. ✓"
+        },
+        {
+          "from": "ai",
+          "text": "A vendor payment is due today. Pay it now?"
+        },
+        {
+          "from": "me",
+          "text": "Approve"
+        },
+        {
+          "card": {
+            "title": "Approved by you",
+            "text": "Payment sent\nLogged in the audit trail",
+            "icon": "check"
+          }
+        }
+      ],
+      "aiLabel": "AI agent",
+      "concept": true,
+      "demo": "Demo data"
+    },
+    {
+      "type": "carousel",
+      "dur": 4.2,
+      "tr": "circle",
+      "title": "Full checklist in | today's *carousel.*",
+      "slides": [
+        {
+          "headline": "Your AI agent needs a *job* description",
+          "body": "Before it touches your business, decide three things: what it can see, what it can do and what it can spend."
+        },
+        {
+          "headline": "Give it its own *identity*"
+        },
+        {
+          "headline": "Least access, *always*"
+        }
+      ],
+      "total": 7,
+      "saveAt": 1.6,
+      "vo": "Save it before you connect your next AI tool.",
+      "voAt": 0.8
+    }
+  ],
+  "end": {
+    "tag": "Treat agents like *staff.*",
+    "cta": "Save this",
+    "icon": "bookmark",
+    "dur": 4.4
+  }
+}

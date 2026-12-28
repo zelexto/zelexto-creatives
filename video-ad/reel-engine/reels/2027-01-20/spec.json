@@ -1,0 +1,195 @@
+{
+  "date": "2027-01-20",
+  "pillar": "AI",
+  "title": "Stop chasing payments on WhatsApp",
+  "scenes": [
+    {
+      "type": "hook",
+      "dur": 2.7,
+      "label": "Typing… deleting… typing again",
+      "labelDot": true,
+      "text": "Still chasing payments | *manually?*",
+      "size": 140,
+      "stagger": 0.05,
+      "punch": true,
+      "sub": "\"Hi sir, gentle reminder…\"",
+      "sfx": [
+        {
+          "t": 0.9,
+          "k": "keys",
+          "d": 0.8
+        }
+      ]
+    },
+    {
+      "type": "browser",
+      "dur": 5.4,
+      "tr": "push",
+      "title": "Step 1: one *sheet.*",
+      "url": "sheets · payments-due",
+      "site": {
+        "blocks": [
+          {
+            "type": "nav",
+            "brand": "Payments *due*",
+            "links": [
+              "Sheet"
+            ]
+          },
+          {
+            "type": "sec",
+            "text": "Client · Amount · Due date · Phone · Status"
+          },
+          {
+            "type": "price",
+            "items": [
+              [
+                "Anu Traders · ₹12,000",
+                "Due 20 Jan"
+              ],
+              [
+                "Hotel Sea View · ₹8,500",
+                "Due 22 Jan"
+              ],
+              [
+                "Rahul K · ₹3,200",
+                "Due 25 Jan"
+              ],
+              [
+                "Mehta Stores · ₹15,000",
+                "Due 28 Jan"
+              ]
+            ]
+          },
+          {
+            "type": "facts",
+            "items": [
+              [
+                "sheet",
+                "Status",
+                "Unpaid · reminders on"
+              ]
+            ]
+          }
+        ]
+      },
+      "height": 660,
+      "cursor": [
+        {
+          "x": 700,
+          "y": 560,
+          "at": 1.4
+        },
+        {
+          "x": 560,
+          "y": 300,
+          "at": 2.8,
+          "click": true
+        }
+      ],
+      "vo": "It starts with one simple sheet: who owes what, and when.",
+      "voAt": 0.5,
+      "concept": true,
+      "demo": "Demo data"
+    },
+    {
+      "type": "chat",
+      "dur": 6.0,
+      "tr": "whip",
+      "title": "Step 2: a polite reminder | with a *UPI* link.",
+      "titleSize": 84,
+      "header": {
+        "name": "Your Business",
+        "status": "Business account"
+      },
+      "aiLabel": false,
+      "messages": [
+        {
+          "sys": "20 January · 10:00 AM"
+        },
+        {
+          "from": "them",
+          "text": "Hi Anu, a gentle reminder: ₹12,000 for invoice #104 is due today. Pay in one tap below. Thank you!",
+          "time": "10:00 AM"
+        },
+        {
+          "card": {
+            "title": "Pay via UPI",
+            "text": "₹12,000 · Invoice #104",
+            "foot": "One-tap link",
+            "icon": "rupee"
+          }
+        }
+      ],
+      "vo": "On the due date, a polite WhatsApp reminder goes out with a one-tap UPI link.",
+      "voAt": 0.6,
+      "concept": true,
+      "demo": "Demo data"
+    },
+    {
+      "type": "flow",
+      "dur": 5.4,
+      "tr": "zoom",
+      "title": "Step 3: paid, so reminders *stop.*",
+      "titleSize": 88,
+      "nodes": [
+        {
+          "icon": "rupee",
+          "label": "Payment confirmed",
+          "sub": "UPI · ₹12,000"
+        },
+        {
+          "icon": "sheet",
+          "label": "Sheet row: Paid",
+          "sub": "Updated automatically"
+        },
+        {
+          "icon": "x",
+          "label": "Next reminder cancelled",
+          "sub": "No awkward follow-up"
+        }
+      ],
+      "vo": "When the payment is confirmed, the sheet updates and the reminders stop.",
+      "voAt": 0.5,
+      "concept": true,
+      "demo": "Demo data",
+      "sfx": [
+        {
+          "t": 1.5,
+          "k": "chime"
+        }
+      ]
+    },
+    {
+      "type": "notifs",
+      "dur": 5.0,
+      "tr": "push",
+      "bg": "black",
+      "title": "Step 4: you only handle | the *exceptions.*",
+      "titleSize": 84,
+      "time": "6:30",
+      "date": "Wednesday, 20 January",
+      "wallpaper": "violet",
+      "items": [
+        {
+          "app": "Payments sheet",
+          "icon": "bell",
+          "title": "Daily summary",
+          "body": "2 still unpaid: call personally",
+          "ago": "now",
+          "at": 0.8
+        }
+      ],
+      "vo": "You only call the few who still haven't paid.",
+      "voAt": 1.4,
+      "concept": true,
+      "demo": "Demo data"
+    }
+  ],
+  "end": {
+    "tag": "Let reminders send | *themselves.*",
+    "cta": "DM \"AI\"",
+    "icon": "dm",
+    "dur": 4.4
+  }
+}

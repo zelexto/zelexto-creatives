@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Zelexto — 2:13 AM (AI agent reel)</title>
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../lib/core.css">
+<style>
+  /* ---------- S1 night ---------- */
+  #s1{background:#05070f}
+  .photo-bg{position:absolute;inset:-40px;background-size:cover;background-position:center}
+  #nightPh{background-image:url(assets/night.jpg);opacity:.17;filter:blur(3px) saturate(.6)}
+  .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,7,15,.55),rgba(5,7,15,.2) 40%,rgba(5,7,15,.85))}
+  .clock{position:absolute;left:0;right:0;top:170px;text-align:center;font-family:var(--sans);font-weight:300;font-size:290px;letter-spacing:-.05em;line-height:1;white-space:nowrap}
+  .clock .am{font-family:var(--mono);font-size:44px;letter-spacing:.2em;font-weight:400;vertical-align:top;margin-left:18px;position:relative;top:40px;opacity:.7}
+  .digit{display:inline-block;position:relative;overflow:hidden;height:300px;vertical-align:top;width:.62em}
+  .digit span{position:absolute;left:0;right:0;top:0}
+  #cap1{top:530px;color:rgba(245,244,240,.82)}
+  .big{position:absolute;left:40px;right:40px;text-align:center;font-family:var(--serif);font-size:150px;letter-spacing:-.025em;line-height:1}
+  .big .it{color:var(--violet-soft)}
+
+  /* lock screens */
+  .lock{position:absolute;inset:0;padding:120px 16px 0}
+  .lock .date{text-align:center;font-size:24px;font-weight:500;opacity:.8}
+  .lock .ltime{text-align:center;font-size:118px;font-weight:600;letter-spacing:-.04em;line-height:1.05;margin-bottom:22px}
+  .ntf{position:absolute;left:16px;right:16px;border-radius:30px;padding:20px 22px;display:flex;gap:16px;align-items:flex-start;
+       backdrop-filter:blur(18px);box-shadow:0 16px 40px rgba(0,0,0,.35)}
+  .night .ntf{background:rgba(40,44,66,.72);color:#F5F4F0;border:1px solid rgba(255,255,255,.08)}
+  .day .ntf{background:rgba(255,255,255,.82);color:var(--ink);box-shadow:0 16px 40px rgba(60,40,10,.15)}
+  .ntf .ico{flex:none;width:56px;height:56px;border-radius:15px;background:var(--violet);display:grid;place-items:center}
+  .ntf .ico svg{width:32px;height:32px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .ntf .tx{flex:1;min-width:0}
+  .ntf .hd{display:flex;justify-content:space-between;font-size:19px;font-weight:600;opacity:.75;margin-bottom:4px}
+  .ntf .hd b{font-weight:400;opacity:.8}
+  .ntf .bd{font-size:23px;line-height:1.25;font-weight:500}
+  #unread{position:absolute;left:0;right:0;text-align:center;font-family:var(--mono);font-size:18px;letter-spacing:.2em;text-transform:uppercase;opacity:.6}
+
+  /* ---------- S2 violet ---------- */
+  #s2 .lbl{top:560px}
+  #awake{top:640px;font-size:150px}
+
+  /* ---------- S3 chat ---------- */
+  #s3{background:radial-gradient(125% 95% at 50% -6%,#4636b0,#241d63 34%,#0e1230 70%,#0B1020)}
+  #live{position:absolute;left:0;right:0;top:150px;text-align:center;font-family:var(--mono);font-size:24px;letter-spacing:.24em;text-transform:uppercase;color:rgba(245,244,240,.8)}
+  #live i{display:inline-block;width:14px;height:14px;border-radius:50%;background:var(--lime);box-shadow:0 0 12px var(--lime);margin-right:14px;vertical-align:middle}
+  #flowLine{position:absolute;left:0;top:0;width:1080px;height:600px;overflow:visible}
+  .fnode{position:absolute;top:225px;width:172px;height:142px;margin-left:-86px;border-radius:26px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;
+         font-size:22px;font-weight:500;letter-spacing:-.01em;border:2px solid rgba(255,255,255,.14);background:rgba(255,255,255,.05);color:rgba(245,244,240,.55)}
+  .fnode svg{width:44px;height:44px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .fnode .ck{position:absolute;top:-12px;right:-12px;width:34px;height:34px;border-radius:50%;background:var(--canvas);display:grid;place-items:center;opacity:0}
+  .fnode .ck svg{width:20px;height:20px;stroke:var(--violet);stroke-width:3.2}
+  #chatPhone{left:340px;top:500px;transform-origin:50% 0}
+  .chat{position:absolute;inset:0;background:#0d1122;color:var(--canvas)}
+  .chat .hdr{position:absolute;left:0;right:0;top:0;height:158px;padding:72px 22px 0;display:flex;align-items:center;gap:14px;background:rgba(255,255,255,.04);border-bottom:1px solid rgba(255,255,255,.07)}
+  .chat .av{width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,#8B7BF0,#4A3DC9);display:grid;place-items:center;font-family:var(--serif);font-style:italic;font-size:30px}
+  .chat .nm{font-size:22px;font-weight:600}
+  .chat .st{font-size:17px;opacity:.7;margin-top:2px}
+  .chat .st i{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--lime);box-shadow:0 0 8px var(--lime);margin-right:7px;vertical-align:middle}
+  .chat .body{position:absolute;left:0;right:0;top:158px;bottom:96px;overflow:hidden}
+  .chat .inp{position:absolute;left:16px;right:16px;bottom:22px;height:58px;border-radius:29px;background:rgba(255,255,255,.07);font-size:20px;opacity:.6;display:flex;align-items:center;padding-left:24px}
+  .msg{position:absolute;left:16px;right:16px;top:0;display:flex}
+  .msg.u{justify-content:flex-end}
+  .bub{max-width:286px;padding:16px 20px;border-radius:26px;font-size:21px;line-height:1.3;font-weight:450}
+  .u .bub{background:var(--canvas);color:var(--ink);border-bottom-right-radius:8px;transform-origin:100% 100%}
+  .a .bub{background:var(--violet);color:#fff;border-bottom-left-radius:8px;transform-origin:0 100%}
+  .typing{display:flex;gap:8px;padding:20px 22px}
+  .typing span{width:11px;height:11px;border-radius:50%;background:#fff;opacity:.8}
+  .slots{display:flex;flex-wrap:wrap;gap:10px;padding-left:4px}
+  .slot{padding:12px 18px;border-radius:20px;border:2px solid var(--violet-soft);color:var(--canvas);font-size:19px;font-weight:500;position:relative}
+  .slot .rip{position:absolute;left:50%;top:50%;width:80px;height:80px;margin:-40px 0 0 -40px;border-radius:50%;background:rgba(255,255,255,.5);opacity:0}
+  .card{width:300px;border-radius:24px;background:var(--canvas);color:var(--ink);padding:20px 22px;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+  .card .ok{display:flex;align-items:center;gap:12px;font-size:24px;font-weight:700}
+  .card .ok b{width:38px;height:38px;border-radius:50%;background:var(--violet);display:grid;place-items:center}
+  .card .ok svg{width:22px;height:22px;stroke:#fff;fill:none;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round}
+  .card p{font-size:19px;margin-top:10px;opacity:.85}
+  .card small{display:block;margin-top:10px;font-family:var(--mono);font-size:14px;letter-spacing:.16em;text-transform:uppercase;color:var(--graphite)}
+  #verbs{position:absolute;left:0;right:0;top:398px;text-align:center;font-family:var(--serif);font-size:72px;letter-spacing:-.02em}
+  #verbs .it{color:var(--violet-soft)}
+
+  /* ---------- S4 morning ---------- */
+  #s4{background:var(--canvas);color:var(--ink)}
+  #mornPh{background-image:url(assets/morning.jpg);opacity:.22;filter:blur(2px) saturate(.9);-webkit-mask-image:linear-gradient(180deg,#000 0,#000 30%,transparent 70%)}
+  #s4 .clock{color:var(--ink);top:150px}
+  #wake{top:480px;font-size:112px}
+  #wake .it{color:var(--violet)}
+  #dayPhone{left:340px;top:760px;transform-origin:50% 0;background:#1a1a1f}
+  .phone .scr.dayscr{background:linear-gradient(170deg,#f7e7d3 0%,#eadcf5 55%,#c9c0f3 100%);color:var(--ink)}
+
+  /* ---------- S5 capabilities ---------- */
+  #capLbl{position:absolute;left:0;right:0;top:330px;text-align:center;font-family:var(--mono);font-size:26px;letter-spacing:.22em;text-transform:uppercase;color:rgba(245,244,240,.78)}
+  #capT{position:absolute;left:0;right:0;top:390px;text-align:center;font-family:var(--serif);font-size:132px;line-height:.98;letter-spacing:-.025em}
+  .cchip{position:absolute;left:50%;top:0;display:flex;align-items:center;gap:22px;padding:30px 50px;border-radius:28px;background:rgba(255,255,255,.14);border:2px solid rgba(255,255,255,.3);
+         font-size:50px;font-weight:500;letter-spacing:-.015em;white-space:nowrap;box-shadow:0 30px 60px rgba(20,10,80,.35)}
+  .cchip svg{width:50px;height:50px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+</style>
+</head>
+<body>
+<div id="stage">
+
+  <!-- S1 · 2:13 AM -->
+  <section class="scene" id="s1">
+    <div class="photo-bg" id="nightPh"></div><div class="shade"></div>
+    <div class="dots" style="opacity:.35"></div>
+    <div class="glow" id="g1" style="width:800px;height:800px;background:rgba(108,92,231,.25)"></div>
+    <div class="clock" id="clk1">2:1<span class="digit"><span id="d3">3</span><span id="d4">4</span></span><span class="am">AM</span></div>
+    <div class="caption" id="cap1"></div>
+    <div class="phone" id="nightPhone" style="left:340px;top:770px">
+      <div class="scr night" style="background:linear-gradient(170deg,#1b1840,#0c0e1d 60%)"><div class="isl"></div>
+        <div class="lock" style="color:#F5F4F0">
+          <div class="date">Wednesday, 23 December</div>
+          <div class="ltime" id="lt1">2:13</div>
+          <div id="nstack"></div>
+          <div id="unread" style="top:640px">3 unread enquiries</div>
+        </div>
+      </div>
+    </div>
+    <div class="big" id="b1" style="top:800px"></div>
+    <div class="big" id="b2" style="top:760px;font-size:128px"></div>
+  </section>
+
+  <!-- S2 · Unless your AI agent is awake -->
+  <section class="scene violetbg" id="s2">
+    <svg class="rings" id="rg2"></svg>
+    <div class="center mono lbl" id="lbl2" style="font-size:26px;color:rgba(245,244,240,.78)">/ Zelexto · AI agents</div>
+    <div class="center serif" id="awake"></div>
+  </section>
+
+  <!-- S3 · chat + flow -->
+  <section class="scene" id="s3">
+    <div class="dots" style="opacity:.5"></div>
+    <div id="live"><i></i>AI agent · live</div>
+    <svg id="flowLine" viewBox="0 0 1080 600"><path id="fl" d="M120 296 L960 296" stroke="rgba(255,255,255,.18)" stroke-width="3" stroke-dasharray="10 10" fill="none"/>
+      <path id="flOn" d="M120 296 L960 296" stroke="#8B7BF0" stroke-width="4" fill="none"/>
+      <circle id="fpulse" r="12" cx="120" cy="296" fill="#D4FF4F" style="filter:drop-shadow(0 0 12px #D4FF4F)"/></svg>
+    <div id="fnodes"></div>
+    <div class="phone" id="chatPhone">
+      <div class="scr"><div class="isl"></div>
+        <div class="chat">
+          <div class="hdr"><div class="av">z</div><div><div class="nm">Your Business</div><div class="st"><i></i>AI assistant · online</div></div></div>
+          <div class="body" id="cbody"></div>
+          <div class="inp">Message…</div>
+        </div>
+      </div>
+    </div>
+    <div id="verbs"><span class="w">Answers.</span> <span class="w">Qualifies.</span> <span class="w it">Books.</span></div>
+  </section>
+
+  <!-- S4 · 8:00 AM -->
+  <section class="scene" id="s4">
+    <div class="photo-bg" id="mornPh"></div>
+    <div class="glow" id="g4" style="width:900px;height:700px;background:rgba(255,190,120,.35)"></div>
+    <div class="dots" style="opacity:.6"></div>
+    <div class="clock" id="clk2">8:00<span class="am">AM</span></div>
+    <div class="big" id="wake"></div>
+    <div class="phone" id="dayPhone">
+      <div class="scr dayscr"><div class="isl"></div>
+        <div class="lock day">
+          <div class="date">Thursday, 24 December</div>
+          <div class="ltime">8:00</div>
+          <div id="dstack"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S5 · capabilities -->
+  <section class="scene violetbg" id="s5">
+    <svg class="rings" id="rg5"></svg>
+    <div id="capLbl">/ What we automate</div>
+    <div id="capT"></div>
+    <div id="cchips"></div>
+  </section>
+
+  <!-- S6 · end card -->
+  <section class="scene" id="s6"></section>
+</div>
+
+<script src="../../lib/core.js"></script>
+<script>
+const {$,clamp,lerp,E,P,tf,words,animWords,wordIn,wordOut,rings,drawRings,circleT,wipeT,endCard,boot}=Z;
+const ICO={
+  chat:'<path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/>',
+  bot:'<rect x="4" y="8" width="16" height="11" rx="3"/><path d="M12 4v4M9 13h.01M15 13h.01M9 16.5h6"/>',
+  crm:'<circle cx="9" cy="8" r="3.2"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><path d="M16 7h5M16 11h5M17.5 15H21"/>',
+  cal:'<rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M3 10h18M8 3v4M16 3v4M8 14h3"/>',
+  bell:'<path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 21h4"/>',
+  check:'<path d="M5 12.5l4.5 4.5L19 7.5"/>',
+  link:'<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>',
+  filter:'<path d="M4 5h16l-6 7.5V19l-4-2v-4.5z"/>'
+};
+const svg=k=>`<svg viewBox="0 0 24 24">${ICO[k]}</svg>`;
+
+/* ================= S1 ================= */
+const cap1=words($('#cap1'),"Your customers don't | keep office hours.");
+const b1=words($('#b1'),"You're *asleep.*");
+const b2=words($('#b2'),"Most replies | wait till *morning.*");
+const N1=[["Chat · New enquiry","Do you deliver to Kakkanad?",1.45],["Chat · New enquiry","What's the price for an office order?",3.15],["Chat · New enquiry","Are you open this Sunday?",3.6]];
+const nEls=N1.map(([h,b])=>{const d=document.createElement('div');d.className='ntf';
+  d.innerHTML=`<div class="ico">${svg('chat')}</div><div class="tx"><div class="hd"><span>${h}</span><b>now</b></div><div class="bd">${b}</div></div>`;$('#nstack').appendChild(d);return d});
+function stackNotifs(els,times,t,base){ // newest on top, older pushed down
+  let y=base;const order=els.map((e,i)=>i).reverse();
+  order.forEach(i=>{const k=P(t,times[i],times[i]+.55,E.expo),kk=P(t,times[i],times[i]+.3);
+    const h=(els[i]._h||(els[i]._h=els[i].offsetHeight))+14;
+    tf(els[i],{y:y+(1-k)*-60,s:lerp(.86,1,k),o:kk,blur:(1-kk)*8});els[i].style.top='0px';
+    y+=h*k;});
+  return y;
+}
+function S1(t){
+  tf($('#nightPh'),{s:1.05+t*.01});
+  const g=$('#g1');g.style.left=(140+Math.sin(t*.5)*80)+'px';g.style.top=(1100+Math.cos(t*.4)*90)+'px';
+  // clock: fade in, minute flip at 3.9
+  {const k=P(t,.05,.9);const dim=P(t,4.3,4.9,E.inOut);tf($('#clk1'),{o:k*lerp(.95,.22,dim),blur:(1-k)*16+dim*4,y:(1-k)*30,s:1-dim*.05})}
+  {const f=P(t,3.85,4.2,E.inOut);tf($('#d3'),{y:-f*300,o:1-f});tf($('#d4'),{y:(1-f)*300,o:f});$('#lt1').textContent=t<4.02?'2:13':'2:14'}
+  animWords(cap1,t,.45,4.15,.07,24);
+  // phone rises then recedes
+  {const r=P(t,.55,1.4,E.expo),d=P(t,4.3,4.95,E.inOut);
+   tf($('#nightPhone'),{y:lerp(1300,0,r)+d*60,s:lerp(1,.88,d),o:lerp(1,.28,d),blur:d*7})}
+  const y=stackNotifs(nEls,N1.map(n=>n[2]),t,300);
+  {const k=P(t,3.9,4.3);$('#unread').style.top=(y+10)+'px';tf($('#unread'),{o:k*.7})}
+  animWords(b1,t,4.6,5.45,.13,50);
+  animWords(b2,t,5.75,1e9,.1,50);
+}
+/* ================= S2 ================= */
+const R2=rings($('#rg2'));
+const aw=words($('#awake'),'Unless your | AI agent is | *awake.*');
+function S2(t){drawRings(R2,t);
+  {const q=wordIn(t,7.4,.5,20);tf($('#lbl2'),q)}
+  animWords(aw,t,7.5,9.25,.11,60);
+  {const z=P(t,7.3,9.8,E.lin);tf($('#awake'),{s:1+z*.05})}
+}
+/* ================= S3 ================= */
+const FN=[['chat','Chat',10.2],['bot','AI agent',11.15],['crm','CRM',12.65],['cal','Calendar',14.35],['bell','Reminder',14.95]];
+const FX=[120,330,540,750,960];
+const fEls=FN.map(([ic,lab],i)=>{const d=document.createElement('div');d.className='fnode';d.style.left=FX[i]+'px';
+  d.innerHTML=`${svg(ic)}<span>${lab}</span><span class="ck">${svg('check')}</span>`;$('#fnodes').appendChild(d);return d});
+// chat items: [type, html, tIn, tOut]
+const CI=[
+ ['u','Hi! Do you deliver to Kakkanad?',10.2],
+ ['t','',10.55,11.1],
+ ['a','Yes, we deliver to Kakkanad every day. Is this for an event or a regular order?',11.15],
+ ['u','An office event, around 40 people',12.3],
+ ['t','',12.65,13.1],
+ ['a',"Great! Let's set up a quick call with our team. Pick a time:",13.15],
+ ['s','',13.5],
+ ['c','',14.7],
+];
+const cItems=CI.map(([k,txt,ti,to])=>{const m=document.createElement('div');m.className='msg '+(k==='u'?'u':'a');
+  if(k==='u'||k==='a')m.innerHTML=`<div class="bub">${txt}</div>`;
+  if(k==='t')m.innerHTML=`<div class="bub typing"><span></span><span></span><span></span></div>`;
+  if(k==='s')m.innerHTML=`<div class="slots"><div class="slot">Today 6 PM</div><div class="slot" id="pick">Tomorrow 11 AM<span class="rip"></span></div><div class="slot">Fri 3 PM</div></div>`;
+  if(k==='c')m.innerHTML=`<div class="card"><div class="ok"><b>${svg('check')}</b>Call booked</div><p>Tomorrow · 11:00 AM<br>with the sales team</p><small>Reminder set · Lead saved</small></div>`;
+  $('#cbody').appendChild(m);return {el:m,k,ti,to}});
+const verbs=[...document.querySelectorAll('#verbs .w')];const verbT=[11.2,12.7,14.4];
+function S3(t){
+  const lt=t-9.8;
+  // phone in
+  {const r=P(t,9.55,10.25,E.expo);tf($('#chatPhone'),{y:lerp(500,0,r),s:1.27,o:clamp(r*2),blur:(1-r)*10})}
+  {const q=P(t,9.7,10.2);tf($('#live'),{o:q,y:(1-q)*16});$('#live i').style.opacity=.55+.45*Math.abs(Math.sin(t*3))}
+  // flow nodes
+  fEls.forEach((f,i)=>{const app=P(t,9.75+i*.07,10.3+i*.07,E.back),on=P(t,FN[i][2],FN[i][2]+.35);
+    tf(f,{s:lerp(.6,1,app)*(1+.08*Math.sin(Math.PI*clamp((t-FN[i][2])/.35))),o:clamp(app*2),y:Math.sin(t*1.3+i)*4});
+    f.style.background=`rgba(108,92,231,${(.05+.95*on).toFixed(3)})`;f.style.borderColor=on>.5?'#8B7BF0':'rgba(255,255,255,.14)';
+    f.style.color=on>.5?'#fff':'rgba(245,244,240,.55)';f.style.boxShadow=on>.5?`0 0 ${40*on}px rgba(139,123,240,.7)`:'none';
+    f.querySelector('.ck').style.opacity=P(t,FN[i][2]+.25,FN[i][2]+.5);});
+  // lit line + travelling pulse
+  let lit=0;FN.forEach((n,i)=>{if(i>0)lit=lerp(lit,i,P(t,n[2]-.45,n[2],E.inOut))});
+  const x=FX[0]+lit*210;$('#flOn').setAttribute('d',`M120 296 L${x} 296`);
+  const moving=FN.some((n,i)=>i>0&&t>n[2]-.45&&t<n[2]);const pc=$('#fpulse');pc.setAttribute('cx',x);
+  pc.style.opacity=t<10.2?0:(moving?1:.55+.45*Math.abs(Math.sin(t*4)));
+  // chat stack
+  const bodyH=$('#cbody').offsetHeight;let y=18;
+  cItems.forEach(it=>{const h=(it.h||(it.h=it.el.offsetHeight))+14;
+    const a=P(t,it.ti,it.ti+.4,E.out),b=it.to?P(t,it.to,it.to+.2,E.in):0,k=a*(1-b);
+    it.y=y;y+=h*k;it.k2=k;it.a=a;it.b=b;});
+  const scroll=Math.max(0,y-bodyH+10);
+  cItems.forEach(it=>{const bub=it.el.firstElementChild;it.el.style.top=(it.y-scroll)+'px';
+    const a=P(t,it.ti,it.ti+.45,E.back);
+    tf(bub,{s:lerp(.7,1,a)*(1-it.b*.3),o:clamp(it.a*2)*(1-it.b),blur:(1-clamp(it.a*1.6))*6});
+    if(it.k==='t')[...bub.children].forEach((d,j)=>d.style.transform=`translateY(${-Math.max(0,Math.sin(t*9-j*.8))*7}px)`);});
+  // slot tap
+  {const pk=$('#pick'),tap=P(t,14.15,14.35);pk.style.background=tap>.5?'#8B7BF0':'transparent';pk.style.borderColor=tap>.5?'#8B7BF0':'';
+   const rp=pk.querySelector('.rip'),r=P(t,14.15,14.6);rp.style.opacity=t>14.15&&t<14.6?(1-r)*.8:0;rp.style.transform=`scale(${.3+r*2})`;
+   tf(pk,{s:1-.08*Math.sin(Math.PI*clamp((t-14.15)/.25))})}
+  verbs.forEach((w,i)=>tf(w,wordIn(t,verbT[i],.55,40)));
+}
+/* ================= S4 ================= */
+const wk=words($('#wake'),'Wake up to | booked *calls.*');
+const N2=[['chat','Chat','Follow-up sent to the customer',17.45],['crm','CRM','New lead added to CRM',17.85],['cal','Calendar','Call booked · 11:00 AM',18.25]];
+const dEls=N2.map(([ic,h,b])=>{const d=document.createElement('div');d.className='ntf';
+  d.innerHTML=`<div class="ico">${svg(ic)}</div><div class="tx"><div class="hd"><span>${h}</span><b>6h ago</b></div><div class="bd">${b}</div></div>`;$('#dstack').appendChild(d);return d});
+function S4(t){
+  tf($('#mornPh'),{s:1.04+(t-16.8)*.012});
+  const g=$('#g4');g.style.left=(250+Math.sin(t*.5)*80)+'px';g.style.top=(-150+Math.cos(t*.4)*60)+'px';
+  {const k=P(t,16.85,17.5);tf($('#clk2'),{o:k*.95,blur:(1-k)*14,y:(1-k)*30})}
+  animWords(wk,t,17.1,1e9,.1,46);
+  {const r=P(t,16.95,17.75,E.expo);tf($('#dayPhone'),{y:lerp(1100,0,r)+Math.sin(t*1.2)*5,s:.95})}
+  stackNotifs(dEls,N2.map(n=>n[3]),t,300);
+}
+/* ================= S5 ================= */
+const R5=rings($('#rg5'));
+const capT=words($('#capT'),'Built around | *your* business.');
+const CC=[['bot','AI chat agents'],['filter','Lead qualification'],['cal','Booking & CRM automation'],['link','Custom integrations']];
+const cEls=CC.map(([ic,tx],i)=>{const d=document.createElement('div');d.className='cchip';d.innerHTML=`${svg(ic)}${tx}`;$('#cchips').appendChild(d);d._r=[-1.5,1.5,-1,1.2][i];return d});
+const ccT=[21.55,21.85,22.15,22.45];
+function S5(t){drawRings(R5,t);
+  {const q=wordIn(t,20.8,.5,20);tf($('#capLbl'),q)}
+  animWords(capT,t,20.9,1e9,.1,50);
+  cEls.forEach((c,i)=>{const k=P(t,ccT[i],ccT[i]+.6,E.back),kk=P(t,ccT[i],ccT[i]+.35);
+    c.style.top=(800+i*170)+'px';tf(c,{x:-c.offsetWidth/2,y:(1-kk)*70+Math.sin(t*1.3+i)*5,s:lerp(.55,1,k),r:c._r*k,o:kk,blur:(1-kk)*10})});
+}
+/* ================= S6 ================= */
+const EC=endCard($('#s6'),{tag:'Put your business | on *autopilot.*',cta:'Book a free AI consultation',cats:'AI · Web · Apps · Automation'});
+
+boot({END:28.5,scenes:[
+  {id:'s1',a:0,b:7.33,fn:S1},
+  {id:'s2',a:7.3,b:9.85,fn:S2},
+  {id:'s3',a:9.82,b:16.92,fn:S3},
+  {id:'s4',a:16.88,b:20.78,fn:S4},
+  {id:'s5',a:20.75,b:24.3,fn:S5},
+  {id:'s6',a:24.27,b:28.5,fn:t=>EC(t,24.27)},
+],after:t=>{
+  wipeT(t,6.7,7.35,'linear-gradient(160deg,#7A6BF0 0%,#5F4EDC 45%,#3f3396 100%)');
+  circleT(t,9.3,9.85,'#120f35');
+  circleT(t,16.35,16.92,'#F5F4F0');
+  wipeT(t,20.15,20.78,'linear-gradient(160deg,#7A6BF0 0%,#5F4EDC 45%,#3f3396 100%)');
+  circleT(t,23.75,24.3,'#0B1020');
+}});
+</script>
+</body>
+</html>

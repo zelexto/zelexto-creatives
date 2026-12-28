@@ -1,0 +1,165 @@
+{
+  "date": "2027-01-05",
+  "pillar": "PULSE",
+  "title": "AI is leaving the cloud",
+  "scenes": [
+    {
+      "type": "hook",
+      "dur": 2.5,
+      "text": "AI is leaving | the *cloud.*",
+      "size": 160,
+      "zoom": 0.14,
+      "sfx": [
+        {
+          "t": 1.6,
+          "k": "click"
+        }
+      ]
+    },
+    {
+      "type": "statement",
+      "dur": 4.6,
+      "tr": "zoom",
+      "bg": "black",
+      "label": "CES week",
+      "labelDot": true,
+      "kicker": "This week's launches",
+      "text": "AI that runs on | the *device.*",
+      "size": 150,
+      "underline": true,
+      "underlineAt": 1.0,
+      "vo": "Laptops and phones now pitch AI that runs on the device itself.",
+      "voAt": 1.2
+    },
+    {
+      "type": "chips",
+      "dur": 4.2,
+      "tr": "whip",
+      "title": "Faster. More private. | Some works *offline.*",
+      "items": [
+        "Faster",
+        "More private",
+        "Works offline"
+      ],
+      "icons": [
+        "bolt",
+        "lock",
+        "phoneapp"
+      ],
+      "at": 0.6,
+      "gap": 0.5,
+      "size": 60
+    },
+    {
+      "type": "loading",
+      "dur": 4.2,
+      "tr": "push",
+      "title": "But old software | won't *use* it.",
+      "device": "browser",
+      "url": "billing-v2.local",
+      "text": "Generating monthly report…",
+      "stuck": 62,
+      "stallAt": 1.2,
+      "error": "Not responding",
+      "errorAt": 2.6,
+      "glitchAt": 3.2,
+      "concept": true
+    },
+    {
+      "type": "browser",
+      "dur": 5.0,
+      "tr": "wipe",
+      "title": "Your apps need to be | built for *it.*",
+      "url": "billing.kochitraders.in",
+      "site": {
+        "accent": "#6B4EFF",
+        "blocks": [
+          {
+            "type": "nav",
+            "brand": "Kochi *Traders*",
+            "links": [
+              "Invoices",
+              "Reports"
+            ]
+          },
+          {
+            "type": "hero",
+            "title": "December *billing*",
+            "sub": "112 invoices · ₹4,86,200 billed",
+            "cta": "Summarise this month (AI)",
+            "size": 70
+          },
+          {
+            "type": "price",
+            "items": [
+              [
+                "INV-2041 · Periyar Stores",
+                "₹18,400"
+              ],
+              [
+                "INV-2042 · Hotel Grand",
+                "₹9,250"
+              ],
+              [
+                "INV-2043 · City Bakers",
+                "₹6,780"
+              ]
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Tap once: the month's sales, dues and trends in plain words."
+          }
+        ]
+      },
+      "cursor": [
+        {
+          "x": 760,
+          "y": 700,
+          "at": 0.8
+        },
+        {
+          "x": 210,
+          "y": 305,
+          "at": 2.2,
+          "move": 0.9,
+          "click": true
+        }
+      ],
+      "concept": true,
+      "demo": "Demo data",
+      "height": 760
+    },
+    {
+      "type": "carousel",
+      "dur": 4.4,
+      "tr": "circle",
+      "title": "Full breakdown in | today's *carousel.*",
+      "slides": [
+        {
+          "headline": "On-device AI, *explained*",
+          "body": "CES week brings a wave of \"AI PC\" launches. Here's what matters for your business."
+        },
+        {
+          "headline": "What it *means*"
+        },
+        {
+          "headline": "*Faster*"
+        }
+      ],
+      "total": 8,
+      "saveAt": 1.6,
+      "vo": "Save it.",
+      "voAt": 1.4
+    }
+  ],
+  "end": {
+    "tag": "Is your software | *ready?*",
+    "cta": "Save this",
+    "icon": "bookmark",
+    "dur": 4.4
+  },
+  "audio": {
+    "mood": "dark"
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "date": "2026-12-31",
+  "pillar": "BUILD",
+  "title": "Our stack, in plain words",
+  "scenes": [
+    {
+      "type": "chips",
+      "dur": 3.4,
+      "style": "sticker",
+      "title": "You don't need to | know *React.*",
+      "titleSize": 104,
+      "items": [
+        "SSR",
+        "ORM",
+        "GraphQL",
+        "Hydration",
+        "CI/CD",
+        "Kubernetes",
+        "Webpack"
+      ],
+      "at": 0.15,
+      "gap": 0.14,
+      "dismissAt": 2.0,
+      "vo": "You buy the result. We pick the tools.",
+      "voAt": 1.2
+    },
+    {
+      "type": "browser",
+      "dur": 4.4,
+      "tr": "whip",
+      "label": "Websites",
+      "labelDot": true,
+      "title": "Websites: *Next.js.*",
+      "url": "kochibakes.in",
+      "site": {
+        "accent": "#6B4EFF",
+        "blocks": [
+          {
+            "type": "nav",
+            "brand": "Kochi *Bakes*",
+            "links": [
+              "Menu",
+              "Order",
+              "Visit"
+            ]
+          },
+          {
+            "type": "hero",
+            "title": "Fresh plum cake, | *every* morning.",
+            "sub": "Order online, pick up in Kadavanthra.",
+            "cta": "Order now"
+          },
+          {
+            "type": "img",
+            "h": 300,
+            "src": "photos/coffee.jpg"
+          },
+          {
+            "type": "facts",
+            "items": [
+              [
+                "clock",
+                "Open",
+                "Daily 8–9"
+              ],
+              [
+                "pin",
+                "Where",
+                "Kadavanthra, Kochi"
+              ],
+              [
+                "phone",
+                "Order",
+                "WhatsApp us"
+              ]
+            ]
+          }
+        ]
+      },
+      "scroll": [
+        {
+          "to": 380,
+          "at": 1.6,
+          "dur": 1.4
+        }
+      ],
+      "vo": "Fast, and easy for Google to read.",
+      "voAt": 0.6,
+      "concept": true
+    },
+    {
+      "type": "code",
+      "dur": 4.6,
+      "tr": "push",
+      "label": "Apps",
+      "labelDot": true,
+      "title": "React Native | or *Flutter.*",
+      "file": "app/BookingScreen.tsx",
+      "lines": [
+        "export function BookingScreen() {",
+        "  return (",
+        "    <Screen title=\"Book a table\">",
+        "      <SlotPicker />",
+        "      <PayButton />",
+        "    </Screen>",
+        "  )",
+        "}"
+      ],
+      "cps": 46,
+      "at": 0.4,
+      "result": {
+        "text": "One codebase · iPhone + Android",
+        "icon": "phoneapp",
+        "at": 3.0
+      },
+      "vo": "One codebase, both phones.",
+      "voAt": 0.5
+    },
+    {
+      "type": "flow",
+      "dur": 4.6,
+      "tr": "zoom",
+      "label": "Backend",
+      "labelDot": true,
+      "title": "Node. The engine *room.*",
+      "nodes": [
+        {
+          "icon": "cal",
+          "label": "Bookings",
+          "sub": "Slot checked and held"
+        },
+        {
+          "icon": "card",
+          "label": "Payments",
+          "sub": "UPI or card, confirmed"
+        },
+        {
+          "icon": "whatsapp",
+          "label": "WhatsApp",
+          "sub": "Confirmation sent"
+        }
+      ],
+      "at": 0.5
+    },
+    {
+      "type": "card",
+      "dur": 4.4,
+      "tr": "wipe",
+      "bg": "canvas",
+      "label": "Data · Postgres",
+      "labelDot": true,
+      "title": "Orders",
+      "titleSize": 1,
+      "sub": "Postgres · one safe home for your data",
+      "icon": "db",
+      "rows": [
+        [
+          "#1042 · Plum cake 1 kg",
+          "Paid"
+        ],
+        [
+          "#1043 · Brownie box",
+          "Paid"
+        ],
+        [
+          "#1044 · Custom cake",
+          "Booked"
+        ]
+      ],
+      "badge": {
+        "text": "Stored safely"
+      },
+      "demo": "Demo data",
+      "big": "Your orders, kept *safe.*"
+    },
+    {
+      "type": "chips",
+      "dur": 3.8,
+      "tr": "circle",
+      "bg": "gradient",
+      "label": "AI APIs",
+      "labelDot": true,
+      "title": "The smart *layer.*",
+      "items": [
+        "Instant replies",
+        "Summaries",
+        "Smart search"
+      ],
+      "icons": [
+        "chat",
+        "doc",
+        "search"
+      ],
+      "at": 0.5,
+      "size": 58
+    }
+  ],
+  "end": {
+    "tag": "See what we *build.*",
+    "cta": "Link in bio",
+    "icon": "link",
+    "cats": "Web · Apps · AI · SEO",
+    "dur": 4.4
+  },
+  "audio": {
+    "mood": "bright"
+  }
+}

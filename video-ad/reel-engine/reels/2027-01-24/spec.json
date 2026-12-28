@@ -1,0 +1,212 @@
+{
+  "date": "2027-01-24",
+  "pillar": "OFFER",
+  "title": "What ₹14,999 actually gets you",
+  "scenes": [
+    {
+      "type": "hook",
+      "dur": 2.7,
+      "label": "Founder · Business Website",
+      "labelDot": true,
+      "text": "What \"from ₹14,999\" | actually *gets* you.",
+      "size": 140,
+      "stagger": 0.05,
+      "punch": true,
+      "sub": "Business Website · fixed scope",
+      "vo": "Founder: Here's what it actually includes.",
+      "voAt": 1.2
+    },
+    {
+      "type": "browser",
+      "dur": 5.4,
+      "tr": "push",
+      "title": "Up to 5 pages, | custom *design.*",
+      "url": "yourbusiness.in",
+      "height": 1000,
+      "site": {
+        "blocks": [
+          {
+            "type": "nav",
+            "brand": "Coastal *Interiors*",
+            "links": [
+              "Home",
+              "About",
+              "Services",
+              "Work",
+              "Contact"
+            ]
+          },
+          {
+            "type": "hero",
+            "title": "Rooms made for | how you *live.*",
+            "sub": "Interior design studio in Kochi. Homes, cafés and offices.",
+            "cta": "Book a visit"
+          },
+          {
+            "type": "img",
+            "h": 360,
+            "src": "photos/loft.jpg"
+          },
+          {
+            "type": "sec",
+            "text": "Services"
+          },
+          {
+            "type": "facts",
+            "items": [
+              [
+                "home",
+                "Homes",
+                "Full-home interiors"
+              ],
+              [
+                "star",
+                "Cafés",
+                "Spaces people remember"
+              ],
+              [
+                "gear",
+                "Offices",
+                "Work that works"
+              ]
+            ]
+          },
+          {
+            "type": "form",
+            "fields": [
+              "Name",
+              "Phone"
+            ],
+            "cta": "Send enquiry"
+          }
+        ]
+      },
+      "scroll": [
+        {
+          "to": 700,
+          "at": 1.4,
+          "dur": 2.6
+        }
+      ],
+      "cursor": [
+        {
+          "x": 700,
+          "y": 40,
+          "at": 0.8
+        },
+        {
+          "x": 760,
+          "y": 40,
+          "at": 1.2,
+          "click": true
+        }
+      ],
+      "vo": "Founder: Up to five pages, designed for your business, not a recycled template.",
+      "voAt": 0.4,
+      "concept": true
+    },
+    {
+      "type": "phone",
+      "dur": 4.4,
+      "tr": "whip",
+      "title": "Works on every *screen.*",
+      "img": "work/fieldnotes-mobile.jpg",
+      "scroll": 700,
+      "taps": [
+        {
+          "x": 186,
+          "y": 520,
+          "at": 3.2
+        }
+      ],
+      "vo": "Founder: Fully responsive, so it looks right on every phone.",
+      "voAt": 0.4
+    },
+    {
+      "type": "chips",
+      "dur": 5.4,
+      "tr": "zoom",
+      "title": "All of this is | *included.*",
+      "items": [
+        "Contact form",
+        "WhatsApp button",
+        "Basic on-page SEO",
+        "SSL",
+        "Speed work"
+      ],
+      "icons": [
+        "form",
+        "whatsapp",
+        "search",
+        "lock",
+        "bolt"
+      ],
+      "at": 0.5,
+      "gap": 0.55,
+      "size": 60,
+      "vo": "Founder: Contact form, WhatsApp button, basic on-page SEO, SSL and performance work, all in.",
+      "voAt": 0.4,
+      "sfx": [
+        {
+          "t": 0.5,
+          "k": "tick"
+        },
+        {
+          "t": 1.05,
+          "k": "tick"
+        },
+        {
+          "t": 1.6,
+          "k": "tick"
+        },
+        {
+          "t": 2.15,
+          "k": "tick"
+        },
+        {
+          "t": 2.7,
+          "k": "tick"
+        }
+      ]
+    },
+    {
+      "type": "card",
+      "dur": 5.8,
+      "tr": "wipe",
+      "bg": "canvas",
+      "title": "Business Website",
+      "titleSize": 1,
+      "sub": "Fixed scope · milestone payments",
+      "icon": "globe",
+      "big": "from *₹14,999*",
+      "rows": [
+        [
+          "Pages",
+          "Up to 5"
+        ],
+        [
+          "Revisions",
+          "2 rounds"
+        ],
+        [
+          "Live in",
+          "about 7 working days"
+        ]
+      ],
+      "badge": {
+        "text": "Landing Page from ₹9,999"
+      },
+      "vo": "Founder: Two rounds of revisions, deployed and live in about seven working days.",
+      "voAt": 0.4,
+      "label": "What you get",
+      "labelDot": true,
+      "width": 980
+    }
+  ],
+  "end": {
+    "tag": "Clear scope. | Clear *price.*",
+    "cta": "Book a free consultation",
+    "icon": "arrow",
+    "dur": 4.4
+  }
+}

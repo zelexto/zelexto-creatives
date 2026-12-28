@@ -1,0 +1,178 @@
+{
+  "date": "2027-01-03",
+  "pillar": "OFFER",
+  "title": "From first call to live website",
+  "scenes": [
+    {
+      "type": "hook",
+      "dur": 2.6,
+      "text": "From idea to | live *website.*",
+      "size": 150,
+      "zoom": 0.08,
+      "sub": "Here's how."
+    },
+    {
+      "type": "steps",
+      "dur": 5.6,
+      "tr": "push",
+      "title": "First, we *talk.*",
+      "items": [
+        "Free *consultation*",
+        "Written *scope*"
+      ],
+      "at": 0.5,
+      "gap": 2.2,
+      "size": 72,
+      "vo": [
+        {
+          "text": "Goals, pages, budget. No charge.",
+          "at": 0.7
+        },
+        {
+          "text": "A clear quote. Milestone payments.",
+          "at": 2.9
+        }
+      ]
+    },
+    {
+      "type": "versus",
+      "dur": 5.2,
+      "tr": "whip",
+      "label": "Step 3",
+      "labelDot": true,
+      "title": "Design first, | then *build.*",
+      "left": {
+        "label": "Design",
+        "site": {
+          "style": "clean",
+          "blocks": [
+            {
+              "type": "nav",
+              "brand": "Align *Physio*",
+              "links": [
+                "Book"
+              ]
+            },
+            {
+              "type": "img",
+              "h": 200
+            },
+            {
+              "type": "sec",
+              "text": "Hero headline"
+            },
+            {
+              "type": "img",
+              "h": 160
+            }
+          ]
+        }
+      },
+      "right": {
+        "label": "Build",
+        "site": {
+          "blocks": [
+            {
+              "type": "nav",
+              "brand": "Align *Physio*",
+              "links": [
+                "Book"
+              ]
+            },
+            {
+              "type": "hero",
+              "title": "Move *without* pain.",
+              "sub": "Physiotherapy in Edappally.",
+              "cta": "Book a visit",
+              "size": 64
+            },
+            {
+              "type": "img",
+              "h": 200,
+              "src": "photos/morning.jpg"
+            },
+            {
+              "type": "facts",
+              "items": [
+                [
+                  "clock",
+                  "Hours",
+                  "Mon–Sat 8–8"
+                ],
+                [
+                  "pin",
+                  "Where",
+                  "Edappally"
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "winner": "right",
+      "winAt": 3.0,
+      "concept": true
+    },
+    {
+      "type": "chips",
+      "dur": 4.2,
+      "tr": "push",
+      "label": "Step 4",
+      "labelDot": true,
+      "title": "Two revision rounds, | then *launch.*",
+      "items": [
+        "Revision 1",
+        "Revision 2",
+        "Live"
+      ],
+      "icons": [
+        "check",
+        "check",
+        "globe"
+      ],
+      "at": 0.5,
+      "gap": 0.7,
+      "size": 58
+    },
+    {
+      "type": "card",
+      "dur": 5.4,
+      "tr": "zoom",
+      "bg": "canvas",
+      "title": "Business website",
+      "titleSize": 1,
+      "sub": "Fixed scope · milestone payments",
+      "icon": "globe",
+      "big": "from *₹14,999*",
+      "rows": [
+        [
+          "Consultation",
+          "Free"
+        ],
+        [
+          "Delivery",
+          "about 7 working days"
+        ],
+        [
+          "Revisions",
+          "2 rounds"
+        ]
+      ],
+      "badge": {
+        "text": "January slots"
+      },
+      "vo": "Typically live in about 7 working days.",
+      "voAt": 1.2
+    }
+  ],
+  "end": {
+    "tag": "January slots *open.*",
+    "cta": "Book a free consultation",
+    "icon": "arrow",
+    "foot": "hello@zelexto.com · Kochi",
+    "dur": 4.4
+  },
+  "audio": {
+    "mood": "bright"
+  }
+}

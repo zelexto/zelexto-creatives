@@ -1,0 +1,171 @@
+{
+  "date": "2027-01-13",
+  "pillar": "AI",
+  "title": "Sorry, I didn't understand that",
+  "scenes": [
+    {
+      "type": "chat",
+      "dur": 7.6,
+      "bg": "black",
+      "title": [
+        {
+          "text": "\"Sorry, I didn't | *understand* that.\"",
+          "at": 0
+        },
+        {
+          "text": "Old chatbots follow | a *script.*",
+          "at": 4.2
+        }
+      ],
+      "titleSize": 92,
+      "header": {
+        "name": "Support Bot",
+        "status": "automated replies"
+      },
+      "aiLabel": "Bot",
+      "messages": [
+        {
+          "from": "ai",
+          "text": "Press 1 for timings, 2 for prices.",
+          "typing": false,
+          "at": 0.3
+        },
+        {
+          "from": "them",
+          "text": "do u deliver to aluva?"
+        },
+        {
+          "from": "ai",
+          "text": "Sorry, I didn't understand that.",
+          "typing": false
+        },
+        {
+          "from": "them",
+          "text": "aluva delivery??"
+        },
+        {
+          "from": "ai",
+          "text": "Sorry, I didn't understand that.",
+          "typing": false
+        },
+        {
+          "from": "them",
+          "text": "hello??"
+        },
+        {
+          "from": "ai",
+          "text": "Sorry, I didn't understand that.",
+          "typing": false
+        }
+      ],
+      "concept": true,
+      "sfx": [
+        {
+          "t": 1.9,
+          "k": "error"
+        },
+        {
+          "t": 3.6,
+          "k": "error"
+        },
+        {
+          "t": 5.3,
+          "k": "error"
+        }
+      ]
+    },
+    {
+      "type": "chat",
+      "dur": 6.4,
+      "tr": "whip",
+      "title": "AI agents read your | FAQs and *answer.*",
+      "header": {
+        "name": "Kochi Fresh Mart",
+        "status": "AI assistant · online",
+        "online": true
+      },
+      "messages": [
+        {
+          "from": "them",
+          "text": "do u deliver to aluva?"
+        },
+        {
+          "from": "ai",
+          "text": "Yes, we deliver to Aluva. Order before 4 PM for same-day."
+        },
+        {
+          "tag": "From your FAQ"
+        }
+      ],
+      "at": 0.4,
+      "vo": "It understands the question, not just keywords.",
+      "voAt": 3.4,
+      "concept": true,
+      "demo": "Demo data"
+    },
+    {
+      "type": "versus",
+      "dur": 4.8,
+      "tr": "push",
+      "title": "With clear rules on | what it *can't* do.",
+      "left": {
+        "label": "Can",
+        "items": [
+          "Answer FAQs",
+          "Check order status",
+          "Hand off when unsure"
+        ]
+      },
+      "right": {
+        "label": "Can't",
+        "items": [
+          "  Approve refunds",
+          "  Give medical advice",
+          "  Argue with angry customers"
+        ]
+      },
+      "at": 0.1
+    },
+    {
+      "type": "card",
+      "dur": 4.8,
+      "tr": "zoom",
+      "bg": "canvas",
+      "label": "Unsure or upset? Hands off",
+      "labelDot": true,
+      "title": "Handed to your team",
+      "titleSize": 1,
+      "sub": "Chat summary · 3 lines",
+      "icon": "user",
+      "big": "Over to your *team.*",
+      "rows": [
+        [
+          "Asked",
+          "Delivery to Aluva"
+        ],
+        [
+          "Then",
+          "Wants to change an order"
+        ],
+        [
+          "Needs",
+          "A person to confirm"
+        ]
+      ],
+      "badge": {
+        "text": "Human takes over"
+      },
+      "concept": true,
+      "demo": "Demo data"
+    }
+  ],
+  "end": {
+    "tag": "Scope your *agent.*",
+    "cta": "DM \"AI\"",
+    "icon": "dm",
+    "dur": 4.4
+  },
+  "audio": {
+    "mood": "bright"
+  }
+}

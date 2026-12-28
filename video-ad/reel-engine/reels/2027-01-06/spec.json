@@ -1,0 +1,164 @@
+{
+  "date": "2027-01-06",
+  "pillar": "AI",
+  "title": "The call nobody picked up",
+  "scenes": [
+    {
+      "type": "notifs",
+      "dur": 3.4,
+      "title": "Your phone rang. | Nobody *picked* up.",
+      "titleSize": 96,
+      "time": "4:47",
+      "date": "Wednesday, 6 January",
+      "wallpaper": "violet",
+      "items": [
+        {
+          "app": "Phone",
+          "icon": "phone",
+          "title": "Missed call",
+          "body": "+91 98xxx xxxxx"
+        },
+        {
+          "app": "Phone",
+          "icon": "phone",
+          "title": "Missed call (2)",
+          "body": "+91 98xxx xxxxx"
+        },
+        {
+          "app": "Phone",
+          "icon": "phone",
+          "title": "Missed call (3)",
+          "body": "+91 98xxx xxxxx"
+        }
+      ],
+      "at": 0.4,
+      "gap": 0.7,
+      "footer": "3 missed calls",
+      "demo": "Demo data"
+    },
+    {
+      "type": "versus",
+      "dur": 5.2,
+      "tr": "cut",
+      "title": "You were busy. They called | the next *salon.*",
+      "titleSize": 84,
+      "left": {
+        "label": "You",
+        "items": [
+          "Mid-haircut",
+          "Hands full",
+          "Phone face-down"
+        ]
+      },
+      "right": {
+        "label": "The caller",
+        "items": [
+          "  Rings three times",
+          "  Shrugs",
+          "  Dials the next salon"
+        ]
+      },
+      "vo": "You were with a customer. The caller didn't wait.",
+      "voAt": 0.6,
+      "sfx": [
+        {
+          "t": 0.02,
+          "k": "scratch"
+        }
+      ]
+    },
+    {
+      "type": "chat",
+      "dur": 6.2,
+      "tr": "push",
+      "title": "Now every call | gets *answered.*",
+      "header": {
+        "name": "Glow Salon",
+        "status": "AI receptionist · on call",
+        "online": true
+      },
+      "aiLabel": "AI receptionist",
+      "messages": [
+        {
+          "sys": "Incoming call · live transcript"
+        },
+        {
+          "from": "them",
+          "text": "Any slot tomorrow evening?"
+        },
+        {
+          "from": "ai",
+          "text": "Yes, 5:30 PM is free. Shall I book it?"
+        },
+        {
+          "from": "them",
+          "text": "Yes please."
+        }
+      ],
+      "at": 0.4,
+      "vo": "An AI receptionist picks up, in your business's name.",
+      "voAt": 3.2,
+      "concept": "AI receptionist · Concept",
+      "demo": "Demo data"
+    },
+    {
+      "type": "flow",
+      "dur": 5.0,
+      "tr": "whip",
+      "title": "Answers. Books. Confirms | on *WhatsApp.*",
+      "nodes": [
+        {
+          "icon": "phone",
+          "label": "Call comes in"
+        },
+        {
+          "icon": "ai",
+          "label": "AI answers"
+        },
+        {
+          "icon": "cal",
+          "label": "Checks calendar"
+        },
+        {
+          "icon": "check",
+          "label": "Books the slot"
+        },
+        {
+          "icon": "whatsapp",
+          "label": "WhatsApp confirmation"
+        }
+      ],
+      "at": 0.5,
+      "compact": true
+    },
+    {
+      "type": "dialogue",
+      "dur": 5.0,
+      "tr": "push",
+      "title": "Tricky call? It hands | over to *you.*",
+      "lines": [
+        {
+          "who": "Caller",
+          "text": "I want a *refund.*"
+        },
+        {
+          "who": "AI receptionist",
+          "text": "Let me connect you to the owner."
+        }
+      ],
+      "at": 0.5,
+      "vo": "Anything sensitive goes straight to you.",
+      "voAt": 2.6,
+      "concept": true
+    }
+  ],
+  "end": {
+    "tag": "Stop losing *calls.*",
+    "cta": "DM \"AI\"",
+    "icon": "dm",
+    "dur": 4.4
+  },
+  "audio": {
+    "mood": "bright"
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "date": "2027-01-30",
+  "pillar": "FUN",
+  "title": "\"Just one small change, okay?\"",
+  "scenes": [
+    {
+      "type": "hook",
+      "dur": 2.7,
+      "label": "WhatsApp · voice note · 0:04",
+      "labelDot": true,
+      "quote": true,
+      "text": "Just one small | change, *okay?*",
+      "size": 150,
+      "stagger": 0.05,
+      "zoom": 0.06,
+      "vo": "Developer: \"Sure.\"",
+      "voAt": 1.7,
+      "sfx": [
+        {
+          "t": 0.05,
+          "k": "notif"
+        }
+      ]
+    },
+    {
+      "type": "chips",
+      "dur": 16.0,
+      "tr": "whip",
+      "style": "sticker",
+      "title": [
+        {
+          "text": "Change 1: make the | logo *bigger.*",
+          "at": 0
+        },
+        {
+          "text": "Change 2: also add | online *payment.*",
+          "at": 4.0
+        },
+        {
+          "text": "Change 3: login. | Like *Swiggy.*",
+          "at": 8.0
+        },
+        {
+          "text": "Deadline: tomorrow. | Function at *home.*",
+          "at": 12.0
+        }
+      ],
+      "titleSize": 92,
+      "items": [
+        "Make the logo bigger",
+        "Also add online payment",
+        "Customer login. Like Swiggy.",
+        "By tomorrow? Function at home."
+      ],
+      "at": 0.8,
+      "gap": 4.0,
+      "size": 52,
+      "vo": [
+        {
+          "text": "Client: \"Make the logo a little bigger, no?\"",
+          "at": 0.6
+        },
+        {
+          "text": "Client: \"Also, small thing, online payment add cheyyamo?\"",
+          "at": 4.6
+        },
+        {
+          "text": "Client: \"And customers should log in. Like Swiggy, simple.\"",
+          "at": 8.6
+        },
+        {
+          "text": "Client: \"By tomorrow okay? There's a function at home.\"",
+          "at": 12.6
+        }
+      ],
+      "sfx": [
+        {
+          "t": 0.4,
+          "k": "notif"
+        },
+        {
+          "t": 4.4,
+          "k": "notif"
+        },
+        {
+          "t": 8.4,
+          "k": "notif"
+        },
+        {
+          "t": 12.4,
+          "k": "notif"
+        }
+      ]
+    },
+    {
+      "type": "statement",
+      "dur": 3.8,
+      "tr": "zoom",
+      "bg": "black",
+      "kicker": "The wall is now all sticky notes",
+      "text": "One small | *change.*",
+      "size": 190,
+      "zoom": 0.2,
+      "after": {
+        "text": "The developer slowly turns to camera.",
+        "at": 1.6
+      },
+      "sfx": [
+        {
+          "t": 1.6,
+          "k": "scratch"
+        }
+      ]
+    }
+  ],
+  "end": {
+    "tag": "Small changes are fine. | Scope them *first.*",
+    "cta": "Share with a founder",
+    "icon": "share",
+    "dur": 4.4
+  },
+  "audio": {
+    "mood": "comic",
+    "quietFrom": 20.9,
+    "quietTo": 22.6,
+    "quiet": [
+      [
+        20.9,
+        22.6
+      ]
+    ]
+  }
+}

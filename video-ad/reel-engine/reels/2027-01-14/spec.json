@@ -1,0 +1,130 @@
+{
+  "date": "2027-01-14",
+  "pillar": "FESTIVE",
+  "title": "Harvest season for your website",
+  "scenes": [
+    {
+      "type": "hook",
+      "dur": 2.6,
+      "bg": "gradient",
+      "label": "Pongal · Sankranti",
+      "labelDot": true,
+      "text": "Harvest season. | Is your website *ready?*",
+      "size": 130,
+      "zoom": 0.08,
+      "sfx": [
+        {
+          "t": 0.1,
+          "k": "shimmer"
+        }
+      ]
+    },
+    {
+      "type": "loading",
+      "dur": 5.0,
+      "tr": "push",
+      "title": "Slow site? They leave | before it *loads.*",
+      "device": "phone",
+      "url": "kochisweets.in",
+      "text": "Loading festival offers…",
+      "stuck": 80,
+      "stallAt": 1.4,
+      "glitchAt": 3.9,
+      "vo": "Customers don't wait for slow sites, festival or not.",
+      "voAt": 1.6,
+      "concept": true
+    },
+    {
+      "type": "steps",
+      "dur": 5.2,
+      "tr": "whip",
+      "title": "Google checks: load, | response, *stability.*",
+      "titleSize": 88,
+      "items": [
+        "LCP · *Load*",
+        "INP · *Response*",
+        "CLS · *Stability*"
+      ],
+      "at": 0.5,
+      "gap": 0.9,
+      "size": 76,
+      "dim": false,
+      "vo": "Google's Core Web Vitals measure exactly that.",
+      "voAt": 3.0
+    },
+    {
+      "type": "checklist",
+      "dur": 5.6,
+      "tr": "push",
+      "title": "Lighter images. Fewer | scripts. Steady *layout.*",
+      "titleSize": 88,
+      "cardTitle": "Fixes",
+      "items": [
+        "Compress images",
+        "Cut extra scripts",
+        "Reserve image space",
+        "Good *hosting*"
+      ],
+      "size": 46,
+      "at": 0.5,
+      "gap": 0.9,
+      "sfx": [
+        {
+          "t": 4.3,
+          "k": "chime"
+        }
+      ]
+    },
+    {
+      "type": "phone",
+      "dur": 4.6,
+      "tr": "zoom",
+      "title": "Build it right. | Harvest all *year.*",
+      "site": {
+        "accent": "#6B4EFF",
+        "blocks": [
+          {
+            "type": "nav",
+            "brand": "Kochi *Sweets*",
+            "links": [
+              "Order"
+            ]
+          },
+          {
+            "type": "hero",
+            "title": "Pongal *specials* are here.",
+            "sub": "Order today, pick up tomorrow.",
+            "cta": "Order on WhatsApp",
+            "size": 44
+          },
+          {
+            "type": "img",
+            "h": 220,
+            "src": "photos/morning.jpg"
+          },
+          {
+            "type": "button",
+            "text": "Call the shop"
+          }
+        ]
+      },
+      "taps": [
+        {
+          "x": 140,
+          "y": 300,
+          "at": 2.6
+        }
+      ],
+      "concept": true
+    }
+  ],
+  "end": {
+    "tag": "Happy Pongal & | *Sankranti.*",
+    "cta": "DM \"AUDIT\"",
+    "icon": "dm",
+    "dur": 4.4
+  },
+  "audio": {
+    "mood": "bright"
+  }
+}

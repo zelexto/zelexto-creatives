@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-30",
+  "pillar": "AI",
+  "title": "5 jobs to stop doing by hand",
+  "scenes": [
+    { "type": "hook", "dur": 2.8, "label": "11:58 PM · Ctrl+C, Ctrl+V", "labelDot": true,
+      "text": "Still copy-pasting leads | at *midnight?*", "size": 140, "zoom": 0.08,
+      "sfx": [ { "t": 0.3, "k": "keys", "d": 0.6 }, { "t": 1.4, "k": "keys", "d": 0.6 } ] },
+    { "type": "flow", "dur": 4.8, "tr": "whip", "label": "Job 1", "title": "Leads land in one sheet. | *Automatically.*", "titleSize": 88,
+      "nodes": [ { "icon": "form", "label": "Website form", "sub": "New enquiry" }, { "icon": "sheet", "label": "Google Sheet", "sub": "New row added" }, { "icon": "whatsapp", "label": "WhatsApp alert", "sub": "To your phone" } ],
+      "at": 0.5, "concept": true, "demo": "Demo data" },
+    { "type": "chat", "dur": 4.4, "tr": "push", "label": "Job 2", "title": "Follow-ups send | *themselves.*",
+      "header": { "name": "Lead · website enquiry", "status": "Automated follow-up" }, "aiLabel": "Auto follow-up", "at": 0.3,
+      "messages": [
+        { "from": "them", "text": "Can you send a quote for the kitchen?", "time": "Mon 4:10 PM" },
+        { "sys": "No reply · 2 days" },
+        { "from": "ai", "text": "Hi! Just checking in on your quote. Any questions we can answer?", "time": "Wed 10:00 AM" }
+      ],
+      "concept": true, "demo": "Demo data" },
+    { "type": "flow", "dur": 4.4, "tr": "circle", "label": "Job 3", "title": "Invoices go out when | work's *done.*",
+      "nodes": [ { "icon": "check", "label": "Job marked Done", "sub": "From your sheet" }, { "icon": "doc", "label": "Invoice created", "sub": "With your details" }, { "icon": "rupee", "label": "UPI link sent", "sub": "On WhatsApp" } ],
+      "at": 0.5, "concept": true, "demo": "Demo data" },
+    { "type": "notifs", "dur": 4.2, "tr": "whip", "label": "Job 4", "title": "Review requests, on | *autopilot.*", "time": "10:00", "date": "The day after the visit", "wallpaper": "violet",
+      "items": [ { "app": "WhatsApp", "icon": "whatsapp", "title": "Thanks for visiting!", "body": "Mind leaving us a Google review? It takes a minute." } ],
+      "at": 0.7, "concept": true, "demo": "Demo data" },
+    { "type": "checklist", "dur": 4.6, "tr": "push", "label": "Job 5", "title": "Weekly report, every | *Monday.*", "cardTitle": "Mon · 9:00 AM · weekly summary",
+      "items": ["New leads this week", "Follow-ups sent", "Invoices paid", "Reviews requested"], "size": 42, "at": 0.5, "gap": 0.8,
+      "concept": true, "demo": "Demo data" },
+    { "type": "carousel", "dur": 4.0, "tr": "zoom", "title": "Full workflows in | the *carousel.*",
+      "slides": [ { "headline": "5 tasks to *automate* before 2027", "body": "Lead capture, follow-ups, invoices, reviews, reports." }, { "headline": "Lead *capture*" }, { "headline": "Polite *follow-ups*" } ],
+      "total": 8, "saveAt": 1.5, "vo": "Save it.", "voAt": 1.5 }
+  ],
+  "end": { "tag": "Pick *one* for January.", "cta": "Save this", "icon": "bookmark", "dur": 4.4 }
+}

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Zelexto reel · 2027-01-21</title>
+<!-- thin page: everything comes from spec.json (inline copy below is the fallback for plain file:// previews; refresh it with build-reel.js sync) -->
+<link rel="stylesheet" href="../../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../../lib/core.css">
+<link rel="stylesheet" href="../../engine.css">
+</head>
+<body>
+<div id="stage"></div>
+<script id="spec-inline" type="application/json">
+{"date":"2027-01-21","pillar":"BUILD","title":"One tap. A lot happens.","scenes":[{"type":"phone","dur":2.8,"title":"One tap. Twelve | things *happen.*","titleSize":100,"site":{"blocks":[{"type":"nav","brand":"Glow *Salon*","links":["Book"]},{"type":"hero","title":"Haircut & *style*","sub":"45 min · with Priya","size":50},{"type":"img","h":220,"src":"photos/loft.jpg"},{"type":"button","text":"Book now"}]},"taps":[{"x":110,"y":610,"at":1.4}],"concept":true,"sfx":[{"t":1.5,"k":"glitch","d":0.5}]},{"type":"code","dur":4.6,"tr":"zoom","title":"Layer 1: *login.*","file":"auth/login.ts","lines":["await sendOtp(phone)","const ok = await verifyOtp(phone, code)","if (!ok) return tooManyTries()","session = createSession(user)","keepAccountSafe(session)"],"cps":40,"at":0.4,"result":{"text":"Signed in with OTP","icon":"lock"},"vo":"First, who are you? OTP login, sessions, keeping accounts safe.","voAt":0.4},{"type":"versus","dur":4.8,"tr":"whip","title":"Layer 2: no double *booking.*","titleSize":88,"left":{"label":"Customer A","items":["Picks Sat 4 PM","Taps Book","Booked ✓"]},"right":{"label":"Customer B","items":["Picks Sat 4 PM","Taps Book","Slot just taken"]},"winner":"left","winAt":2.4,"vo":"Then the slot check. Two people can't book the same chair.","voAt":0.4,"concept":true,"demo":"Demo data"},{"type":"flow","dur":4.8,"tr":"push","title":"Layer 3: UPI, failures, *refunds.*","titleSize":88,"nodes":[{"icon":"rupee","label":"Pay by UPI","sub":"One tap"},{"icon":"check","label":"Success","sub":"Booking confirmed"},{"icon":"refresh","label":"Failed? Retry","sub":"Slot held for a few minutes"},{"icon":"card","label":"Refunds","sub":"Back to the customer"}],"vo":"Payment by UPI, plus what happens when it fails or needs a refund.","voAt":0.4,"concept":true},{"type":"notifs","dur":4.6,"tr":"wipe","bg":"black","title":"Layer 4: confirmations | and *reminders.*","titleSize":88,"time":"7:00","date":"Friday, 22 January","wallpaper":"violet","items":[{"app":"Glow Salon","icon":"check","title":"Booking confirmed","body":"Sat · 4:00 PM · Haircut & style","at":0.6},{"app":"WhatsApp","icon":"whatsapp","title":"Glow Salon","body":"See you tomorrow at 4 PM. Reply R to reschedule.","at":1.6}],"vo":"Confirmation and reminders go out automatically.","voAt":0.8,"concept":true,"demo":"Demo data"},{"type":"browser","dur":4.8,"tr":"zoom","title":"Layer 5: the owner's *cockpit.*","titleSize":88,"url":"admin.glowsalon.in","height":760,"site":{"blocks":[{"type":"nav","brand":"Glow *Admin*","links":["Today","Staff","Reports"]},{"type":"hero","title":"Saturday, | *today.*","size":64},{"type":"facts","items":[["cal","Bookings","14 today · 3 walk-ins"],["user","Staff","Priya · Anil · Meera"],["x","Cancellations","1 · slot reopened"]]},{"type":"price","items":[["10:00 · Haircut · Priya","Paid"],["11:30 · Facial · Meera","Paid"]]}]},"cursor":[{"x":720,"y":600,"at":1},{"x":520,"y":420,"at":2.6,"click":true}],"vo":"And behind it all, an admin panel to run the day.","voAt":0.4,"concept":true,"demo":"Demo data"}],"end":{"tag":"Never just a *screen.*","cta":"DM \"BUILD\"","icon":"dm","dur":4.4}}
+</script>
+<script src="../../../lib/core.js"></script>
+<script src="../../engine.js"></script>
+<script>ZR.run();</script>
+</body>
+</html>

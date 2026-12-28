@@ -1,0 +1,147 @@
+{
+  "date": "2027-01-26",
+  "pillar": "FESTIVE",
+  "title": "Built in Kochi. Used anywhere.",
+  "scenes": [
+    {
+      "type": "hook",
+      "dur": 3.0,
+      "photo": "photos/dawn.jpg",
+      "photoDim": 0.42,
+      "label": "26 January · Kochi",
+      "labelDot": true,
+      "text": "Built in Kochi. | Used *anywhere.*",
+      "size": 140,
+      "stagger": 0.05,
+      "zoom": 0.06
+    },
+    {
+      "type": "statement",
+      "dur": 4.4,
+      "tr": "fade",
+      "bg": "gradient",
+      "kicker": "From all of us at Zelexto",
+      "text": "Happy Republic | *Day.*",
+      "size": 170,
+      "zoom": 0.05,
+      "vo": "Happy Republic Day from all of us at Zelexto.",
+      "voAt": 1.0
+    },
+    {
+      "type": "chips",
+      "dur": 5.4,
+      "tr": "fade",
+      "title": "Indian businesses run | on great *tech.*",
+      "items": [
+        "Pay by UPI",
+        "Sell on WhatsApp",
+        "Build apps",
+        "Ship products the world uses"
+      ],
+      "icons": [
+        "rupee",
+        "whatsapp",
+        "phoneapp",
+        "globe"
+      ],
+      "at": 0.6,
+      "gap": 0.6,
+      "size": 58,
+      "vo": "India pays by UPI, sells on WhatsApp and builds products the world uses.",
+      "voAt": 0.5
+    },
+    {
+      "type": "browser",
+      "dur": 5.4,
+      "tr": "fade",
+      "title": "Your business deserves | *world-class* too.",
+      "titleSize": 88,
+      "url": "kochiroasters.in",
+      "height": 900,
+      "site": {
+        "blocks": [
+          {
+            "type": "nav",
+            "brand": "Kochi *Roasters*",
+            "links": [
+              "Shop",
+              "Story",
+              "Contact"
+            ]
+          },
+          {
+            "type": "hero",
+            "title": "Kerala coffee, | roasted with *care.*",
+            "sub": "Small-batch coffee from Kerala estates, roasted in Kochi.",
+            "cta": "Shop now"
+          },
+          {
+            "type": "img",
+            "h": 300,
+            "src": "photos/coffee.jpg"
+          },
+          {
+            "type": "facts",
+            "items": [
+              [
+                "truck",
+                "Shipping",
+                "Across India and abroad"
+              ],
+              [
+                "card",
+                "Pay",
+                "UPI · cards"
+              ]
+            ]
+          }
+        ]
+      },
+      "scroll": [
+        {
+          "to": 260,
+          "at": 2.2,
+          "dur": 2.0
+        }
+      ],
+      "vo": "Every Indian business, big or small, deserves software that's world-class.",
+      "voAt": 0.5,
+      "concept": true
+    },
+    {
+      "type": "carousel",
+      "dur": 5.4,
+      "tr": "fade",
+      "title": "Today's carousel: your | customers' data *rights.*",
+      "titleSize": 84,
+      "slides": [
+        {
+          "headline": "Your customers have data *rights*",
+          "body": "India's DPDP Act covers personal data you collect online. Here are the basics. General information, not legal advice."
+        },
+        {
+          "headline": "What counts as *personal* data"
+        },
+        {
+          "headline": "Ask with clear *consent*"
+        }
+      ],
+      "total": 8,
+      "saveAt": 2.0,
+      "vo": "And on a day about rights, today's carousel covers your customers' data rights.",
+      "voAt": 0.5,
+      "concept": "General info · not legal advice"
+    }
+  ],
+  "end": {
+    "tag": "Built in Kochi. | Used *anywhere.*",
+    "cta": "Link in bio",
+    "icon": "link",
+    "tr": "fade",
+    "dur": 4.4
+  },
+  "audio": {
+    "mood": "bright",
+    "bpm": 92
+  }
+}

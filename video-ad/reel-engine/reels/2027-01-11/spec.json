@@ -1,0 +1,118 @@
+{
+  "date": "2027-01-11",
+  "pillar": "MYTH",
+  "title": "Myth: more features, better app",
+  "scenes": [
+    {
+      "type": "stamp",
+      "dur": 3.4,
+      "bg": "canvas",
+      "title": "More features. | Fewer *users.*",
+      "titleSize": 104,
+      "subject": "MORE FEATURES = | BETTER APP",
+      "stamp": "MYTH",
+      "color": "red",
+      "at": 0.9,
+      "text": "Here's *why.*",
+      "size": 92
+    },
+    {
+      "type": "chips",
+      "dur": 5.4,
+      "tr": "whip",
+      "style": "sticker",
+      "title": "Every 'just one more' | buries the main *button.*",
+      "titleSize": 84,
+      "items": [
+        "Chat",
+        "Wallet",
+        "Loyalty points",
+        "Book",
+        "Games",
+        "Feed",
+        "AR try-on",
+        "Stories",
+        "Referrals"
+      ],
+      "at": 0.5,
+      "gap": 0.38,
+      "sfx": [
+        {
+          "t": 3.6,
+          "k": "glitch"
+        }
+      ]
+    },
+    {
+      "type": "statement",
+      "dur": 4.2,
+      "tr": "push",
+      "kicker": "Each 'small' feature",
+      "text": "Launch slips. | Budget *stretches.*",
+      "size": 150,
+      "shake": true,
+      "vo": "Each extra feature pushes launch further away.",
+      "voAt": 1.0
+    },
+    {
+      "type": "stamp",
+      "dur": 2.6,
+      "tr": "cut",
+      "bg": "gradient",
+      "stamp": "REALITY",
+      "color": "violet",
+      "text": "Ship the *core* first.",
+      "size": 104
+    },
+    {
+      "type": "steps",
+      "dur": 4.8,
+      "tr": "push",
+      "title": "One job, done *well.*",
+      "items": [
+        "Pick a service",
+        "Pick a slot",
+        "*Pay*"
+      ],
+      "at": 0.5,
+      "gap": 0.8,
+      "size": 72,
+      "dim": false,
+      "vo": "Ship the one thing customers came for.",
+      "voAt": 0.6
+    },
+    {
+      "type": "flow",
+      "dur": 4.8,
+      "tr": "whip",
+      "title": "Let real users choose | feature *#2.*",
+      "nodes": [
+        {
+          "icon": "chat",
+          "label": "Users ask",
+          "sub": "Feedback from real customers"
+        },
+        {
+          "icon": "trend",
+          "label": "A pattern shows up",
+          "sub": "Same request, again and again"
+        },
+        {
+          "icon": "plus",
+          "label": "Feature #2 unlocks",
+          "sub": "Built because people want it"
+        }
+      ],
+      "at": 0.5
+    }
+  ],
+  "end": {
+    "tag": "We'll find your *core.*",
+    "cta": "DM \"BUILD\"",
+    "icon": "dm",
+    "dur": 4.4
+  },
+  "audio": {
+    "mood": "dark"
+  }
+}

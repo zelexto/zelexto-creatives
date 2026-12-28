@@ -1,0 +1,251 @@
+{
+  "date": "2027-01-27",
+  "pillar": "AI",
+  "title": "Who answers your clinic at 11pm?",
+  "scenes": [
+    {
+      "type": "notifs",
+      "dur": 2.8,
+      "bg": "black",
+      "title": "Who answers your clinic | at *11pm?*",
+      "titleSize": 92,
+      "time": "11:04",
+      "date": "Wednesday, 27 January",
+      "wallpaper": "night",
+      "items": [
+        {
+          "app": "WhatsApp",
+          "icon": "whatsapp",
+          "title": "New patient",
+          "body": "Can I book with the doctor tomorrow?",
+          "at": 0.5
+        },
+        {
+          "app": "WhatsApp",
+          "icon": "whatsapp",
+          "title": "New patient",
+          "body": "Are you open on Saturday?",
+          "at": 1.4
+        }
+      ],
+      "footer": "Front desk closed",
+      "concept": true
+    },
+    {
+      "type": "chat",
+      "dur": 5.6,
+      "tr": "push",
+      "title": "Week 1: bookings, any *hour.*",
+      "titleSize": 88,
+      "header": {
+        "name": "Sunrise Clinic",
+        "status": "AI assistant · online"
+      },
+      "messages": [
+        {
+          "sys": "Today · 11:04 PM"
+        },
+        {
+          "from": "them",
+          "text": "Can I book with the doctor tomorrow?",
+          "time": "11:04 PM"
+        },
+        {
+          "from": "ai",
+          "text": "Of course. Morning or evening?"
+        },
+        {
+          "from": "ai",
+          "slots": [
+            "Tomorrow 10 AM",
+            "Tomorrow 5 PM"
+          ],
+          "pick": 0
+        },
+        {
+          "card": {
+            "title": "Booked",
+            "text": "Tomorrow · 10:00 AM\nAdded to the clinic calendar",
+            "icon": "check"
+          }
+        }
+      ],
+      "vo": "Week one, patients book on WhatsApp, any time, straight into the calendar.",
+      "voAt": 0.4,
+      "concept": true,
+      "demo": "Demo data"
+    },
+    {
+      "type": "chat",
+      "dur": 5.2,
+      "tr": "whip",
+      "title": "Week 2: reminders, easy | *reschedule.*",
+      "titleSize": 88,
+      "header": {
+        "name": "Sunrise Clinic",
+        "status": "AI assistant · online"
+      },
+      "messages": [
+        {
+          "sys": "Evening before · 7:00 PM"
+        },
+        {
+          "from": "ai",
+          "text": "Reminder: your appointment is tomorrow at 10 AM. See you then!"
+        },
+        {
+          "from": "ai",
+          "slots": [
+            "Confirm",
+            "Reschedule"
+          ],
+          "pick": 0
+        },
+        {
+          "tag": "Confirmed"
+        }
+      ],
+      "vo": "Week two, automatic reminders, with one-tap reschedule.",
+      "voAt": 0.4,
+      "concept": true,
+      "demo": "Demo data"
+    },
+    {
+      "type": "versus",
+      "dur": 5.2,
+      "tr": "zoom",
+      "title": "Week 3: FAQs. Never medical | *advice.*",
+      "titleSize": 88,
+      "left": {
+        "label": "Agent answers",
+        "items": [
+          "Timings",
+          "Parking",
+          "What to bring"
+        ]
+      },
+      "right": {
+        "label": "Goes to a human",
+        "items": [
+          "Any medical question",
+          "\"Please speak to the doctor\"",
+          "Front desk connected"
+        ]
+      },
+      "at": 0.3,
+      "vo": "Week three, routine questions answered. Medical questions always go to a human.",
+      "voAt": 0.4,
+      "concept": true
+    },
+    {
+      "type": "flow",
+      "dur": 4.8,
+      "tr": "push",
+      "title": "Week 4: follow-ups that | don't *slip.*",
+      "titleSize": 88,
+      "nodes": [
+        {
+          "icon": "check",
+          "label": "Visit done",
+          "sub": "Marked in the calendar"
+        },
+        {
+          "icon": "chat",
+          "label": "\"How are you feeling?\"",
+          "sub": "Sent a few days later"
+        },
+        {
+          "icon": "cal",
+          "label": "Review visit booked",
+          "sub": "One tap"
+        }
+      ],
+      "vo": "Week four, follow-ups and review visits that don't get forgotten.",
+      "voAt": 0.4,
+      "concept": true
+    },
+    {
+      "type": "browser",
+      "dur": 4.4,
+      "tr": "wipe",
+      "title": "One calm front *desk.*",
+      "url": "desk.sunriseclinic.in",
+      "height": 720,
+      "site": {
+        "blocks": [
+          {
+            "type": "nav",
+            "brand": "Sunrise *Desk*",
+            "links": [
+              "Today",
+              "Patients",
+              "Messages"
+            ]
+          },
+          {
+            "type": "facts",
+            "items": [
+              [
+                "cal",
+                "Booked overnight",
+                "4 new appointments"
+              ],
+              [
+                "bell",
+                "Reminders",
+                "Sent for tomorrow"
+              ],
+              [
+                "user",
+                "Needs a human",
+                "1 question · flagged"
+              ]
+            ]
+          },
+          {
+            "type": "price",
+            "items": [
+              [
+                "10:00 · New patient",
+                "Confirmed"
+              ],
+              [
+                "10:30 · Review visit",
+                "Confirmed"
+              ],
+              [
+                "11:00 · Follow-up",
+                "Rescheduled"
+              ]
+            ]
+          }
+        ]
+      },
+      "cursor": [
+        {
+          "x": 720,
+          "y": 500,
+          "at": 0.9
+        },
+        {
+          "x": 520,
+          "y": 300,
+          "at": 2.4,
+          "click": true
+        }
+      ],
+      "concept": true,
+      "demo": "Demo data"
+    }
+  ],
+  "end": {
+    "tag": "Patients answered. | Nights *calm.*",
+    "cta": "Comment \"CLINIC\" for the checklist",
+    "icon": "comment",
+    "dur": 4.4
+  },
+  "audio": {
+    "mood": "bright",
+    "bpm": 98
+  }
+}

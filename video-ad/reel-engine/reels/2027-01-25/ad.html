@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Zelexto reel · 2027-01-25</title>
+<!-- thin page: everything comes from spec.json (inline copy below is the fallback for plain file:// previews; refresh it with build-reel.js sync) -->
+<link rel="stylesheet" href="../../../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../../../lib/core.css">
+<link rel="stylesheet" href="../../engine.css">
+</head>
+<body>
+<div id="stage"></div>
+<script id="spec-inline" type="application/json">
+{"date":"2027-01-25","pillar":"MYTH","title":"They don't hate bots. Just bad ones.","scenes":[{"type":"versus","dur":2.9,"title":"They don't hate bots. | Just bad *ones.*","titleSize":92,"left":{"label":"Bad bot","items":["Press 1, 2, 3…","\"Didn't understand\"","Main menu, again"]},"right":{"label":"Useful agent","items":["Understands","Acts","Hands over"]},"at":0.1,"winner":"right","winAt":1.9,"concept":true},{"type":"chat","dur":6,"tr":"whip","title":"Bad bot: press 1, 2, *3…*","header":{"name":"Glow Salon","status":"Bot"},"aiLabel":false,"messages":[{"from":"me","text":"I need to change my appointment","time":"6:12 PM"},{"from":"them","text":"Sorry, I didn't understand. Press 1 for Timings, 2 for Offers, 3 for Main Menu.","time":"6:12 PM"},{"from":"me","text":"I need to change my appointment","time":"6:13 PM"},{"from":"them","text":"Press 1 for Timings.","time":"6:13 PM"}],"vo":"The bad bot gives you a menu. Again.","voAt":1.6,"concept":true,"sfx":[{"t":4.6,"k":"error"}]},{"type":"statement","dur":3.2,"tr":"zoom","bg":"black","kicker":"Same question, same menu","text":"Loop. Loop. *Loop.*","size":170,"zoom":0.2,"after":{"text":"The customer stares into the camera.","at":1.7},"sfx":[{"t":1.7,"k":"scratch"}]},{"type":"chat","dur":6.4,"tr":"wipe","title":"Useful agent: understands, | then *acts.*","titleSize":88,"header":{"name":"Glow Salon","status":"AI assistant · online"},"messages":[{"from":"me","text":"I need to change my appointment","time":"6:12 PM"},{"from":"ai","text":"Sure. Thursday 4 PM or Friday 11 AM?"},{"from":"ai","slots":["Thu 4 PM","Fri 11 AM"],"pick":1},{"card":{"title":"Done","text":"Friday · 11:00 AM\nConfirmation sent on WhatsApp","icon":"check"}}],"vo":"A useful agent understands the question and actually does the job.","voAt":0.4,"concept":true,"demo":"Demo data"},{"type":"flow","dur":5,"tr":"push","title":"Knows when to hand *over.*","nodes":[{"icon":"chat","label":"A tricky question","sub":"Outside what the agent should answer"},{"icon":"ai","label":"\"Passing you to our team\"","sub":"No guessing"},{"icon":"user","label":"A human picks it up","sub":"With the full chat"}],"vo":"And when it can't help, it hands you to a human, with the context.","voAt":0.4,"concept":true}],"end":{"tag":"Want the *useful* kind?","cta":"DM \"AI\"","icon":"dm","dur":4.4}}
+</script>
+<script src="../../../lib/core.js"></script>
+<script src="../../engine.js"></script>
+<script>ZR.run();</script>
+</body>
+</html>

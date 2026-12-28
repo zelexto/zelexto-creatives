@@ -1,0 +1,146 @@
+{
+  "date": "2027-01-22",
+  "pillar": "SEO",
+  "title": "Your website might be hiding",
+  "scenes": [
+    {
+      "type": "hook",
+      "dur": 2.6,
+      "label": "Search results · page 1",
+      "labelDot": true,
+      "text": "Your website might be | hiding from *Google.*",
+      "size": 130,
+      "stagger": 0.04,
+      "zoom": 0.08,
+      "sub": "Not on page 1. Not on page 2.",
+      "under": {
+        "type": "search",
+        "query": "your business name",
+        "at": 0,
+        "cps": 80,
+        "dim": 0.25,
+        "blur": 0,
+        "results": [
+          {
+            "title": "Someone else's business",
+            "url": "competitor.example"
+          },
+          {
+            "title": "A directory listing",
+            "url": "directory.example"
+          },
+          {
+            "title": "Another competitor",
+            "url": "other.example"
+          }
+        ]
+      }
+    },
+    {
+      "type": "code",
+      "dur": 5.6,
+      "tr": "zoom",
+      "title": "1. A leftover *noindex.*",
+      "file": "index.html",
+      "lines": [
+        "<head>",
+        "  <title>Home</title>",
+        "  <!-- left over from the test site -->",
+        "  <meta name=\"robots\" content=\"noindex\">",
+        "</head>"
+      ],
+      "cps": 44,
+      "at": 0.3,
+      "result": {
+        "text": "Google: \"Okay, skipping this site.\"",
+        "icon": "alert"
+      },
+      "vo": "Number one, a noindex tag left over from the test site. It literally tells Google to skip you.",
+      "voAt": 0.4,
+      "sfx": [
+        {
+          "t": 3.0,
+          "k": "error"
+        }
+      ]
+    },
+    {
+      "type": "code",
+      "dur": 4.6,
+      "tr": "whip",
+      "terminal": true,
+      "title": "2. robots.txt blocking | *everything.*",
+      "titleSize": 92,
+      "lines": [
+        "$ cat robots.txt",
+        "User-agent: *",
+        "✗ Disallow: /",
+        "# every page: blocked"
+      ],
+      "at": 0.3,
+      "vo": "Two, a robots file that blocks the whole site.",
+      "voAt": 0.5,
+      "sfx": [
+        {
+          "t": 2.0,
+          "k": "error"
+        }
+      ]
+    },
+    {
+      "type": "chips",
+      "dur": 5.4,
+      "tr": "push",
+      "title": "3–5. Three quiet *mistakes.*",
+      "titleSize": 92,
+      "style": "sticker",
+      "items": [
+        "No sitemap",
+        "Text inside images",
+        "Same title on every page"
+      ],
+      "at": 0.5,
+      "gap": 0.9,
+      "size": 64,
+      "vo": "No sitemap, important text trapped inside images, and the same title on every page.",
+      "voAt": 0.5,
+      "sfx": [
+        {
+          "t": 0.55,
+          "k": "error"
+        },
+        {
+          "t": 1.45,
+          "k": "error"
+        },
+        {
+          "t": 2.35,
+          "k": "error"
+        }
+      ]
+    },
+    {
+      "type": "loading",
+      "dur": 4.6,
+      "tr": "wipe",
+      "title": "6. Painfully slow on *mobile.*",
+      "titleSize": 92,
+      "device": "phone",
+      "text": "Loading…",
+      "stuck": 41,
+      "stallAt": 1.3,
+      "error": "Swiped away",
+      "errorAt": 2.6,
+      "glitch": false,
+      "vo": "And six, a site that crawls on mobile.",
+      "voAt": 0.4,
+      "concept": true
+    }
+  ],
+  "end": {
+    "tag": "Stop hiding from *Google.*",
+    "cta": "DM \"AUDIT\"",
+    "icon": "dm",
+    "dur": 4.4
+  }
+}
