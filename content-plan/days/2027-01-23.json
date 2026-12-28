@@ -1,0 +1,128 @@
+{
+  "date": "2027-01-23",
+  "weekday": "Sat",
+  "pillar": "FUN",
+  "topic": "Excel is not a CRM",
+  "trend_note": "",
+  "verify": "",
+  "reel": {
+    "title": "Our CRM: leads_FINAL_v7.xlsx",
+    "style": "meme/skit",
+    "existing_asset": "",
+    "hook": "Our CRM: leads_FINAL_v7.xlsx",
+    "beats": [
+      {
+        "t": "0–1.5s",
+        "visual": "Owner at desk, dramatic zoom on a laptop showing a file named leads_FINAL_v7.xlsx.",
+        "text": "Our CRM: leads_FINAL_v7.xlsx"
+      },
+      {
+        "t": "1.5–7s",
+        "visual": "Owner: 'Did anyone call back the lead from Tuesday?' Staff (same actor, different shirt): 'Check the sheet.' 'WHICH sheet?' Cut to folder: leads.xlsx, leads_new.xlsx, leads_FINAL.xlsx, leads_FINAL_use this one.xlsx.",
+        "text": "\"Check the sheet.\" Which one?"
+      },
+      {
+        "t": "7–13s",
+        "visual": "Open the sheet: every phone number shows 9.19E+11.",
+        "text": "Phone numbers: 9.19E+11",
+        "vo": "Why is every phone number in scientific notation?"
+      },
+      {
+        "t": "13–19s",
+        "visual": "Cells in yellow, orange and pink. Owner: 'What does yellow mean?' Staff: 'Only Ramesh knew.' 'Where's Ramesh?' 'Left in March.'",
+        "text": "Yellow means… only Ramesh knew"
+      },
+      {
+        "t": "19–25s",
+        "visual": "Someone sorted just one column. Owner reads: 'So the caterer's number is now… the customer's?' Slow-motion despair.",
+        "text": "Someone sorted ONE column"
+      },
+      {
+        "t": "25–30s",
+        "visual": "Owner closes laptop calmly. Clean CTA card.",
+        "text": "Excel is great. It's just not a CRM."
+      }
+    ],
+    "cta": "Share with a founder",
+    "caption": "Our CRM is called leads_FINAL_v7.xlsx. And yellow means something only Ramesh knew.\nExcel is brilliant. It just wasn't built to run your sales.\nShare this with a founder whose business runs on 'check the sheet'.",
+    "hashtags": [
+      "#foundermemes",
+      "#startuplife",
+      "#smallbusinessindia",
+      "#clientlife",
+      "#zelexto",
+      "#kochi"
+    ],
+    "audio": "Trending dramatic-sitcom style sting (pick a currently trending licensed audio); Windows-style error 'ding' on 9.19E+11.",
+    "post_time": "11:00"
+  },
+  "post": {
+    "layout": "Big-type",
+    "headline": "Our *CRM* is leads_FINAL_v7.xlsx",
+    "subtext": "Every business has this folder. Some just run on it.",
+    "visual": "Big-type stack of file names, each larger and more desperate: leads.xlsx · leads_new.xlsx · leads_new_FINAL.xlsx · leads_FINAL_use this one.xlsx · leads_FINAL_v7 (DON'T EDIT).xlsx. The last one in violet italic emphasis style.",
+    "cta": "Link in bio",
+    "caption": "Be honest: how many versions of the leads file does your team have?\nWhen 'check the sheet' stops working, a simple CRM or custom tool takes over.\nReady to retire v7? Link in bio.",
+    "hashtags": [
+      "#foundermemes",
+      "#developerlife",
+      "#startuplife",
+      "#smallbusinessindia",
+      "#zelexto",
+      "#kerala"
+    ],
+    "post_time": "13:00"
+  },
+  "carousel": {
+    "title": "Signs you've outgrown Excel",
+    "style": "canvas",
+    "slides": [
+      {
+        "n": 1,
+        "headline": "You've outgrown *Excel* if…",
+        "body": "A gentle, slightly painful checklist for every business that runs on 'check the sheet'."
+      },
+      {
+        "n": 2,
+        "headline": "Phone numbers turn into *9.19E+11*",
+        "body": "And someone fixes them by hand. Every. Single. Time."
+      },
+      {
+        "n": 3,
+        "headline": "Three people, three *versions*",
+        "body": "One on the laptop, one on WhatsApp, one 'in the drive'. Which is the real one? Nobody knows."
+      },
+      {
+        "n": 4,
+        "headline": "Colours with secret *meanings*",
+        "body": "Yellow means follow up. Or paid. Or angry customer. The person who knew left last March."
+      },
+      {
+        "n": 5,
+        "headline": "Follow-ups live in your *head*",
+        "body": "No reminders, no owner, no history. So good leads go cold quietly while everyone's busy."
+      },
+      {
+        "n": 6,
+        "headline": "Someone sorted one *column*",
+        "body": "Now every customer has someone else's phone number. Ctrl+Z won't save you after you've closed the file."
+      },
+      {
+        "n": 7,
+        "headline": "Upgrade the *system*, not the sheet",
+        "body": "A simple CRM or a custom tool: one source of truth, reminders, roles. Comment \"CRM\" for the switch checklist."
+      }
+    ],
+    "cta": "Comment \"CRM\" for the checklist",
+    "caption": "How many of these are happening in your business right now?\nExcel is great for numbers. It's not great at remembering to call your leads.\nComment \"CRM\" and we'll send the 'time to switch' checklist.",
+    "hashtags": [
+      "#foundermemes",
+      "#smallbusinessindia",
+      "#businessautomation",
+      "#startuplife",
+      "#clientlife",
+      "#zelexto"
+    ],
+    "post_time": "09:00"
+  }
+}

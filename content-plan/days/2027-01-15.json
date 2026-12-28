@@ -1,0 +1,132 @@
+{
+  "date": "2027-01-15",
+  "weekday": "Fri",
+  "pillar": "SEO",
+  "topic": "Write for humans, structure for AI: FAQ schema, clear answers, getting cited by AI search",
+  "trend_note": "AI Mode and AI answers are becoming a main way into Search, and Google's guidance treats AEO and GEO as part of SEO (TRENDS #2).",
+  "verify": "Since 2023, Google has limited FAQ rich results to well-known government and health sites. FAQ schema still helps machines read a page, but most businesses won't get the rich result, so check current guidance first. Never promise AI citations.",
+  "reel": {
+    "title": "Why AI quotes some pages",
+    "style": "motion-graphic",
+    "existing_asset": "",
+    "hook": "AI is quoting someone. Why not you?",
+    "beats": [
+      {
+        "t": "0–1.5s",
+        "visual": "A long conversational query is typed: 'best tailor in Edappally for bridal blouses'. An AI answer box appears, citing someone else's site.",
+        "text": "AI is quoting someone. Why not you?"
+      },
+      {
+        "t": "1.5–7s",
+        "visual": "A messy page: a wall of text, no headings, prices hidden inside an image. A scanning line skips over it.",
+        "text": "AI skips pages it can't read."
+      },
+      {
+        "t": "7–13s",
+        "visual": "The page reorganises itself, with questions as headings and a one-line answer under each.",
+        "text": "Clear question. Direct answer."
+      },
+      {
+        "t": "13–19s",
+        "visual": "A code card with structured-data labels glows: business, services, area, hours, FAQ.",
+        "text": "Structure it so machines understand.",
+        "vo": "Schema markup tells search engines exactly what each part means."
+      },
+      {
+        "t": "19–24s",
+        "visual": "The AI answer box now cites the clean concept page. CONCEPT tag.",
+        "text": "Write for humans. Structure for AI."
+      },
+      {
+        "t": "24–28s",
+        "visual": "CTA card with the keyword large.",
+        "text": "Comment \"SCHEMA\" for the checklist"
+      }
+    ],
+    "cta": "Comment \"SCHEMA\" for the checklist",
+    "caption": "AI search is quoting someone's page. Make yours easy to quote.\nClear questions, direct answers and structured data help humans and machines alike.\nBasic SEO comes with every site we build.\nComment \"SCHEMA\" and we'll send the checklist.",
+    "hashtags": [
+      "#aisearch",
+      "#seo",
+      "#websitetips",
+      "#localseo",
+      "#zelexto",
+      "#kochi"
+    ],
+    "audio": "Typing sfx into a curious plucky synth, with a satisfying 'snap' as the page reorganises on beat 3.",
+    "post_time": "19:30"
+  },
+  "post": {
+    "layout": "Split",
+    "headline": "AI quotes *clear* pages.",
+    "subtext": "Left: what AI skips. Right: what AI can use.",
+    "visual": "Split screen. Left: a grey wall-of-text page that opens 'Welcome to our website', with prices inside an image. Right: the same business with question headings ('Do you deliver to Kakkanad?') and one-line answers. CONCEPT tag.",
+    "cta": "Book a free consultation",
+    "caption": "AI search quotes pages that are clear and well structured, and messy pages get skipped.\nWe build sites that read well for people and for machines, with basic SEO included.\nBook a free consultation.",
+    "hashtags": [
+      "#aisearch",
+      "#seo",
+      "#webdevelopment",
+      "#websitetips",
+      "#zelexto"
+    ],
+    "post_time": "13:00"
+  },
+  "carousel": {
+    "title": "Get your pages cited by AI search",
+    "style": "canvas",
+    "slides": [
+      {
+        "n": 1,
+        "headline": "Make your pages easy to *quote*",
+        "body": "AI search pulls answers from pages it understands. Here's how to be one of them."
+      },
+      {
+        "n": 2,
+        "headline": "Answer the real *question*",
+        "body": "People search in full sentences now. Use their words as headings: 'How much is a root canal?'"
+      },
+      {
+        "n": 3,
+        "headline": "Lead with the *answer*",
+        "body": "The first sentence answers, and details come after. No 'Welcome to our website' intros."
+      },
+      {
+        "n": 4,
+        "headline": "Text, not *images*",
+        "body": "Prices, menus and timings inside images are hard for machines to read. Put them in text."
+      },
+      {
+        "n": 5,
+        "headline": "Add *structured* data",
+        "body": "Schema markup labels your business, services, hours and FAQs so machines read them correctly."
+      },
+      {
+        "n": 6,
+        "headline": "Show you're *real*",
+        "body": "Address, phone, team names, Google Business Profile link. Trust signals help humans and AI."
+      },
+      {
+        "n": 7,
+        "headline": "Keep it *fresh*",
+        "body": "Update prices and timings when they change. Outdated pages lose trust fast."
+      },
+      {
+        "n": 8,
+        "headline": "Write for humans, structure for *AI*",
+        "body": "Real questions, direct answers, text, schema, trust, freshness. DM \"AUDIT\" for a page check."
+      }
+    ],
+    "cta": "DM \"AUDIT\"",
+    "caption": "Seven ways to make your pages easy for AI search to understand and quote.\nNo tricks, just clear writing and clean structure.\nDM \"AUDIT\" and we'll check one of your pages.",
+    "hashtags": [
+      "#aisearch",
+      "#seo",
+      "#websitetips",
+      "#googlebusinessprofile",
+      "#zelexto",
+      "#kerala"
+    ],
+    "post_time": "09:00"
+  }
+}

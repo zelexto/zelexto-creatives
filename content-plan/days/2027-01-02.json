@@ -1,0 +1,137 @@
+{
+  "date": "2027-01-02",
+  "weekday": "Sat",
+  "pillar": "FUN",
+  "topic": "New year, same 2014 website",
+  "trend_note": "First weekend of the year; \"new year, new me\" meme season.",
+  "verify": "",
+  "reel": {
+    "title": "New year. Same 2014 website.",
+    "style": "meme/skit",
+    "existing_asset": "",
+    "hook": "New year. Same 2014 website.",
+    "beats": [
+      {
+        "t": "0–1.5s",
+        "visual": "Party popper and confetti, then a hard cut to an ancient website loading line by line",
+        "text": "New year. Same 2014 website."
+      },
+      {
+        "t": "1.5–5s",
+        "visual": "Retro hit counter ticking up (CONCEPT site, fictional business)",
+        "text": "Visitor counter: still counting"
+      },
+      {
+        "t": "5–9s",
+        "visual": "Scrolling marquee: \"DIWALI OFFER!!! 20% OFF\"",
+        "text": "Marquee still announcing a Diwali offer"
+      },
+      {
+        "t": "9–14s",
+        "visual": "Customer pinch-zooms on a phone to read a tiny phone number",
+        "text": "Mobile version? \"Please zoom in.\""
+      },
+      {
+        "t": "14–19s",
+        "visual": "Owner leaning on the counter, totally relaxed",
+        "text": "\"Athu work cheyyunnundallo?\"",
+        "vo": "It still works, no?"
+      },
+      {
+        "t": "19–23s",
+        "visual": "Customer quietly taps Back and opens a competitor's clean site",
+        "text": "It works. Customers just don't stay."
+      },
+      {
+        "t": "23–27s",
+        "visual": "CTA card",
+        "text": "See a 2027 website. Link in bio."
+      }
+    ],
+    "cta": "Link in bio",
+    "caption": "New year. Same 2014 website.\nThe marquee is still announcing a Diwali offer. Which Diwali? Nobody knows.\nSee what a 2027 website looks like: link in bio.",
+    "hashtags": [
+      "#foundermemes",
+      "#developerlife",
+      "#clientlife",
+      "#smallbusinessindia",
+      "#zelexto",
+      "#kerala"
+    ],
+    "audio": "Old dial-up modem sound into a trending comedic beat; record scratch on the \"still works\" line",
+    "post_time": "11:00"
+  },
+  "post": {
+    "layout": "Monitor hero",
+    "headline": "Guess the *year*.",
+    "subtext": "Clues: marquee text, a visitor counter, a \"Welcome to our Website\" GIF and a rediffmail address.",
+    "visual": "A chunky old CRT monitor showing a retro site for a fictional business \"Sample Traders\" (labelled CONCEPT), with a blinking \"Under Construction\" banner.",
+    "cta": "Share with a founder",
+    "caption": "Guess the year this website was made.\nHint: the email address hasn't been opened since the last World Cup.\nShare with the founder you know still has one of these.",
+    "hashtags": [
+      "#foundermemes",
+      "#developerlife",
+      "#webdesign",
+      "#zelexto",
+      "#smallbusinessindia"
+    ],
+    "post_time": "13:00"
+  },
+  "carousel": {
+    "title": "Signs your website is stuck in 2014",
+    "style": "canvas",
+    "slides": [
+      {
+        "n": 1,
+        "headline": "Signs your website is stuck in *2014*",
+        "body": "Count how many you spot. No judgment. Okay, a little judgment."
+      },
+      {
+        "n": 2,
+        "headline": "The *marquee*",
+        "body": "Scrolling text announcing an offer that ended three Onams ago."
+      },
+      {
+        "n": 3,
+        "headline": "The *counter*",
+        "body": "\"You are visitor number 004521.\" Proud then. Suspicious now."
+      },
+      {
+        "n": 4,
+        "headline": "The *pinch*",
+        "body": "Customers have to zoom and drag sideways just to read your phone number."
+      },
+      {
+        "n": 5,
+        "headline": "The *slider*",
+        "body": "Five auto-sliding banners. Nobody waits for slide two. (Yes, we see the irony.)"
+      },
+      {
+        "n": 6,
+        "headline": "The *email*",
+        "body": "Contact us at a rediffmail address nobody has checked since the last World Cup."
+      },
+      {
+        "n": 7,
+        "headline": "The *brochure*",
+        "body": "\"Download our brochure.\" A giant PDF. On 4G. In a lift."
+      },
+      {
+        "n": 8,
+        "headline": "Spotted *three* or more?",
+        "body": "\"It still works, no?\" Sure. DM \"BUILD\" and let's make it 2027."
+      }
+    ],
+    "cta": "DM \"BUILD\"",
+    "caption": "Signs your website is stuck in 2014. How many did you spot?\nNo shame. Just a gentle nudge.\nThree or more? DM \"BUILD\".",
+    "hashtags": [
+      "#foundermemes",
+      "#webdesign",
+      "#websitetips",
+      "#smallbusinessindia",
+      "#zelexto",
+      "#kochi"
+    ],
+    "post_time": "09:00"
+  }
+}

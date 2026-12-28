@@ -1,0 +1,135 @@
+{
+  "date": "2027-01-12",
+  "weekday": "Tue",
+  "pillar": "PULSE",
+  "topic": "Coding agents write code now — what still needs humans (architecture, judgment, security, product taste)",
+  "trend_note": "Coding agents, agentic dev environments and 'vibe coding' are trending (TRENDS #3), and owners are hearing that 'AI can build my app for free'.",
+  "verify": "Coding-agent capabilities change month to month. Describe them generically, don't name tools or quote benchmarks, and if you add a news hook, re-check it within a week of posting.",
+  "reel": {
+    "title": "AI wrote it. Who fixes it?",
+    "style": "talking-head",
+    "existing_asset": "",
+    "hook": "AI wrote it. Who fixes it?",
+    "beats": [
+      {
+        "t": "0–1.5s",
+        "visual": "Founder at a desk. The laptop behind them shows code scrolling by itself.",
+        "text": "AI wrote it. Who fixes it?"
+      },
+      {
+        "t": "1.5–7s",
+        "visual": "Founder to camera, relaxed.",
+        "text": "Yes, coding agents write real code now.",
+        "vo": "Coding agents can write a lot of code now. We use them too."
+      },
+      {
+        "t": "7–13s",
+        "visual": "Split screen: a slick demo app on the left, an empty checklist on the right.",
+        "text": "A demo isn't a product.",
+        "vo": "But a demo that works once isn't a product your customers can trust."
+      },
+      {
+        "t": "13–20s",
+        "visual": "Four icons pop in one by one: blueprint, lock, test tube, scales.",
+        "text": "Architecture. Security. Testing. Judgment.",
+        "vo": "Someone still decides how it's built, keeps customer data safe, tests it properly and says no to bad ideas."
+      },
+      {
+        "t": "20–26s",
+        "visual": "Back to the founder, leaning in.",
+        "text": "AI speeds us up. Humans sign off.",
+        "vo": "AI makes us faster. A person is still responsible for what ships."
+      },
+      {
+        "t": "26–30s",
+        "visual": "End card.",
+        "text": "Send this to a founder."
+      }
+    ],
+    "cta": "Share with a founder",
+    "caption": "AI wrote the code. So who fixes it at 9 PM on a sale day?\nCoding agents are fast and we use them, but someone still owns architecture, security and testing.\nThe full breakdown is in today's carousel.\nSend this to a founder planning an AI-built app.",
+    "hashtags": [
+      "#webdevelopment",
+      "#appdevelopment",
+      "#aiagents",
+      "#startuplife",
+      "#zelexto",
+      "#kochi"
+    ],
+    "audio": "Quiet keyboard ambience and a minimal tech bed, with a soft glitch transition into beat 4.",
+    "post_time": "19:30"
+  },
+  "post": {
+    "layout": "terminal",
+    "headline": "AI writes code. Who's *responsible* for it?",
+    "subtext": "Writing code is getting automated. Owning it isn't.",
+    "visual": "A dark terminal window: '> agent: feature generated ✓' then '> tests: ?' then '> security review: ?' then '> who signs off: _' with a blinking violet cursor.",
+    "cta": "Link in bio",
+    "caption": "AI writes code. Someone still has to answer for it.\nWe use coding agents for speed, and senior people own every decision that ships.\nSee how we work: link in bio.",
+    "hashtags": [
+      "#webdevelopment",
+      "#aiagents",
+      "#developerlife",
+      "#nextjs",
+      "#zelexto"
+    ],
+    "post_time": "13:00"
+  },
+  "carousel": {
+    "title": "What coding agents can't do for you",
+    "style": "dark",
+    "slides": [
+      {
+        "n": 1,
+        "headline": "AI writes code. Humans still *ship* it.",
+        "body": "What coding agents do well, and what still needs an experienced builder."
+      },
+      {
+        "n": 2,
+        "headline": "Where AI *shines*",
+        "body": "Boilerplate, first drafts, repetitive screens, quick prototypes. Real speed, and we use it daily."
+      },
+      {
+        "n": 3,
+        "headline": "Architecture is a *decision*",
+        "body": "How data flows, what scales, what breaks later. AI suggests. Someone must choose."
+      },
+      {
+        "n": 4,
+        "headline": "Security needs an *owner*",
+        "body": "Logins, payments, customer data. Generated code can look right and still leak. Review it."
+      },
+      {
+        "n": 5,
+        "headline": "Tests prove it *works*",
+        "body": "Real phones, edge cases, failed UPI payments. A demo that works once proves nothing."
+      },
+      {
+        "n": 6,
+        "headline": "Taste is *human*",
+        "body": "Knowing what to leave out and what feels right to your customer. That's product judgment."
+      },
+      {
+        "n": 7,
+        "headline": "Someone must be *accountable*",
+        "body": "When it breaks at 9 PM on a sale day, who answers? Make sure it's a person."
+      },
+      {
+        "n": 8,
+        "headline": "Recap: AI builds *faster*",
+        "body": "Use AI for speed. Keep humans on architecture, security, testing and judgment. Save this."
+      }
+    ],
+    "cta": "Save this",
+    "caption": "Coding agents are real, fast and useful. They don't replace responsibility.\nHere's what still needs a human before your app goes live.\nSave this before you hire anyone, human or AI.",
+    "hashtags": [
+      "#aiagents",
+      "#webdevelopment",
+      "#appdevelopment",
+      "#smallbusinessindia",
+      "#zelexto",
+      "#kerala"
+    ],
+    "post_time": "09:00"
+  }
+}

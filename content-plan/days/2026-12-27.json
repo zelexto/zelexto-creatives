@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-27",
+  "weekday": "Sun",
+  "pillar": "STUDIO",
+  "topic": "What building in 2026 taught us (qualitative lessons, no stats)",
+  "trend_note": "Year-end reflection week. Our first year as a studio (est. 2026).",
+  "verify": "",
+  "reel": {
+    "title": "Five things 2026 taught us",
+    "style": "talking-head",
+    "existing_asset": "",
+    "hook": "Five things 2026 taught us",
+    "beats": [
+      {
+        "t": "0–1.5s",
+        "visual": "Founder at the studio desk in Kochi, laptop open, looking up to camera",
+        "text": "Five things 2026 taught us",
+        "vo": "Our first year as a studio. Here's what stuck."
+      },
+      {
+        "t": "1.5–6s",
+        "visual": "Founder to camera, caption bar",
+        "text": "1. Nobody wants a website. They want calls.",
+        "vo": "Owners don't buy pages. They buy enquiries."
+      },
+      {
+        "t": "6–11s",
+        "visual": "Cut to a phone loading a simple, fast page",
+        "text": "2. Fast beats fancy.",
+        "vo": "A clean page that loads quickly wins over heavy animation on a budget phone."
+      },
+      {
+        "t": "11–16s",
+        "visual": "Founder to camera",
+        "text": "3. Ship the small version first.",
+        "vo": "Launch, learn, then add."
+      },
+      {
+        "t": "16–21s",
+        "visual": "Screen-record of a coding agent writing code, then a human reviewing it",
+        "text": "4. AI does the boring part. Not the thinking."
+      },
+      {
+        "t": "21–26s",
+        "visual": "Phone with WhatsApp Business chats",
+        "text": "5. In Kerala, WhatsApp is the CRM.",
+        "vo": "Build around it, not against it."
+      },
+      {
+        "t": "26–30s",
+        "visual": "CTA card",
+        "text": "Building in 2027? DM \"BUILD\"."
+      }
+    ],
+    "cta": "DM \"BUILD\"",
+    "caption": "Five things our first year of building taught us.\nNo numbers, no hype, just what we'd tell a friend starting out.\nAll six lessons in today's carousel.\nBuilding something in 2027? DM \"BUILD\".",
+    "hashtags": [
+      "#zelexto",
+      "#kochi",
+      "#startuplife",
+      "#webdevelopment",
+      "#appdevelopment",
+      "#developerlife"
+    ],
+    "audio": "Founder's natural voice; low lo-fi bed underneath",
+    "post_time": "11:00"
+  },
+  "post": {
+    "layout": "Statement",
+    "headline": "Thank you for our *first* year.",
+    "subtext": "To everyone who asked a question, shared a post or trusted us with a build. MMXXVI, done. MMXXVII, ready.",
+    "visual": "Warm canvas paper with a handwritten-style note, a small MMXXVI → MMXXVII stamp and the Kochi coordinates 09°56′N · 76°15′E.",
+    "cta": "Link in bio",
+    "caption": "Thank you for our first year.\nWe started Zelexto in 2026 to build things that actually work for businesses here. You made it a real year.\nSee what we built: link in bio.",
+    "hashtags": [
+      "#zelexto",
+      "#kochi",
+      "#kerala",
+      "#startuplife",
+      "#webdevelopment"
+    ],
+    "post_time": "13:00"
+  },
+  "carousel": {
+    "title": "What building in 2026 taught us",
+    "style": "dark",
+    "slides": [
+      {
+        "n": 1,
+        "headline": "What building in 2026 *taught* us",
+        "body": "Our first year as a studio. Six lessons, no hype."
+      },
+      {
+        "n": 2,
+        "headline": "Start with the *outcome*",
+        "body": "Nobody wants \"a website\". They want bookings, calls or orders. We now ask that first."
+      },
+      {
+        "n": 3,
+        "headline": "Fast beats *fancy*",
+        "body": "A clean page that loads quickly beats a heavy animation that stutters on a budget phone."
+      },
+      {
+        "n": 4,
+        "headline": "Ship the *small* version",
+        "body": "Launch the core, learn from real customers, then add. Big-bang launches hide problems."
+      },
+      {
+        "n": 5,
+        "headline": "AI is a *tool*, not a plan",
+        "body": "Coding agents speed up the boring parts. Architecture, security and judgment still need people."
+      },
+      {
+        "n": 6,
+        "headline": "WhatsApp is the *real* CRM",
+        "body": "Most enquiries end up there anyway. Build around it, not against it."
+      },
+      {
+        "n": 7,
+        "headline": "Write it *down*",
+        "body": "Clear scope, milestones and sign-off at each stage. It saves both sides from surprises."
+      },
+      {
+        "n": 8,
+        "headline": "Building in *2027*?",
+        "body": "Bring the outcome, we'll pick the tools. Book a free consultation."
+      }
+    ],
+    "cta": "Book a free consultation",
+    "caption": "Six things our first year of building taught us.\nMost of them aren't about code.\nPlanning a build for 2027? Book a free consultation.",
+    "hashtags": [
+      "#zelexto",
+      "#webdevelopment",
+      "#appdevelopment",
+      "#startuplife",
+      "#smallbusinessindia",
+      "#aiautomation"
+    ],
+    "post_time": "09:00"
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-18",
+  "weekday": "Fri",
+  "pillar": "SEO",
+  "topic": "5 SEO basics every website must ship with (meta, sitemap, schema, speed, Google Business Profile)",
+  "trend_note": "Google's guidance treats AI-search optimisation as part of SEO, so the basics still matter as AI answers spread.",
+  "verify": "Confirm which of these five Zelexto includes by default (the package says \"basic on-page SEO\"); if Google Business Profile setup is not included, keep it framed as advice, not as part of the offer.",
+  "reel": {
+    "title": "Launched. Invisible.",
+    "style": "motion-graphic",
+    "existing_asset": "",
+    "hook": "Your new website is invisible.",
+    "beats": [
+      {
+        "t": "0–1.5s",
+        "visual": "Confetti and \"WE'RE LIVE!\" over a shiny CONCEPT site. Confetti freezes, colour drains to grey.",
+        "text": "Your new website is invisible.",
+        "vo": ""
+      },
+      {
+        "t": "1.5–7s",
+        "visual": "Google search for the business name: no result. A tumbleweed rolls across the results page.",
+        "text": "Launched. But Google doesn't *know*.",
+        "vo": "Launching a site doesn't tell Google anything."
+      },
+      {
+        "t": "7–19s",
+        "visual": "Five tiles flip in fast: Meta titles · Sitemap · Schema · Speed · Google Business Profile. Each gets a lime tick.",
+        "text": "5 basics. Ship them at launch.",
+        "vo": "Titles, a sitemap, schema, speed and your Google profile. On day one, not \"later\"."
+      },
+      {
+        "t": "19–25s",
+        "visual": "Colour returns. The site appears in search results and on a map pin in Kochi. Label: CONCEPT.",
+        "text": "Now they can find you.",
+        "vo": ""
+      },
+      {
+        "t": "25–29s",
+        "visual": "End card with a bookmark icon.",
+        "text": "Save this before your launch",
+        "vo": ""
+      }
+    ],
+    "cta": "Save this",
+    "caption": "Your new website might be invisible to Google.\nRanking starts at launch, not 'later'.\n5 basics, explained in today's carousel.\nSave this before you go live.",
+    "hashtags": [
+      "#seo",
+      "#localseo",
+      "#websitetips",
+      "#webdevelopment",
+      "#smallbusinessindia",
+      "#zelexto"
+    ],
+    "audio": "Party horn and confetti pop, then a sad trombone-style drop to silence, then an upbeat build as the ticks land.",
+    "post_time": "19:30"
+  },
+  "post": {
+    "layout": "404",
+    "headline": "Launched last year. Still not on *Google*.",
+    "subtext": "Ranking starts at launch, not later.",
+    "visual": "Big \"404\" in outline type. Below it a fake search bar with the business name and \"No results found\". Small mono caption: \"Page not found (by your customers)\".",
+    "cta": "DM \"AUDIT\"",
+    "caption": "Launched a website and still can't find it on Google?\nUsually it's the basics that were skipped at launch.\nDM \"AUDIT\" and we'll tell you what's missing.",
+    "hashtags": [
+      "#seo",
+      "#localseo",
+      "#googlebusinessprofile",
+      "#websitetips",
+      "#zelexto",
+      "#kochi"
+    ],
+    "post_time": "13:00"
+  },
+  "carousel": {
+    "title": "5 SEO basics every website must ship with",
+    "style": "canvas",
+    "slides": [
+      {
+        "n": 1,
+        "headline": "5 SEO basics every site must *ship* with",
+        "body": "If your developer skipped these, Google is guessing about you."
+      },
+      {
+        "n": 2,
+        "headline": "1. Meta *titles*",
+        "body": "Each page gets a clear title and description. \"Home\" is not a title. \"Dental clinic in Kakkanad\" is."
+      },
+      {
+        "n": 3,
+        "headline": "2. A *sitemap*",
+        "body": "A list of your pages, submitted to Google Search Console, so nothing important gets missed."
+      },
+      {
+        "n": 4,
+        "headline": "3. *Schema* markup",
+        "body": "Structured data that says your business type, address, hours and services in a language search engines read."
+      },
+      {
+        "n": 5,
+        "headline": "4. *Speed*",
+        "body": "Compressed images, clean code, fast hosting. Test it on a normal phone on mobile data."
+      },
+      {
+        "n": 6,
+        "headline": "5. Google Business *Profile*",
+        "body": "Correct category, hours, photos and a link to your site. It powers \"near me\" searches."
+      },
+      {
+        "n": 7,
+        "headline": "Why at *launch*?",
+        "body": "Fixing it later means months of Google learning the wrong things about you. Start right."
+      },
+      {
+        "n": 8,
+        "headline": "Ship it *found*.",
+        "body": "Titles, sitemap, schema, speed, profile. Comment \"LAUNCH\" for the checklist."
+      }
+    ],
+    "cta": "Comment \"LAUNCH\" for the checklist",
+    "caption": "5 SEO basics every website should launch with.\nSkip them and Google has to guess about your business.\nComment \"LAUNCH\" for the pre-launch checklist.",
+    "hashtags": [
+      "#seo",
+      "#localseo",
+      "#googlebusinessprofile",
+      "#websitetips",
+      "#webdevelopment",
+      "#zelexto",
+      "#smallbusinessindia",
+      "#kerala"
+    ],
+    "post_time": "09:00"
+  }
+}

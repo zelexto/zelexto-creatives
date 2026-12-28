@@ -1,0 +1,135 @@
+{
+  "date": "2027-01-26",
+  "weekday": "Tue",
+  "pillar": "FESTIVE",
+  "topic": "Republic Day: built in India for the world — plus DPDP Act basics: consent and customer data on your website (verify current rules before posting)",
+  "trend_note": "Republic Day marks the Constitution of India coming into force on 26 January 1950. A day about rights is a natural moment to talk about customers' data rights under India's DPDP Act.",
+  "verify": "DPDP Act: the Digital Personal Data Protection Act, 2023 and its Rules are being phased in. Confirm which obligations are in force on 26 Jan 2027 and that the carousel wording (notice, consent, purpose, minimal data, safeguards, contact for requests) still matches before posting. General information only, not legal advice. Follow the Flag Code: no national flag or emblem on promotional graphics.",
+  "reel": {
+    "title": "Built in India. Built for anywhere.",
+    "style": "motion-graphic",
+    "existing_asset": "",
+    "hook": "Built in Kochi. Used anywhere.",
+    "beats": [
+      {
+        "t": "0–1.5s",
+        "visual": "Slow sunrise over a Kochi skyline silhouette; subtle saffron, white and green accent lines (no flag, no emblem).",
+        "text": "Built in Kochi. Used anywhere."
+      },
+      {
+        "t": "1.5–8s",
+        "visual": "Text fades in over calm motion.",
+        "text": "Happy Republic Day",
+        "vo": "Happy Republic Day from all of us at Zelexto."
+      },
+      {
+        "t": "8–15s",
+        "visual": "Quick montage of simple line icons: UPI tick, a shop, a phone app, a globe.",
+        "text": "Indian businesses run on great tech",
+        "vo": "India pays by UPI, sells on WhatsApp and builds products the world uses."
+      },
+      {
+        "t": "15–22s",
+        "visual": "A small business website on a phone, then the same site on a laptop with a world map softly behind it. 'CONCEPT' tag.",
+        "text": "Your business deserves world-class too",
+        "vo": "Every Indian business, big or small, deserves software that's world-class."
+      },
+      {
+        "t": "22–28s",
+        "visual": "Line art of a padlock over a contact form.",
+        "text": "Today's carousel: your customers' data rights",
+        "vo": "And on a day about rights, today's carousel covers your customers' data rights."
+      },
+      {
+        "t": "28–31s",
+        "visual": "Zelexto logo, calm end card.",
+        "text": "Link in bio"
+      }
+    ],
+    "cta": "Link in bio",
+    "caption": "Happy Republic Day from Kochi.\nBuilt in India, used anywhere: Indian businesses deserve world-class software.\nOn a day about rights, today's carousel covers DPDP basics for your website.\nLink in bio.",
+    "hashtags": [
+      "#republicday",
+      "#makeinindia",
+      "#zelexto",
+      "#kochi",
+      "#kerala",
+      "#smallbusinessindia"
+    ],
+    "audio": "Gentle, dignified instrumental (strings or veena-inspired, licensed); no comedic sounds.",
+    "post_time": "19:30"
+  },
+  "post": {
+    "layout": "Statement",
+    "headline": "Happy *Republic* Day",
+    "subtext": "Celebrating the Constitution that guides us all. From the Zelexto team in Kochi.",
+    "visual": "Clean, calm Statement layout on canvas. Headline centred, a thin saffron-white-green accent line beneath (no flag, no Ashoka Chakra, no emblem). Small Zelexto mark at the bottom.",
+    "cta": "Share with a founder",
+    "caption": "Happy Republic Day from all of us at Zelexto, Kochi.\nToday we celebrate the Constitution, and everyone building something in India.\nShare this with a founder who's building here.",
+    "hashtags": [
+      "#republicday",
+      "#republicday2027",
+      "#zelexto",
+      "#kochi",
+      "#kerala"
+    ],
+    "post_time": "13:00"
+  },
+  "carousel": {
+    "title": "DPDP basics for your website",
+    "style": "canvas",
+    "slides": [
+      {
+        "n": 1,
+        "headline": "Your customers have data *rights*",
+        "body": "India's DPDP Act covers personal data you collect online. Here are the basics. General information, not legal advice."
+      },
+      {
+        "n": 2,
+        "headline": "What counts as *personal* data",
+        "body": "Names, phone numbers, emails, addresses: everything your forms, bookings and WhatsApp chats collect about a person."
+      },
+      {
+        "n": 3,
+        "headline": "Ask with clear *consent*",
+        "body": "A plain-language notice: what you collect, why, and how to withdraw. No pre-ticked boxes, no fine-print tricks."
+      },
+      {
+        "n": 4,
+        "headline": "Collect *less*",
+        "body": "Only ask for what you'll actually use. Booking a table doesn't need a date of birth."
+      },
+      {
+        "n": 5,
+        "headline": "Stick to the stated *purpose*",
+        "body": "Collected a number for appointment reminders? Don't quietly add it to promo blasts."
+      },
+      {
+        "n": 6,
+        "headline": "Protect what you *keep*",
+        "body": "HTTPS, access only for staff who need it, and delete data you no longer need."
+      },
+      {
+        "n": 7,
+        "headline": "Give people a *contact*",
+        "body": "A clear way to ask questions, correct their details or withdraw consent, and someone who actually replies."
+      },
+      {
+        "n": 8,
+        "headline": "Rules are phasing in: *check* yours",
+        "body": "Confirm current requirements with a qualified legal professional. Save this and review your website forms this week."
+      }
+    ],
+    "cta": "Save this",
+    "caption": "On Republic Day, a quick look at your customers' data rights.\nDPDP basics for your website: consent, less data, clear purpose, protection and a contact for requests.\nRules are being phased in, so confirm current requirements with a legal professional. This is not legal advice.\nSave this and review your forms this week.",
+    "hashtags": [
+      "#dpdpact",
+      "#dataprivacy",
+      "#websitetips",
+      "#smallbusinessindia",
+      "#zelexto",
+      "#kerala"
+    ],
+    "post_time": "09:00"
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "date": "2026-12-17",
+  "pillar": "BUILD",
+  "title": "Your website could feel like this",
+  "scenes": [
+    {
+      "type": "phone",
+      "dur": 3.4,
+      "title": "Imagine your website | felt like *this.*",
+      "titleSize": 100,
+      "site": {
+        "style": "clean",
+        "accent": "#6C4CF5",
+        "blocks": [
+          {
+            "type": "nav",
+            "brand": "Fort *Roast*",
+            "links": [
+              "Menu"
+            ]
+          },
+          {
+            "type": "hero",
+            "title": "Slow coffee, | *fast* mornings.",
+            "sub": "A café in Fort Kochi.",
+            "cta": "See the menu",
+            "size": 50
+          },
+          {
+            "type": "img",
+            "h": 300,
+            "src": "photos/coffee.jpg"
+          },
+          {
+            "type": "sec",
+            "text": "Menu"
+          },
+          {
+            "type": "cards",
+            "items": [
+              {
+                "img": "photos/window-coffee.jpg",
+                "label": "Filter coffee"
+              },
+              {
+                "img": "photos/morning.jpg",
+                "label": "Cold brew"
+              }
+            ]
+          }
+        ]
+      },
+      "scroll": [
+        {
+          "to": 260,
+          "at": 0.6,
+          "dur": 2.2
+        }
+      ],
+      "concept": true
+    },
+    {
+      "type": "phone",
+      "dur": 5.0,
+      "tr": "push",
+      "title": "Motion tied to your *scroll.*",
+      "site": {
+        "style": "clean",
+        "accent": "#6C4CF5",
+        "blocks": [
+          {
+            "type": "nav",
+            "brand": "Fort *Roast*",
+            "links": [
+              "Menu"
+            ]
+          },
+          {
+            "type": "img",
+            "h": 240,
+            "src": "photos/coffee.jpg"
+          },
+          {
+            "type": "sec",
+            "text": "Menu"
+          },
+          {
+            "type": "cards",
+            "items": [
+              {
+                "img": "photos/window-coffee.jpg",
+                "label": "Filter coffee"
+              },
+              {
+                "img": "photos/morning.jpg",
+                "label": "Cold brew"
+              }
+            ]
+          },
+          {
+            "type": "cards",
+            "items": [
+              {
+                "img": "photos/loft.jpg",
+                "label": "Banana bread"
+              },
+              {
+                "img": "photos/sofa.jpg",
+                "label": "Latte"
+              }
+            ]
+          },
+          {
+            "type": "img",
+            "h": 260,
+            "src": "photos/window-coffee.jpg"
+          },
+          {
+            "type": "foot",
+            "text": "Fort Roast · Fort Kochi"
+          }
+        ]
+      },
+      "scroll": [
+        {
+          "to": 420,
+          "at": 0.4,
+          "dur": 2.0
+        },
+        {
+          "to": 900,
+          "at": 2.6,
+          "dur": 2.0
+        }
+      ],
+      "vo": "This is scroll-driven animation. The page moves as you move.",
+      "voAt": 0.4,
+      "concept": true
+    },
+    {
+      "type": "versus",
+      "dur": 5.4,
+      "tr": "whip",
+      "title": "Pages that *flow* | into each other.",
+      "left": {
+        "label": "Flash",
+        "items": [
+          "Screen blinks white",
+          "Page reloads",
+          "You lose your place"
+        ]
+      },
+      "right": {
+        "label": "Flow",
+        "items": [
+          "Card grows into the page",
+          "Nothing blinks",
+          "You keep your place"
+        ]
+      },
+      "winner": "right",
+      "winAt": 3.0,
+      "vo": "And page changes that flow instead of flash.",
+      "voAt": 0.4
+    },
+    {
+      "type": "code",
+      "dur": 5.6,
+      "tr": "zoom",
+      "file": "menu.css",
+      "title": "Built into the browser. | Still *fast.*",
+      "lines": [
+        ".menu-card {",
+        "  animation: reveal linear both;",
+        "  animation-timeline: scroll();",
+        "}",
+        "",
+        "::view-transition-group(card) {",
+        "  animation-duration: 0.4s;",
+        "}"
+      ],
+      "at": 0.5,
+      "cps": 40,
+      "result": {
+        "text": "No extra JavaScript library",
+        "icon": "bolt",
+        "at": 4.3
+      },
+      "vo": "Modern browsers do this natively, so it doesn't have to slow you down.",
+      "voAt": 0.4
+    },
+    {
+      "type": "checklist",
+      "dur": 5.0,
+      "tr": "circle",
+      "title": "And calm for those | who *need* it.",
+      "cardTitle": "Reduce motion · on",
+      "items": [
+        "Scroll effects pause",
+        "Pages use simple fades",
+        "Content stays the same"
+      ],
+      "size": 44,
+      "at": 0.6,
+      "gap": 1.0,
+      "vo": "Done right, it respects people who prefer less motion.",
+      "voAt": 0.4
+    }
+  ],
+  "end": {
+    "tag": "Move *smart.*",
+    "cta": "Link in bio",
+    "icon": "link",
+    "dur": 4.4
+  }
+}

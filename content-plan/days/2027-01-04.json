@@ -1,0 +1,133 @@
+{
+  "date": "2027-01-04",
+  "weekday": "Mon",
+  "pillar": "MYTH",
+  "topic": "\"My Instagram page is enough\": owned vs rented platforms",
+  "trend_note": "First working Monday of the year; good moment to challenge a habit.",
+  "verify": "",
+  "reel": {
+    "title": "Myth: my Instagram page is enough",
+    "style": "talking-head",
+    "existing_asset": "",
+    "hook": "Your Instagram page isn't yours.",
+    "beats": [
+      {
+        "t": "0–1.5s",
+        "visual": "Founder holds up a phone showing an Instagram profile, then flips it face-down",
+        "text": "Your Instagram page isn't yours."
+      },
+      {
+        "t": "1.5–6s",
+        "visual": "Founder to camera; MYTH stamp appears",
+        "text": "Myth: \"My Instagram page is enough\"",
+        "vo": "I hear this every week."
+      },
+      {
+        "t": "6–11s",
+        "visual": "Animation: a house labelled \"Your business\" sits on land labelled \"Rented\"",
+        "text": "Reality: you're renting the space",
+        "vo": "The platform sets the rules, and the reach."
+      },
+      {
+        "t": "11–16s",
+        "visual": "A profile screen flickers to \"Account restricted\"",
+        "text": "Hacked or restricted = closed overnight"
+      },
+      {
+        "t": "16–21s",
+        "visual": "Search bar: \"dentist near me\" → results show websites and Business Profiles",
+        "text": "Searchers want prices, hours, booking"
+      },
+      {
+        "t": "21–26s",
+        "visual": "Arrow from an Instagram post to a website booking page",
+        "text": "Use Instagram to send people home"
+      },
+      {
+        "t": "26–30s",
+        "visual": "CTA card",
+        "text": "Comment \"OWN\" for the checklist."
+      }
+    ],
+    "cta": "Comment \"OWN\" for the checklist",
+    "caption": "Your Instagram page isn't yours. You're renting it.\nInstagram is great for discovery. It's a risky place to keep your whole business.\nComment \"OWN\" for our owned-vs-rented checklist.",
+    "hashtags": [
+      "#smallbusinessindia",
+      "#webdevelopment",
+      "#localseo",
+      "#zelexto",
+      "#kochi",
+      "#websitetips"
+    ],
+    "audio": "Founder's natural voice; low tension bed; stamp SFX on MYTH",
+    "post_time": "19:30"
+  },
+  "post": {
+    "layout": "chat",
+    "headline": "A DM is not a *storefront*.",
+    "subtext": "\"Price?\" \"DM.\" \"Hours?\" \"DM.\" \"Location?\" \"DM.\" A website answers all three while you sleep.",
+    "visual": "An Instagram-style DM thread of stacked bubbles asking the same questions, ending with the customer's \"Seen\" and no reply.",
+    "cta": "Share with a founder",
+    "caption": "A DM is not a storefront.\nIf every customer has to message you to learn your price, some won't bother.\nShare with a founder who's answering \"price?\" for the fiftieth time today.",
+    "hashtags": [
+      "#foundermemes",
+      "#smallbusinessindia",
+      "#webdesign",
+      "#zelexto",
+      "#kerala"
+    ],
+    "post_time": "13:00"
+  },
+  "carousel": {
+    "title": "Instagram is rented land",
+    "style": "canvas",
+    "slides": [
+      {
+        "n": 1,
+        "headline": "\"My Instagram page is *enough*\"",
+        "body": "Myth. Here's why your business needs a home you own."
+      },
+      {
+        "n": 2,
+        "headline": "You don't own the *account*",
+        "body": "Hacks, policy changes or restrictions can cut you off overnight. Your website and domain are yours."
+      },
+      {
+        "n": 3,
+        "headline": "Reach is *rented*",
+        "body": "The algorithm decides who sees each post. Your website is there whenever someone looks for you."
+      },
+      {
+        "n": 4,
+        "headline": "Search needs a *site*",
+        "body": "Google and AI answers lean on clear web pages to answer \"best clinic near me\"."
+      },
+      {
+        "n": 5,
+        "headline": "DMs don't *scale*",
+        "body": "Answering \"price?\" all day is a job. A page with prices and a booking button does it automatically."
+      },
+      {
+        "n": 6,
+        "headline": "Trust needs an *address*",
+        "body": "Your own domain, email, location and policies signal a business that will still be here next year."
+      },
+      {
+        "n": 7,
+        "headline": "Instagram for discovery. Website for *decisions*.",
+        "body": "Every post should point somewhere you own. Book a free consultation."
+      }
+    ],
+    "cta": "Book a free consultation",
+    "caption": "\"My Instagram page is enough.\" It isn't, and here's why.\nUse Instagram for discovery and your website for decisions.\nReady to build a home you own? Book a free consultation.",
+    "hashtags": [
+      "#smallbusinessindia",
+      "#webdevelopment",
+      "#seo",
+      "#localseo",
+      "#zelexto",
+      "#kochi"
+    ],
+    "post_time": "09:00"
+  }
+}

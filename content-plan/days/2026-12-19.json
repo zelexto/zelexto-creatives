@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-19",
+  "weekday": "Sat",
+  "pillar": "FUN",
+  "topic": "Things business owners say about their website",
+  "trend_note": "",
+  "verify": "",
+  "reel": {
+    "title": "Things owners say about their website",
+    "style": "meme/skit",
+    "existing_asset": "",
+    "hook": "Things owners say about their website",
+    "beats": [
+      {
+        "t": "0–1.5s",
+        "visual": "Owner (actor) behind a shop counter, proudly pointing at a phone. Caption slams in.",
+        "text": "Things owners say about their website",
+        "vo": ""
+      },
+      {
+        "t": "1.5–6s",
+        "visual": "Owner, confident: \"Website is there. My cousin made it in 2016.\" Cut to a site with a visitor counter and a \"Happy Onam 2019\" banner.",
+        "text": "\"Website is there.\"",
+        "vo": ""
+      },
+      {
+        "t": "6–11s",
+        "visual": "Owner: \"Customers don't check website, they just call.\" Phone rings. Customer: \"Saw your site, is this number still working?\"",
+        "text": "\"Nobody checks the website.\"",
+        "vo": ""
+      },
+      {
+        "t": "11–16s",
+        "visual": "Owner: \"Our price list is on the website.\" Zoom: a blurry photo of a handwritten board, sideways.",
+        "text": "\"Price is on the *website*.\"",
+        "vo": ""
+      },
+      {
+        "t": "16–22s",
+        "visual": "Owner pinches to zoom and squints at his own site: \"Font is little small but okay.\"",
+        "text": "\"Little small but okay.\"",
+        "vo": ""
+      },
+      {
+        "t": "22–27s",
+        "visual": "Owner looks at camera, slowly realises. Freeze frame. Ink end card with a bookmark icon.",
+        "text": "Which one is you? Save this",
+        "vo": ""
+      }
+    ],
+    "cta": "Save this",
+    "caption": "Things business owners say about their website. No judgement, we've heard them all.\nWhich one have you said?\nSave this and fix one before the new year.",
+    "hashtags": [
+      "#foundermemes",
+      "#clientlife",
+      "#smallbusinessindia",
+      "#developerlife",
+      "#kerala",
+      "#zelexto"
+    ],
+    "audio": "Sitcom-style comic stings between lines, light laugh SFX, freeze-frame record scratch at the end.",
+    "post_time": "11:00"
+  },
+  "post": {
+    "layout": "Impact",
+    "headline": "It works on my *phone*.",
+    "subtext": "Your customers have 400 other phones.",
+    "visual": "Meme photo: owner holding a new flagship phone, smiling, site looks perfect. Inset bottom right: the same site on an old budget Android, layout broken, button off-screen. Big Impact-style caption on top.",
+    "cta": "Share with a founder",
+    "caption": "\"It works on my phone.\" Every owner, at some point.\nYour customers use budget Androids, old iPhones and slow data. A good site works on all of them.\nShare with a founder who needs to hear this.",
+    "hashtags": [
+      "#foundermemes",
+      "#developerlife",
+      "#websitetips",
+      "#smallbusinessindia",
+      "#zelexto"
+    ],
+    "post_time": "13:00"
+  },
+  "carousel": {
+    "title": "Things owners say (and what it really means)",
+    "style": "dark",
+    "slides": [
+      {
+        "n": 1,
+        "headline": "Things owners say about their *website*",
+        "body": "And what it really means. Swipe if you dare."
+      },
+      {
+        "n": 2,
+        "headline": "\"Website is *there*.\"",
+        "body": "Translation: a nephew made it in 2016 and nobody has the login."
+      },
+      {
+        "n": 3,
+        "headline": "\"Customers just *call*.\"",
+        "body": "Translation: the ones who visited the site and left never got the chance to."
+      },
+      {
+        "n": 4,
+        "headline": "\"Price is on *Instagram*.\"",
+        "body": "Translation: in a story highlight from last Diwali, under \"New\"."
+      },
+      {
+        "n": 5,
+        "headline": "\"Send menu\" → 43 *photos*",
+        "body": "Translation: the customer gave up at photo 12 and ordered from the place with a website."
+      },
+      {
+        "n": 6,
+        "headline": "\"We'll update it *later*.\"",
+        "body": "Translation: the 2019 Onam offer is still live. Customers keep asking for it."
+      },
+      {
+        "n": 7,
+        "headline": "\"It works on my *phone*.\"",
+        "body": "Translation: it doesn't work on theirs."
+      },
+      {
+        "n": 8,
+        "headline": "Said one? No *judgement*.",
+        "body": "We've heard them all. DM \"AUDIT\" and we'll tell you which ones your site is saying."
+      }
+    ],
+    "cta": "DM \"AUDIT\"",
+    "caption": "Things business owners say about their website, translated.\nWe've heard every one of these. Some from our own families.\nDM \"AUDIT\" and we'll check what your site is really saying.",
+    "hashtags": [
+      "#foundermemes",
+      "#clientlife",
+      "#startuplife",
+      "#smallbusinessindia",
+      "#kochi",
+      "#zelexto"
+    ],
+    "post_time": "09:00"
+  }
+}

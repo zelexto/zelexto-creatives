@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-18",
+  "pillar": "SEO",
+  "title": "Launched. Invisible.",
+  "scenes": [
+    { "type": "hook", "dur": 2.8, "label": "We're live!", "labelDot": true,
+      "text": "Your new website | is *invisible.*", "size": 150, "punch": true,
+      "under": { "type": "browser", "url": "kochibloom.in", "dim": 0.22, "blur": 0,
+        "site": { "style": "glossy", "blocks": [
+          { "type": "nav", "brand": "Kochi *Bloom*", "links": ["Shop", "Order"] },
+          { "type": "hero", "title": "We're *live!*", "sub": "Fresh flowers, delivered across Kochi.", "cta": "Order now" },
+          { "type": "img", "h": 360, "src": "photos/dawn.jpg" }
+        ] } },
+      "concept": true, "sfx": [ { "t": 0.05, "k": "pop" }, { "t": 1.6, "k": "scratch" } ] },
+    { "type": "search", "dur": 5.2, "tr": "whip", "title": "Launched. But Google | doesn't *know.*",
+      "query": "kochi bloom florist", "at": 0.3, "cps": 30,
+      "results": [ { "title": "Florists in Kochi: directory listing", "url": "directory.example" }, { "title": "Flower delivery near Kakkanad", "url": "listings.example" } ],
+      "vo": "Launching a site doesn't tell Google anything.", "voAt": 1.6, "concept": "Concept UI" },
+    { "type": "checklist", "dur": 8.0, "tr": "push", "title": "5 basics. Ship them | at *launch.*", "cardTitle": "Launch-day SEO",
+      "items": ["Meta titles", "Sitemap", "Schema markup", "Speed", "Google Business Profile"],
+      "size": 46, "at": 0.6, "gap": 1.15,
+      "vo": "Titles, a sitemap, schema, speed and your Google profile. On day one, not \"later\".", "voAt": 0.5 },
+    { "type": "search", "dur": 5.4, "tr": "circle", "title": "Now they can *find* you.",
+      "query": "florist in kochi open today", "at": 0.2, "cps": 40, "answerAt": 1.3,
+      "answer": { "label": "AI answer", "text": "Kochi Bloom delivers fresh flowers across Kochi and is open today.", "sources": ["kochibloom.in", "Maps listing · Kochi"] },
+      "results": [ { "title": "Kochi Bloom · Florist in Kochi", "url": "kochibloom.in" }, { "title": "Kochi Bloom on Maps", "url": "maps listing" } ],
+      "zoomAt": 3.0, "zoom": 1.12, "concept": true },
+    { "type": "carousel", "dur": 4.4, "tr": "zoom", "title": "5 basics, explained | in today's *carousel.*",
+      "slides": [ { "headline": "5 SEO basics every site must *ship* with", "body": "Ranking starts at launch, not later." }, { "headline": "1. Meta *titles*" }, { "headline": "2. A *sitemap*" } ],
+      "total": 8, "saveAt": 1.6, "vo": "Save this before you go live.", "voAt": 0.8 }
+  ],
+  "end": { "tag": "Ship it *found.*", "cta": "Save this", "icon": "bookmark", "dur": 4.4 }
+}

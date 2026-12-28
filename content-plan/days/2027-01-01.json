@@ -1,0 +1,133 @@
+{
+  "date": "2027-01-01",
+  "weekday": "Fri",
+  "pillar": "FESTIVE",
+  "topic": "New Year website checklist for 2027",
+  "trend_note": "New Year's Day. Resolution energy; owners are open to \"fix it this month\" messages.",
+  "verify": "",
+  "reel": {
+    "title": "Your 2027 website checklist",
+    "style": "motion-graphic",
+    "existing_asset": "",
+    "hook": "Your 2027 website checklist. 30 seconds.",
+    "beats": [
+      {
+        "t": "0–1.5s",
+        "visual": "Confetti burst; a checklist card flies in",
+        "text": "Your 2027 website checklist. 30 seconds."
+      },
+      {
+        "t": "1.5–7s",
+        "visual": "Checkbox ticks with a phone loading quickly on mobile data",
+        "text": "☑ Loads fast on mobile data"
+      },
+      {
+        "t": "7–13s",
+        "visual": "Footer year flips from 2024 to 2027",
+        "text": "☑ Footer, prices and hours updated"
+      },
+      {
+        "t": "13–19s",
+        "visual": "WhatsApp, call and map buttons glow and tick",
+        "text": "☑ Every button reaches a real person"
+      },
+      {
+        "t": "19–25s",
+        "visual": "Google Business Profile card fills up: hours, photos, services",
+        "text": "☑ Google profile complete"
+      },
+      {
+        "t": "25–30s",
+        "visual": "Happy New Year type with confetti; CTA card",
+        "text": "Happy 2027. Save this checklist."
+      }
+    ],
+    "cta": "Save this",
+    "caption": "Your 2027 website checklist, in 30 seconds.\nFour ticks to start the year with a site that works as hard as you.\nFull six-point list in today's carousel. Save this.\nHappy New Year from Kochi.",
+    "hashtags": [
+      "#newyear2027",
+      "#websitetips",
+      "#localseo",
+      "#smallbusinessindia",
+      "#zelexto",
+      "#kochi"
+    ],
+    "audio": "Bright celebratory instrumental; pop SFX on each tick",
+    "post_time": "19:30"
+  },
+  "post": {
+    "layout": "search",
+    "headline": "2027 resolution: get *found*.",
+    "subtext": "Not \"post more\". Be easy to find, easy to trust and easy to contact. Happy New Year from Kochi.",
+    "visual": "A search bar typing \"best clinic near me\" while confetti settles into the shape of a map pin.",
+    "cta": "Book a free consultation",
+    "caption": "2027 resolution: get found.\nWhen someone searches \"near me\", make sure it's you they find and trust.\nHappy New Year. Book a free consultation when you're back at work.",
+    "hashtags": [
+      "#newyear2027",
+      "#localseo",
+      "#googlebusinessprofile",
+      "#seo",
+      "#zelexto",
+      "#kerala"
+    ],
+    "post_time": "13:00"
+  },
+  "carousel": {
+    "title": "Your 2027 website checklist",
+    "style": "dark",
+    "slides": [
+      {
+        "n": 1,
+        "headline": "Your 2027 website *checklist*",
+        "body": "Start the year with a site that works as hard as you do. Tick as you go."
+      },
+      {
+        "n": 2,
+        "headline": "*Fast* on mobile",
+        "body": "Test on mobile data. Compress big images and drop anything that makes the first screen wait."
+      },
+      {
+        "n": 3,
+        "headline": "Contact in *one* tap",
+        "body": "WhatsApp, call and directions on every page, going to numbers you actually answer."
+      },
+      {
+        "n": 4,
+        "headline": "Info that's *current*",
+        "body": "Prices, hours, menus, team, footer year. If it changed in 2026, update it today."
+      },
+      {
+        "n": 5,
+        "headline": "Profile that's *complete*",
+        "body": "Google Business Profile: category, hours, photos, services and replies to reviews."
+      },
+      {
+        "n": 6,
+        "headline": "Pages AI can *read*",
+        "body": "Clear headings, plain answers to common questions and structured data help AI search quote you."
+      },
+      {
+        "n": 7,
+        "headline": "*Secure* and backed up",
+        "body": "Padlock valid, updates applied, backups running. Know who to call if it breaks."
+      },
+      {
+        "n": 8,
+        "headline": "Happy *2027*",
+        "body": "Ticked all six? Brilliant. Want the printable version? Comment \"2027\" for the checklist."
+      }
+    ],
+    "cta": "Comment \"2027\" for the checklist",
+    "caption": "Happy New Year. Here's the only resolution your website needs.\nSix checks: speed, contact, info, profile, AI-readable pages, security.\nComment \"2027\" and we'll send you the printable checklist.",
+    "hashtags": [
+      "#newyear2027",
+      "#websitetips",
+      "#seo",
+      "#aisearch",
+      "#googlebusinessprofile",
+      "#zelexto",
+      "#smallbusinessindia"
+    ],
+    "post_time": "09:00"
+  }
+}

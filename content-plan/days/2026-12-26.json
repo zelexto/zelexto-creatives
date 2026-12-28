@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-26",
+  "weekday": "Sat",
+  "pillar": "FUN",
+  "topic": "The 10-minute year-end website self-audit",
+  "trend_note": "Boxing Day lull: owners finally have a quiet hour to look at their own site.",
+  "verify": "",
+  "reel": {
+    "title": "POV: you finally open your own website",
+    "style": "meme/skit",
+    "existing_asset": "",
+    "hook": "POV: you open your own website",
+    "beats": [
+      {
+        "t": "0–1.5s",
+        "visual": "Owner at a shop counter, chai in hand, opens their site on a phone. Dramatic zoom on their face.",
+        "text": "POV: you open your own website"
+      },
+      {
+        "t": "1.5–5s",
+        "visual": "Close-up of the footer",
+        "text": "Footer: © 2019. It's almost 2027."
+      },
+      {
+        "t": "5–10s",
+        "visual": "Owner taps \"Call now\". Their own old SIM rings in a drawer.",
+        "text": "\"Call now\" rings your old number",
+        "vo": "Hello? ... Who is this?"
+      },
+      {
+        "t": "10–15s",
+        "visual": "Owner fills the contact form, then slowly turns to look at the ex-employee's photo on the wall",
+        "text": "Contact form goes to an ex-employee"
+      },
+      {
+        "t": "15–20s",
+        "visual": "Owner taps the Instagram icon. It opens instagram.com's home page, not their profile.",
+        "text": "Instagram icon links to... Instagram."
+      },
+      {
+        "t": "20–24s",
+        "visual": "Owner closes the laptop, stares at camera, sips chai",
+        "text": "\"Athu okke work aavunnundallo?\"",
+        "vo": "It all works, no?"
+      },
+      {
+        "t": "24–28s",
+        "visual": "CTA card",
+        "text": "10-minute self-audit in today's carousel. Share it."
+      }
+    ],
+    "cta": "Share with a founder",
+    "caption": "POV: you open your own website for the first time since 2019.\nEvery owner has one of these. Some have all four.\nThe 10-minute self-audit is in today's carousel.\nShare this with the founder whose footer still says 2019.",
+    "hashtags": [
+      "#foundermemes",
+      "#clientlife",
+      "#smallbusinessindia",
+      "#kerala",
+      "#zelexto",
+      "#websitetips"
+    ],
+    "audio": "Trending dramatic sitcom sting on each reveal; record-scratch on the last beat",
+    "post_time": "11:00"
+  },
+  "post": {
+    "layout": "Editorial",
+    "headline": "Your website's year-end *report*.",
+    "subtext": "Speed: Needs improvement. Mobile: Talks too much in class. Contact form: Absent since March. Remarks: Has potential. Please meet the parent.",
+    "visual": "A classic Indian school progress card on ruled paper: red-ink grades, a teacher's remark box, a \"Parent's signature\" line and a rubber stamp reading PROMOTED (CONDITIONALLY).",
+    "cta": "DM \"AUDIT\"",
+    "caption": "Your website's year-end report card is here.\nIt's not failing. It's just... not trying.\nDM \"AUDIT\" for a parent-teacher meeting.",
+    "hashtags": [
+      "#foundermemes",
+      "#developerlife",
+      "#smallbusinessindia",
+      "#zelexto",
+      "#webdesign",
+      "#kochi"
+    ],
+    "post_time": "13:00"
+  },
+  "carousel": {
+    "title": "The 10-minute website self-audit",
+    "style": "canvas",
+    "slides": [
+      {
+        "n": 1,
+        "headline": "The 10-minute website *self-audit*",
+        "body": "Grab your phone and a chai. Check these before 2027 starts."
+      },
+      {
+        "n": 2,
+        "headline": "Minute 1: open it on *mobile*",
+        "body": "Use mobile data, not office Wi-Fi. Does it load before you lose patience?"
+      },
+      {
+        "n": 3,
+        "headline": "Minute 2: check the *footer*",
+        "body": "Year still says 2021? Old address? Fix it. Customers notice."
+      },
+      {
+        "n": 4,
+        "headline": "Minute 3: tap every *button*",
+        "body": "Call, WhatsApp, directions. Each should reach you, not your old number."
+      },
+      {
+        "n": 5,
+        "headline": "Minute 5: send a *test* enquiry",
+        "body": "Fill your own contact form. Did it arrive? Where? Did anyone reply?"
+      },
+      {
+        "n": 6,
+        "headline": "Minute 7: *Google* yourself",
+        "body": "Search your business name and \"near me\". Is your profile complete with hours and photos?"
+      },
+      {
+        "n": 7,
+        "headline": "Minute 9: be a *stranger*",
+        "body": "Within five seconds, can a stranger tell what you sell, the price range and how to book?"
+      },
+      {
+        "n": 8,
+        "headline": "*Done*. Now repeat quarterly.",
+        "body": "Save this and run it again every three months. Ten minutes, four times a year."
+      }
+    ],
+    "cta": "Save this",
+    "caption": "The 10-minute website self-audit, for owners who aren't \"tech people\".\nNo tools needed. Just your phone and some honesty.\nSave this and run it every quarter.",
+    "hashtags": [
+      "#websitetips",
+      "#smallbusinessindia",
+      "#localseo",
+      "#googlebusinessprofile",
+      "#zelexto",
+      "#kerala"
+    ],
+    "post_time": "09:00"
+  }
+}

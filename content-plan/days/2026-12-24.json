@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-24",
+  "weekday": "Thu",
+  "pillar": "BUILD",
+  "topic": "Anatomy of a landing page that converts (section by section)",
+  "trend_note": "Christmas Eve: owners are planning January launches and offers, so a one-page build is top of mind.",
+  "verify": "",
+  "reel": {
+    "title": "Landing page anatomy in 25 seconds",
+    "style": "motion-graphic",
+    "existing_asset": "",
+    "hook": "Your landing page has one job.",
+    "beats": [
+      {
+        "t": "0–1.5s",
+        "visual": "A cluttered page with nine different buttons flashes, then a violet strike crosses them all out",
+        "text": "Your landing page has one job."
+      },
+      {
+        "t": "1.5–6s",
+        "visual": "Clean wireframe assembles from the top: the hero section slides in with a bold headline block",
+        "text": "1. Hero: what you do, for whom",
+        "vo": "Five seconds. That's how long you get to explain yourself."
+      },
+      {
+        "t": "6–11s",
+        "visual": "Problem and offer blocks stack under the hero, each with a small label",
+        "text": "2. Their problem. 3. Your offer.",
+        "vo": "Name the pain, then say exactly what they get."
+      },
+      {
+        "t": "11–16s",
+        "visual": "Photo grid of real work and a review card drop in (CONCEPT placeholders)",
+        "text": "4. Proof: real work, real reviews"
+      },
+      {
+        "t": "16–21s",
+        "visual": "The same violet button pulses after every section as the page scrolls",
+        "text": "5. One button. Repeated.",
+        "vo": "Book, call or WhatsApp. Pick one."
+      },
+      {
+        "t": "21–25s",
+        "visual": "CTA card on dark background with the full wireframe shrunk to the side",
+        "text": "Full anatomy in today's carousel. Save it."
+      }
+    ],
+    "cta": "Save this",
+    "caption": "Your landing page has one job. Most pages try to do nine.\nHero, problem, offer, proof, one button.\nFull section-by-section breakdown in today's carousel.\nSave this before your January launch.",
+    "hashtags": [
+      "#zelexto",
+      "#webdesign",
+      "#landingpage",
+      "#webdevelopment",
+      "#uxdesign",
+      "#smallbusinessindia"
+    ],
+    "audio": "Clean, minimal electronic beat; soft click SFX as each section snaps into place",
+    "post_time": "19:30"
+  },
+  "post": {
+    "layout": "Statement",
+    "headline": "One page. One *goal*.",
+    "subtext": "A Christmas Eve rule for landing pages: every section pushes one action. Book, buy or call. Pick one.",
+    "visual": "Dark canvas. Stacked wireframe sections arranged into a Christmas-tree silhouette, with a single glowing violet button as the star on top.",
+    "cta": "Book a free consultation",
+    "caption": "One page. One goal. That's the whole trick.\nIf your page asks people to call, DM, email, follow and download, they'll do none of it.\nPlanning a January launch? Book a free consultation.\nMerry Christmas Eve from Kochi.",
+    "hashtags": [
+      "#zelexto",
+      "#kochi",
+      "#landingpage",
+      "#webdesign",
+      "#websitetips",
+      "#startuplife"
+    ],
+    "post_time": "13:00"
+  },
+  "carousel": {
+    "title": "Anatomy of a landing page that converts",
+    "style": "dark",
+    "slides": [
+      {
+        "n": 1,
+        "headline": "Anatomy of a landing page that *converts*",
+        "body": "Section by section. Save this before your next launch."
+      },
+      {
+        "n": 2,
+        "headline": "The *hero*",
+        "body": "Say what you do, who it's for and the next step. Readable in five seconds on a phone."
+      },
+      {
+        "n": 3,
+        "headline": "The *problem*",
+        "body": "Name the pain your customer already feels. They should nod before they scroll."
+      },
+      {
+        "n": 4,
+        "headline": "The *offer*",
+        "body": "What they get, how long it takes and where the price starts."
+      },
+      {
+        "n": 5,
+        "headline": "The *proof*",
+        "body": "Real photos, real work, real reviews. No stock smiles. Nothing invented."
+      },
+      {
+        "n": 6,
+        "headline": "The *questions*",
+        "body": "Answer the three things people always DM you about. Right there, on the page."
+      },
+      {
+        "n": 7,
+        "headline": "One *button*",
+        "body": "The same action after every section. WhatsApp, call or book. Not all three."
+      },
+      {
+        "n": 8,
+        "headline": "Hero, problem, offer, proof, FAQ, *button*",
+        "body": "Want one built for your January launch? DM \"BUILD\"."
+      }
+    ],
+    "cta": "DM \"BUILD\"",
+    "caption": "A landing page that converts isn't magic. It's an order of sections.\nSix blocks, one goal, one button.\nSave this, and DM \"BUILD\" if you want ours on your launch.",
+    "hashtags": [
+      "#landingpage",
+      "#webdevelopment",
+      "#uxdesign",
+      "#nextjs",
+      "#zelexto",
+      "#websitetips"
+    ],
+    "post_time": "09:00"
+  }
+}

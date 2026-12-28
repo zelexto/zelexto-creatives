@@ -1,0 +1,137 @@
+{
+  "date": "2027-01-29",
+  "weekday": "Fri",
+  "pillar": "SEO",
+  "topic": "Ask ChatGPT/Gemini about your business today — what it says and how to fix it",
+  "trend_note": "AI Mode and AI answers are becoming a main entry point to search, and AI often cites sources outside the classic top 10. Google's own guidance treats AEO/GEO as part of SEO, so the fundamentals still decide what AI says about you.",
+  "verify": "AI assistant answers vary by user, location, model version and date; features change often. Use mock screens only (no real business names, no real AI output). Never promise placement in AI answers.",
+  "reel": {
+    "title": "Ask AI about your business. Now.",
+    "style": "screen-record",
+    "existing_asset": "",
+    "hook": "Ask AI about your business. Now.",
+    "beats": [
+      {
+        "t": "0–1.5s",
+        "visual": "Phone screen, generic AI chat app (mock, no brand). Cursor blinking in the prompt box.",
+        "text": "Ask AI about your business. Now."
+      },
+      {
+        "t": "1.5–8s",
+        "visual": "Typing: 'Best physiotherapy clinic in Kakkanad open on Sunday?' Mock answer lists three generic made-up clinics, labelled 'CONCEPT · mock'.",
+        "text": "Are you in the answer?",
+        "vo": "Ask what a customer would ask. Are you in the answer?"
+      },
+      {
+        "t": "8–14s",
+        "visual": "Second mock answer: shows a business with wrong hours, highlighted in red.",
+        "text": "Or worse: wrong hours, old number",
+        "vo": "Or worse, does it say you're closed on Sundays when you're not?"
+      },
+      {
+        "t": "14–21s",
+        "visual": "Diagram: AI answer pulling from four boxes: Website · Google Business Profile · Reviews · Directories.",
+        "text": "AI reads your website, profile and reviews",
+        "vo": "AI builds its answer from your website, your Google Business Profile, reviews and directories."
+      },
+      {
+        "t": "21–27s",
+        "visual": "Checklist ticks: same name/address/phone everywhere · clear service pages · FAQ section · schema.",
+        "text": "Fix: consistent info, clear pages, FAQs",
+        "vo": "Fix it with consistent details, clear service pages, real FAQs and structured data."
+      },
+      {
+        "t": "27–31s",
+        "visual": "CTA card.",
+        "text": "Want a check? DM \"AUDIT\""
+      }
+    ],
+    "cta": "DM \"AUDIT\"",
+    "caption": "Open an AI assistant and ask about your business like a customer would. What does it say?\nMissing, outdated or wrong? AI reads your website, Google Business Profile, reviews and directories.\nThe step-by-step check is in today's carousel.\nWant us to check yours? DM \"AUDIT\".",
+    "hashtags": [
+      "#aisearch",
+      "#seo",
+      "#localseo",
+      "#googlebusinessprofile",
+      "#smallbusinessindia",
+      "#zelexto"
+    ],
+    "audio": "Suspenseful soft synth while the answer 'types', then a positive lift on the fix checklist.",
+    "post_time": "19:30"
+  },
+  "post": {
+    "layout": "search",
+    "headline": "What does AI say about your *business*?",
+    "subtext": "Ask it today, the way a customer would. Then fix what's missing.",
+    "visual": "A big generic AI search box (no brand logos) with the prompt typed: 'Best interior designer in Kochi for small apartments?'. Below, a blurred answer area with a sticky note: 'Are you here?'. 'Mock' tag in corner.",
+    "cta": "Comment \"AICHECK\" for the checklist",
+    "caption": "Your next customer might ask an AI assistant before they ever Google you.\nTry it: ask about your type of business in your area and see who shows up.\nComment \"AICHECK\" for our 5-minute AI search checklist.",
+    "hashtags": [
+      "#aisearch",
+      "#seo",
+      "#googlebusinessprofile",
+      "#websitetips",
+      "#zelexto",
+      "#kochi"
+    ],
+    "post_time": "13:00"
+  },
+  "carousel": {
+    "title": "Your AI search check",
+    "style": "dark",
+    "slides": [
+      {
+        "n": 1,
+        "headline": "Your AI search *check*",
+        "body": "Ten minutes, one coffee. Find out what AI assistants tell customers about your business, and fix it."
+      },
+      {
+        "n": 2,
+        "headline": "Step 1: ask like a *customer*",
+        "body": "'Best bakery near Edappally for birthday cakes?' Use the words a real customer would use, with your area."
+      },
+      {
+        "n": 3,
+        "headline": "Step 2: ask about *you*",
+        "body": "Ask for your business by name: hours, location, services, prices. Note anything missing or wrong."
+      },
+      {
+        "n": 4,
+        "headline": "Step 3: check your *profile*",
+        "body": "Google Business Profile complete? Hours, category, photos, services, the same phone number as your website."
+      },
+      {
+        "n": 5,
+        "headline": "Step 4: make pages *clear*",
+        "body": "One page per service, written plainly: what you do, where, for whom, and how to book."
+      },
+      {
+        "n": 6,
+        "headline": "Step 5: answer real *questions*",
+        "body": "An FAQ section with the questions customers actually ask on WhatsApp. AI loves clear answers."
+      },
+      {
+        "n": 7,
+        "headline": "Step 6: add *structured* data",
+        "body": "Schema markup tells search engines your name, address, hours and services in a format machines understand."
+      },
+      {
+        "n": 8,
+        "headline": "Be the *clear* answer",
+        "body": "Ask, check, fix: consistent info, clear pages, FAQs, schema. Share this with a founder who hasn't tried it yet."
+      }
+    ],
+    "cta": "Share with a founder",
+    "caption": "Ask an AI assistant about your business today. Then use this checklist to fix what it gets wrong.\nConsistent details, clear service pages, real FAQs and structured data are still the foundation.\nShare this with a founder who hasn't tried it yet.",
+    "hashtags": [
+      "#aisearch",
+      "#seo",
+      "#localseo",
+      "#googlebusinessprofile",
+      "#websitetips",
+      "#zelexto",
+      "#kerala"
+    ],
+    "post_time": "09:00"
+  }
+}

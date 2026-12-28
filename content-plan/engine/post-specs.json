@@ -1,0 +1,1054 @@
+{
+ "2026-12-11": {
+  "layout": "search",
+  "variant": "phone",
+  "theme": "dark",
+  "query": "Is [Your Business] open on Sunday and do they take UPI?",
+  "answer": "I couldn't find reliable information about this business.",
+  "chips": [
+   "Wrong hours",
+   "An old number",
+   "Nothing at all"
+  ]
+ },
+ "2026-12-12": {
+  "layout": "chat",
+  "place": "right",
+  "theme": "canvas",
+  "chat": {
+   "app": "whatsapp",
+   "contact": "Client",
+   "initial": "C",
+   "status": "online",
+   "msgs": [
+    {
+     "from": "them",
+     "text": "Bro what is your rate for website?",
+     "time": "7:02 PM"
+    },
+    {
+     "from": "me",
+     "text": "Hi! Business websites start from ₹14,999. About 7 working days.",
+     "time": "7:05 PM"
+    },
+    {
+     "from": "them",
+     "text": "Ok we will check.",
+     "time": "7:31 PM"
+    },
+    {
+     "from": "them",
+     "text": "My nephew can build it.",
+     "time": "7:31 PM"
+    },
+    {
+     "from": "me",
+     "text": "Sure, all the best 🙂",
+     "time": "7:33 PM"
+    },
+    {
+     "sep": "Next day"
+    },
+    {
+     "from": "them",
+     "text": "He has exams till March.",
+     "time": "10:14 AM"
+    }
+   ]
+  }
+ },
+ "2026-12-13": {
+  "layout": "editorial",
+  "variant": "steps",
+  "theme": "canvas",
+  "sub": "About 7 working days for a business website.",
+  "steps": [
+   "Free call",
+   "Scope",
+   "Design",
+   "Build",
+   "SEO basics",
+   "Test",
+   "Launch"
+  ]
+ },
+ "2026-12-14": {
+  "layout": "bigtype",
+  "mode": "neq",
+  "theme": "dark",
+  "glow": [
+   [
+    500,
+    250,
+    900
+   ]
+  ]
+ },
+ "2026-12-15": {
+  "layout": "terminal",
+  "theme": "dark",
+  "title": "agent-session",
+  "concept": "CONCEPT",
+  "lines": [
+   {
+    "t": "agent.visit('yourbusiness.in')",
+    "c": "cmd"
+   },
+   {
+    "t": "  loading page… ok",
+    "c": "dim"
+   },
+   {
+    "t": "reading prices… not found",
+    "c": "cmd"
+   },
+   {
+    "t": "booking flow… DM only",
+    "c": "cmd"
+   },
+   {
+    "t": "result: skipped",
+    "c": "err"
+   },
+   {
+    "t": "trying next business… {cursor}",
+    "c": "vio"
+   }
+  ]
+ },
+ "2026-12-16": {
+  "layout": "receipt",
+  "theme": "canvas",
+  "concept": "CONCEPT",
+  "title": "MISSED THIS WEEK",
+  "subtitle": "Your WhatsApp · 7 days",
+  "rows": [
+   {
+    "l": "Sat 9:42 PM · Slot enquiry",
+    "r": "No reply"
+   },
+   {
+    "l": "Sun 7:10 AM · Price question",
+    "r": "Seen"
+   },
+   {
+    "l": "Mon 11:30 PM · Booking request",
+    "r": "Too late"
+   },
+   {
+    "l": "Tue 1:15 PM · “Open today?”",
+    "r": "No reply"
+   },
+   {
+    "l": "Thu 8:05 PM · Bulk order",
+    "r": "Seen"
+   }
+  ],
+  "total": [
+   "Bookings lost",
+   "?"
+  ],
+  "foot": "Thank you for not visiting"
+ },
+ "2026-12-17": {
+  "layout": "versus",
+  "theme": "dark",
+  "size": 110,
+  "left": {
+   "title": "The old way",
+   "kind": "spinner"
+  },
+  "right": {
+   "title": "The new way",
+   "kind": "smooth"
+  },
+  "concept": "CONCEPT"
+ },
+ "2026-12-18": {
+  "layout": "bigtype",
+  "mode": "404",
+  "theme": "canvas",
+  "query": "Your Business Name, Kochi"
+ },
+ "2026-12-19": {
+  "layout": "impact",
+  "mode": "phones",
+  "theme": "dark",
+  "shot": "pulse-mobile.jpg",
+  "glow": [
+   [
+    300,
+    500,
+    900
+   ]
+  ]
+ },
+ "2026-12-20": {
+  "layout": "device",
+  "mode": "monitor",
+  "screen": "audit",
+  "theme": "canvas",
+  "size": 104,
+  "rows": [
+   [
+    "Speed",
+    "a",
+    "Needs work on mobile data"
+   ],
+   [
+    "Mobile",
+    "r",
+    "Buttons too small to tap"
+   ],
+   [
+    "SEO basics",
+    "a",
+    "Missing page titles"
+   ],
+   [
+    "Security",
+    "g",
+    "SSL valid"
+   ]
+  ],
+  "fix": [
+   "Compress hero images",
+   "Bigger tap targets",
+   "Unique title per page"
+  ]
+ },
+ "2026-12-21": {
+  "layout": "device",
+  "mode": "trio-phones",
+  "theme": "dark",
+  "labels": [
+   "Get in",
+   "Do the thing",
+   "Pay or confirm"
+  ]
+ },
+ "2026-12-22": {
+  "layout": "statement",
+  "mode": "timeline",
+  "theme": "gradient",
+  "captions": [
+   "Agents browse",
+   "Search answers",
+   "Code writes faster",
+   "Phones talk back",
+   "Office tools think"
+  ]
+ },
+ "2026-12-23": {
+  "layout": "versus",
+  "theme": "dark",
+  "concept": "CONCEPT",
+  "left": {
+   "title": "Out of office",
+   "kind": "ooo",
+   "text": "We are closed for holidays. Will revert after 2 Jan."
+  },
+  "right": {
+   "title": "AI agent",
+   "kind": "chat",
+   "msgs": [
+    {
+     "from": "me",
+     "text": "Can I order a 1 kg plum cake for the 24th?"
+    },
+    {
+     "from": "them",
+     "text": "Yes! Pickup on the 24th at 11 AM or 5 PM. Which works?"
+    },
+    {
+     "from": "me",
+     "text": "5 PM"
+    },
+    {
+     "from": "them",
+     "text": "Order confirmed ✓ See you at 5 PM.",
+     "tag": "ORDER CONFIRMED"
+    }
+   ]
+  }
+ },
+ "2026-12-24": {
+  "layout": "statement",
+  "mode": "tree",
+  "theme": "dark",
+  "glow": [
+   [
+    400,
+    -200,
+    900
+   ]
+  ],
+  "allowOverlap": true
+ },
+ "2026-12-25": {
+  "layout": "bigtype",
+  "mode": "cursor",
+  "theme": "canvas"
+ },
+ "2026-12-26": {
+  "layout": "editorial",
+  "variant": "report",
+  "theme": "canvas",
+  "rows": [
+   [
+    "Speed",
+    "C",
+    "Needs improvement"
+   ],
+   [
+    "Mobile",
+    "B−",
+    "Talks too much in class"
+   ],
+   [
+    "Contact form",
+    "Ab",
+    "Absent since March"
+   ],
+   [
+    "SEO",
+    "D",
+    "Rarely seen in public"
+   ]
+  ],
+  "remark": "Has potential. Please meet the parent."
+ },
+ "2026-12-27": {
+  "layout": "statement",
+  "mode": "note",
+  "theme": "canvas"
+ },
+ "2026-12-28": {
+  "layout": "versus",
+  "theme": "canvas",
+  "size": 96,
+  "left": {
+   "title": "The shop",
+   "kind": "shop"
+  },
+  "right": {
+   "title": "The website",
+   "kind": "dusty"
+  }
+ },
+ "2026-12-29": {
+  "layout": "bigtype",
+  "mode": "blank",
+  "theme": "dark",
+  "options": [
+   "AI agents",
+   "AI search",
+   "AI on the phone line",
+   "Still WhatsApp, obviously"
+  ]
+ },
+ "2026-12-30": {
+  "layout": "versus",
+  "theme": "canvas",
+  "concept": "CONCEPT · DEMO DATA",
+  "size": 110,
+  "left": {
+   "title": "By hand",
+   "kind": "copypaste"
+  },
+  "right": {
+   "title": "Automatic",
+   "kind": "autosheet"
+  }
+ },
+ "2026-12-31": {
+  "layout": "terminal",
+  "place": "bottom",
+  "theme": "canvas",
+  "title": "studio — zsh",
+  "sub": "Last-minute bugs fixed. Happy New Year's Eve from the studio.",
+  "lines": [
+   {
+    "t": "npm run 2027",
+    "c": "sh"
+   },
+   {
+    "t": "  fixing last-minute bugs… done",
+    "c": "dim"
+   },
+   {
+    "t": "  deploying 2027",
+    "c": "ok"
+   },
+   {
+    "bar": true,
+    "t": ""
+   },
+   {
+    "t": "{cursor}",
+    "c": ""
+   }
+  ]
+ },
+ "2027-01-01": {
+  "layout": "search",
+  "variant": "pin",
+  "theme": "dark",
+  "query": "best clinic near me",
+  "glow": [
+   [
+    100,
+    150,
+    900
+   ]
+  ]
+ },
+ "2027-01-02": {
+  "layout": "device",
+  "mode": "crt",
+  "theme": "canvas"
+ },
+ "2027-01-03": {
+  "layout": "impact",
+  "mode": "price",
+  "theme": "gradient",
+  "shot": "verde.jpg",
+  "mshot": "fieldnotes-mobile.jpg",
+  "features": [
+   "Up to 5 pages",
+   "Custom design",
+   "Mobile-ready",
+   "WhatsApp + contact form",
+   "Basic SEO + SSL",
+   "About 7 working days"
+  ],
+  "tag": "January slots open"
+ },
+ "2027-01-04": {
+  "layout": "chat",
+  "place": "left",
+  "theme": "canvas",
+  "phoneX": 80,
+  "notes": [
+   "Price?",
+   "Hours?",
+   "Location?",
+   "Your website answers all three while you sleep."
+  ],
+  "chat": {
+   "app": "instagram",
+   "contact": "customer",
+   "initial": "c",
+   "status": "Active 2h ago",
+   "msgs": [
+    {
+     "from": "them",
+     "text": "Price?",
+     "time": "9:41 PM"
+    },
+    {
+     "from": "them",
+     "text": "Hours?",
+     "time": "9:41 PM"
+    },
+    {
+     "from": "them",
+     "text": "Location?",
+     "time": "9:42 PM"
+    },
+    {
+     "from": "them",
+     "text": "Do you deliver to Kakkanad?",
+     "time": "9:42 PM"
+    },
+    {
+     "sep": "Next day, 11:20 AM"
+    },
+    {
+     "from": "me",
+     "text": "Hi! So sorry for the late reply 🙏 Please DM for details"
+    },
+    {
+     "seen": "Seen"
+    }
+   ]
+  }
+ },
+ "2027-01-05": {
+  "layout": "device",
+  "mode": "trio-devices",
+  "theme": "dark",
+  "labels": [
+   "Phone",
+   "Laptop",
+   "Billing counter"
+  ]
+ },
+ "2027-01-06": {
+  "layout": "bigtype",
+  "mode": "calllog",
+  "theme": "dark",
+  "glow": [
+   [
+    -200,
+    -200,
+    900
+   ]
+  ]
+ },
+ "2027-01-07": {
+  "layout": "editorial",
+  "variant": "flow",
+  "theme": "canvas",
+  "flow": [
+   {
+    "q": "Do customers need to find you on Google?",
+    "a": "Website",
+    "next": "and"
+   },
+   {
+    "q": "Will they use it every week?",
+    "a": "PWA",
+    "next": "and"
+   },
+   {
+    "q": "Need the camera, GPS, offline use or an app-store listing?",
+    "a": "Native app"
+   }
+  ]
+ },
+ "2027-01-08": {
+  "layout": "search",
+  "variant": "results",
+  "theme": "dark",
+  "query": "café near me Fort Kochi"
+ },
+ "2027-01-09": {
+  "layout": "chat",
+  "place": "right",
+  "theme": "canvas",
+  "chat": {
+   "app": "whatsapp",
+   "contact": "Client",
+   "initial": "C",
+   "status": "typing…",
+   "msgs": [
+    {
+     "from": "them",
+     "text": "Can you make the logo bigger?",
+     "time": "10:02 AM"
+    },
+    {
+     "from": "me",
+     "text": "Done.",
+     "time": "10:20 AM"
+    },
+    {
+     "from": "them",
+     "text": "Bigger.",
+     "time": "10:21 AM"
+    },
+    {
+     "from": "me",
+     "text": "Done.",
+     "time": "10:40 AM"
+    },
+    {
+     "from": "them",
+     "text": "Now it's too big.",
+     "time": "10:41 AM",
+     "img": "biglogo"
+    }
+   ]
+  }
+ },
+ "2027-01-10": {
+  "layout": "statement",
+  "mode": "notes",
+  "theme": "dark",
+  "when": "Tonight, 1:12 AM",
+  "title": "App idea 💡",
+  "lines": [
+   "Book a haircut in 2 taps",
+   "– pick a stylist + slot",
+   "– pay by UPI",
+   "– reminder the day bef"
+  ]
+ },
+ "2027-01-11": {
+  "layout": "receipt",
+  "place": "left",
+  "theme": "canvas",
+  "title": "FEATURE LIST",
+  "subtitle": "Version 1 · “just a few things”",
+  "rows": [
+   {
+    "l": "Booking",
+    "r": "✓"
+   },
+   {
+    "l": "Payments",
+    "r": "✓"
+   },
+   {
+    "l": "In-app chat",
+    "r": "+"
+   },
+   {
+    "l": "Loyalty points",
+    "r": "+"
+   },
+   {
+    "l": "Social feed",
+    "r": "+"
+   },
+   {
+    "l": "AR try-on",
+    "r": "+"
+   },
+   {
+    "l": "Dark mode for admin",
+    "r": "+"
+   },
+   {
+    "l": "“Swiggy-style tracking”",
+    "r": "+"
+   }
+  ],
+  "total": [
+   "Launch date",
+   "TBD"
+  ]
+ },
+ "2027-01-12": {
+  "layout": "terminal",
+  "theme": "dark",
+  "title": "coding-agent",
+  "tilt": -2,
+  "tw": 900,
+  "lines": [
+   {
+    "t": "agent: feature generated ✓",
+    "c": "cmd"
+   },
+   {
+    "t": "  412 lines added",
+    "c": "dim"
+   },
+   {
+    "t": "tests: ?",
+    "c": "cmd"
+   },
+   {
+    "t": "security review: ?",
+    "c": "cmd"
+   },
+   {
+    "t": "who signs off: {cursor}",
+    "c": "cmd"
+   }
+  ],
+  "fs": 31
+ },
+ "2027-01-13": {
+  "layout": "versus",
+  "theme": "canvas",
+  "concept": "CONCEPT",
+  "size": 110,
+  "left": {
+   "title": "Chatbot",
+   "kind": "menu"
+  },
+  "right": {
+   "title": "AI agent",
+   "kind": "chat",
+   "msgs": [
+    {
+     "from": "me",
+     "text": "do u deliver to kakkanad on sunday"
+    },
+    {
+     "from": "them",
+     "text": "Yes, we deliver to Kakkanad on Sundays, 10 AM to 6 PM.",
+     "tag": "FROM YOUR FAQ"
+    },
+    {
+     "from": "me",
+     "text": "Can I change my order?"
+    },
+    {
+     "from": "them",
+     "text": "Handing you to our team now →",
+     "tag": "HUMAN HANDOFF"
+    }
+   ]
+  }
+ },
+ "2027-01-14": {
+  "layout": "overlay",
+  "mode": "pongal",
+  "theme": "dark",
+  "grid": false,
+  "glow": []
+ },
+ "2027-01-15": {
+  "layout": "versus",
+  "theme": "canvas",
+  "concept": "CONCEPT",
+  "size": 120,
+  "left": {
+   "title": "What AI skips",
+   "kind": "wall"
+  },
+  "right": {
+   "title": "What AI can use",
+   "kind": "qa",
+   "qa": [
+    [
+     "Do you deliver to Kakkanad?",
+     "Yes, every day, 10 AM to 8 PM."
+    ],
+    [
+     "Do you take UPI?",
+     "Yes, UPI and cards."
+    ],
+    [
+     "Where are you?",
+     "Near Edappally, Kochi."
+    ]
+   ]
+  }
+ },
+ "2027-01-16": {
+  "layout": "impact",
+  "mode": "spinner",
+  "theme": "dark",
+  "grid": false,
+  "glow": []
+ },
+ "2027-01-17": {
+  "layout": "device",
+  "mode": "monitor",
+  "screen": "luma",
+  "theme": "canvas",
+  "place": "bottom",
+  "concept": "CONCEPT",
+  "conceptPos": "right:80px;top:110px"
+ },
+ "2027-01-18": {
+  "layout": "device",
+  "mode": "trio-sheets",
+  "theme": "dark",
+  "files": [
+   "orders_new(2).xlsx",
+   "stock_FINAL_v3.xlsx",
+   "staff.xlsx"
+  ],
+  "tiles": [
+   [
+    "Orders today",
+    "24"
+   ],
+   [
+    "Low stock",
+    "3"
+   ],
+   [
+    "On shift",
+    "6"
+   ]
+  ]
+ },
+ "2027-01-19": {
+  "layout": "versus",
+  "theme": "dark",
+  "size": 96,
+  "fitH": 260,
+  "left": {
+   "title": "New intern",
+   "kind": "rows",
+   "icon": "idcard"
+  },
+  "right": {
+   "title": "AI agent",
+   "kind": "rows",
+   "icon": "bot"
+  },
+  "rows": [
+   "Own login",
+   "Limited access",
+   "Supervised"
+  ]
+ },
+ "2027-01-20": {
+  "layout": "chat",
+  "place": "below",
+  "theme": "canvas",
+  "phoneX": 540,
+  "notes": [],
+  "chat": {
+   "app": "whatsapp",
+   "contact": "Client",
+   "initial": "C",
+   "status": "last seen today",
+   "msgs": [
+    {
+     "sep": "Monday"
+    },
+    {
+     "from": "me",
+     "text": "Hi sir, gentle reminder 🙏",
+     "time": "10:02 AM"
+    },
+    {
+     "sep": "Wednesday"
+    },
+    {
+     "from": "me",
+     "text": "Sir, just a reminder",
+     "time": "4:15 PM"
+    },
+    {
+     "sep": "Friday"
+    },
+    {
+     "from": "me",
+     "text": "Sir?",
+     "time": "11:40 AM"
+    },
+    {
+     "sep": "Today"
+    },
+    {
+     "from": "me",
+     "text": "Gentle reminder sir 🙏🙏",
+     "time": "9:05 AM"
+    }
+   ]
+  }
+ },
+ "2027-01-21": {
+  "layout": "overlay",
+  "mode": "iceberg",
+  "theme": "dark",
+  "grid": false,
+  "glow": [
+   [
+    200,
+    -300,
+    800
+   ]
+  ],
+  "sub": "Above water: a ‘Book now’ button. Below: everything that makes it work.",
+  "layers": [
+   "Login & OTP",
+   "Slot logic",
+   "UPI payments",
+   "Refunds",
+   "Notifications",
+   "Admin panel",
+   "Security & backups"
+  ]
+ },
+ "2027-01-22": {
+  "layout": "terminal",
+  "theme": "canvas",
+  "title": "view-source",
+  "note": "This line = invisible on Google",
+  "noteGap": 420,
+  "noteX": 300,
+  "lines": [
+   {
+    "t": "view-source yourwebsite.in",
+    "c": "sh"
+   },
+   {
+    "t": "<head>",
+    "c": "dim"
+   },
+   {
+    "t": "<meta name=\"robots\" content=\"noindex\">",
+    "c": "hl"
+   },
+   {
+    "t": "<title>Home</title>",
+    "c": "dim"
+   },
+   {
+    "t": "</head>",
+    "c": "dim"
+   }
+  ]
+ },
+ "2027-01-23": {
+  "layout": "bigtype",
+  "mode": "files",
+  "theme": "canvas",
+  "files": [
+   "leads.xlsx",
+   "leads_new.xlsx",
+   "leads_new_FINAL.xlsx",
+   "leads_FINAL_use this one.xlsx",
+   "leads_FINAL_v7 (DON'T EDIT).xlsx"
+  ]
+ },
+ "2027-01-24": {
+  "layout": "receipt",
+  "theme": "dark",
+  "size": 88,
+  "title": "BUSINESS WEBSITE",
+  "subtitle": "Itemised · no mystery lines",
+  "rows": [
+   {
+    "l": "Up to 5 pages",
+    "r": "✓"
+   },
+   {
+    "l": "Custom design",
+    "r": "✓"
+   },
+   {
+    "l": "Mobile, tablet, desktop",
+    "r": "✓"
+   },
+   {
+    "l": "Contact form",
+    "r": "✓"
+   },
+   {
+    "l": "WhatsApp + social links",
+    "r": "✓"
+   },
+   {
+    "l": "Basic on-page SEO",
+    "r": "✓"
+   },
+   {
+    "l": "Performance + SSL",
+    "r": "✓"
+   },
+   {
+    "l": "Deployment",
+    "r": "✓"
+   },
+   {
+    "l": "2 revision rounds",
+    "r": "✓"
+   }
+  ],
+  "total": [
+   "From",
+   "₹14,999"
+  ],
+  "foot": "~7 working days"
+ },
+ "2027-01-25": {
+  "layout": "impact",
+  "mode": "keypad",
+  "theme": "canvas",
+  "kh": 150
+ },
+ "2027-01-26": {
+  "layout": "statement",
+  "mode": "flagline",
+  "theme": "canvas",
+  "glow": [
+   [
+    90,
+    200,
+    900
+   ]
+  ]
+ },
+ "2027-01-27": {
+  "layout": "device",
+  "mode": "laptop",
+  "screen": "clinic",
+  "theme": "dark",
+  "tiles": [
+   [
+    "Today's bookings",
+    "18"
+   ],
+   [
+    "Reminders sent",
+    "24"
+   ],
+   [
+    "FAQs answered",
+    "41"
+   ],
+   [
+    "Handed to staff",
+    "3"
+   ]
+  ]
+ },
+ "2027-01-28": {
+  "layout": "versus",
+  "theme": "canvas",
+  "size": 110,
+  "left": {
+   "title": "Decoration",
+   "kind": "list",
+   "mark": "x",
+   "items": [
+    "6-second intro",
+    "Everything bouncing",
+    "Autoplay video",
+    "Scroll-jacking"
+   ],
+   "icon": "hourglass"
+  },
+  "right": {
+   "title": "Purpose",
+   "kind": "list",
+   "mark": "ok",
+   "items": [
+    "Guides the eye",
+    "Confirms actions",
+    "Smooth page changes",
+    "Reduce-motion friendly"
+   ],
+   "icon": "wave"
+  }
+ },
+ "2027-01-29": {
+  "layout": "search",
+  "variant": "ai",
+  "theme": "dark",
+  "query": "Best interior designer in Kochi for small apartments?"
+ },
+ "2027-01-30": {
+  "layout": "tierlist",
+  "theme": "canvas",
+  "tiers": [
+   [
+    "S",
+    "Change the phone number",
+    "Minutes"
+   ],
+   [
+    "A",
+    "Swap a few photos",
+    "Quick"
+   ],
+   [
+    "B",
+    "Add one new page",
+    "A day or two"
+   ],
+   [
+    "C",
+    "“Make it pop”",
+    "Needs a conversation"
+   ],
+   [
+    "F",
+    "Login, payments and an app, by tomorrow",
+    "New project"
+   ]
+  ],
+  "rowPad": 28
+ }
+}

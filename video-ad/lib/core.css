@@ -1,0 +1,57 @@
+/* Zelexto video engine — shared tokens + primitives. Link after ../../assets/fonts/fonts.css */
+:root{
+  --ink:#0B1020; --ink-deep:#06091A; --canvas:#F5F4F0;
+  --violet:#6C5CE7; --violet-soft:#8B7BF0; --violet-deep:#4A3DC9;
+  --lime:#D4FF4F; --graphite:#5B6475; --graphite-soft:#8B95A8;
+  --serif:'Instrument Serif',serif; --sans:'Geist',system-ui,sans-serif; --mono:'Geist Mono',monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--ink)}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:var(--sans);color:var(--canvas);-webkit-font-smoothing:antialiased}
+.scene{position:absolute;inset:0;overflow:hidden;display:none}
+.center{position:absolute;left:0;right:0;text-align:center}
+.w{display:inline-block;will-change:transform,opacity,filter}
+.it{font-family:var(--serif);font-style:italic;font-weight:400}
+.serif{font-family:var(--serif);font-weight:400;letter-spacing:-.025em;line-height:1}
+.mono{font-family:var(--mono);text-transform:uppercase;letter-spacing:.22em}
+.ink{background:var(--ink)} .canvasbg{background:var(--canvas);color:var(--ink)}
+.violetbg{background:linear-gradient(160deg,#7A6BF0 0%,#5F4EDC 45%,#3f3396 100%)}
+.violetbg .it,.violetbg .hl{color:var(--lime)}
+.ink .hl{color:var(--violet-soft)} .canvasbg .hl{color:var(--violet)}
+
+.dots{position:absolute;inset:-60px;background-image:radial-gradient(rgba(245,244,240,.16) 1.6px,transparent 1.8px);background-size:34px 34px;
+      -webkit-mask-image:radial-gradient(70% 55% at 50% 50%,#000 20%,transparent 85%)}
+.canvasbg .dots{background-image:radial-gradient(rgba(11,16,32,.13) 1.6px,transparent 1.8px)}
+.glow{position:absolute;border-radius:50%;filter:blur(90px)}
+.stamp{position:absolute;font-family:var(--mono);font-size:22px;letter-spacing:.2em;text-transform:uppercase;opacity:.55;z-index:5}
+.caption{position:absolute;left:80px;right:80px;text-align:center;font-family:var(--mono);font-size:30px;letter-spacing:.16em;text-transform:uppercase;color:var(--graphite-soft)}
+.rings{position:absolute;inset:0}
+
+/* devices */
+.browser{position:absolute;border-radius:22px;overflow:hidden;background:#fff;box-shadow:0 60px 110px rgba(20,10,80,.55),0 18px 40px rgba(0,0,0,.35)}
+.browser .bar{height:52px;background:#EEEDE8;display:flex;align-items:center;gap:11px;padding:0 22px;flex:none}
+.browser .bar i{width:15px;height:15px;border-radius:50%}
+.browser .bar i:nth-child(1){background:#ff6158}.browser .bar i:nth-child(2){background:#ffbd2e}.browser .bar i:nth-child(3){background:#28c941}
+.browser .bar span{margin-left:20px;flex:1;height:32px;border-radius:16px;background:#fff;font-family:var(--mono);font-size:17px;color:#7a7f8c;display:flex;align-items:center;padding-left:18px}
+.browser .view{position:relative;overflow:hidden}
+.phone{position:absolute;width:400px;height:840px;border-radius:64px;background:#0b0d16;padding:14px;box-shadow:0 60px 110px rgba(20,10,80,.6),0 0 0 2px #2a2d3a inset}
+.phone .scr{width:100%;height:100%;border-radius:52px;overflow:hidden;position:relative;background:#000}
+.phone .isl{position:absolute;top:24px;left:50%;width:120px;height:36px;margin-left:-60px;border-radius:20px;background:#000;z-index:20}
+
+/* lime CTA + end card */
+.cta{position:absolute;left:50%;display:flex;align-items:center;gap:20px;padding:34px 56px;border-radius:999px;background:var(--lime);color:var(--ink);
+     font-size:44px;font-weight:600;letter-spacing:-.01em;white-space:nowrap;box-shadow:0 0 0 1px rgba(212,255,79,.4),0 20px 60px rgba(212,255,79,.25)}
+.cta svg{width:42px;height:42px;stroke:var(--ink);fill:none;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.ec-logo{position:absolute;left:0;right:0;top:700px;text-align:center;font-family:var(--serif);font-style:italic;font-size:158px;letter-spacing:-.02em;line-height:1}
+.ec-logo .st{background:linear-gradient(90deg,#6C5CE7,#8B7BF0);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:12px}
+.ec-cats{position:absolute;left:0;right:0;top:920px;text-align:center;font-family:var(--mono);font-size:28px;letter-spacing:.28em;text-transform:uppercase;color:var(--graphite-soft)}
+.ec-tag{position:absolute;left:60px;right:60px;top:1030px;text-align:center;font-family:var(--serif);font-size:92px;letter-spacing:-.02em;line-height:1.02}
+.ec-tag .it{color:var(--violet-soft)}
+.ec-foot{position:absolute;left:0;right:0;top:1470px;text-align:center;font-family:var(--mono);font-size:24px;letter-spacing:.22em;text-transform:uppercase;color:var(--graphite-soft)}
+.ec-foot i{display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--lime);box-shadow:0 0 10px var(--lime);margin-right:16px;vertical-align:middle}
+
+#grain{position:absolute;inset:0;z-index:90;pointer-events:none;opacity:.06;mix-blend-mode:overlay}
+#vig{position:absolute;inset:0;z-index:89;pointer-events:none;background:radial-gradient(120% 80% at 50% 50%,transparent 55%,rgba(0,0,0,.35) 100%)}
+#xcircle{position:absolute;left:50%;top:50%;border-radius:50%;z-index:80;display:none}
+#xwipe{position:absolute;left:50%;top:50%;width:4200px;height:4200px;margin:-2100px 0 0 -2100px;display:none;z-index:80}
+#xwipe::before{content:"";position:absolute;left:0;right:0;top:-14px;height:14px;background:var(--lime);box-shadow:0 0 30px var(--lime)}

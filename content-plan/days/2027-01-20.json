@@ -1,0 +1,132 @@
+{
+  "date": "2027-01-20",
+  "weekday": "Wed",
+  "pillar": "AI",
+  "topic": "Payment reminders on autopilot: Google Sheet → WhatsApp → paid",
+  "trend_note": "Agentic workflow automation is one of the most discussed small-business predictions for 2027, and WhatsApp is the main customer channel in India. Late payments are a constant pain at the start of a new quarter.",
+  "verify": "WhatsApp Business Platform rules (approved template messages, opt-in, per-message pricing) change; confirm current Meta policy before posting. Automatic 'Paid' status needs a payment gateway or bank webhook; plain UPI transfers need manual or semi-automatic reconciliation.",
+  "reel": {
+    "title": "Stop chasing payments on WhatsApp",
+    "style": "motion-graphic",
+    "existing_asset": "",
+    "hook": "Still chasing payments manually?",
+    "beats": [
+      {
+        "t": "0–1.5s",
+        "visual": "Close-up of a phone typing 'Hi sir, gentle reminder…' then deleting it, again and again. Typing sound.",
+        "text": "Still chasing payments manually?"
+      },
+      {
+        "t": "1.5–7s",
+        "visual": "Clean Google Sheet animates in: Client · Amount · Due date · Phone · Status. Rows marked 'demo data'.",
+        "text": "Step 1: one sheet",
+        "vo": "It starts with one simple sheet: who owes what, and when."
+      },
+      {
+        "t": "7–14s",
+        "visual": "Due date hits; a WhatsApp bubble flies out: polite reminder with a 'Pay via UPI' button.",
+        "text": "Step 2: polite reminder + UPI link",
+        "vo": "On the due date, a polite WhatsApp reminder goes out with a one-tap UPI link."
+      },
+      {
+        "t": "14–20s",
+        "visual": "Payment confirmed; sheet row turns green 'Paid'; next reminder in the queue gets cancelled.",
+        "text": "Step 3: paid → reminders stop",
+        "vo": "When the payment is confirmed, the sheet updates and the reminders stop."
+      },
+      {
+        "t": "20–26s",
+        "visual": "A short list pops up on the owner's phone: '2 still unpaid: call personally'.",
+        "text": "Step 4: you only handle exceptions",
+        "vo": "You only call the few who still haven't paid."
+      },
+      {
+        "t": "26–30s",
+        "visual": "CTA card. 'CONCEPT workflow' tag in the corner.",
+        "text": "Want this for your business? DM \"AI\""
+      }
+    ],
+    "cta": "DM \"AI\"",
+    "caption": "Still typing 'gentle reminder' at 10pm?\nGoogle Sheet → WhatsApp reminder with a UPI link → payment confirmed → reminders stop.\nYou only chase the exceptions. Full workflow in today's carousel.\nWant it built for you? DM \"AI\".",
+    "hashtags": [
+      "#whatsappautomation",
+      "#aiautomation",
+      "#businessautomation",
+      "#upi",
+      "#smallbusinessindia",
+      "#zelexto"
+    ],
+    "audio": "Upbeat minimal electronic loop; WhatsApp-style 'sent' whoosh on each bubble; satisfying 'cha-ching' on the Paid row.",
+    "post_time": "19:30"
+  },
+  "post": {
+    "layout": "chat",
+    "headline": "Gentle reminder #4. Still *unpaid*.",
+    "subtext": "Reminders can send themselves. Your energy is better spent elsewhere.",
+    "visual": "A WhatsApp-style chat (generic, no real names or numbers). Owner sends 'Hi sir, gentle reminder 🙏', then 'Sir, just a reminder', then 'Sir?', then 'Gentle reminder sir 🙏🙏'. Every message has blue ticks. No reply. Headline sits above the phone.",
+    "cta": "Comment \"REMIND\" for the checklist",
+    "caption": "Blue ticks. No reply. Gentle reminder number four.\nPayment reminders can run on autopilot: sheet, WhatsApp, UPI link, done.\nComment \"REMIND\" and we'll send you the setup checklist.",
+    "hashtags": [
+      "#whatsappautomation",
+      "#businessautomation",
+      "#smallbusinessindia",
+      "#startuplife",
+      "#zelexto",
+      "#kerala"
+    ],
+    "post_time": "13:00"
+  },
+  "carousel": {
+    "title": "Payment reminders that send themselves",
+    "style": "canvas",
+    "slides": [
+      {
+        "n": 1,
+        "headline": "Payment reminders that send *themselves*",
+        "body": "Sheet → WhatsApp → paid. A simple automation that does the awkward chasing for you. Swipe for the workflow."
+      },
+      {
+        "n": 2,
+        "headline": "Step 1: one *sheet*",
+        "body": "Client, amount, due date, phone, status. One shared Google Sheet becomes the single source of truth."
+      },
+      {
+        "n": 3,
+        "headline": "Step 2: approved *templates*",
+        "body": "Polite messages, approved on WhatsApp Business. A friendly nudge before the due date, a firmer one after."
+      },
+      {
+        "n": 4,
+        "headline": "Step 3: a UPI *link*",
+        "body": "Every reminder carries a payment link, so paying takes one tap instead of 'send your GPay number'."
+      },
+      {
+        "n": 5,
+        "headline": "Step 4: status *updates*",
+        "body": "When the payment gateway confirms, the sheet marks 'Paid' and the next reminders cancel. No awkward double chasing."
+      },
+      {
+        "n": 6,
+        "headline": "Step 5: you handle the *exceptions*",
+        "body": "Still unpaid after the second reminder? You get a short list to call personally. That's your only job."
+      },
+      {
+        "n": 7,
+        "headline": "Sheet → WhatsApp → *paid*",
+        "body": "Recap: one sheet, approved templates, UPI link, auto status, human for exceptions. Save this for your next billing cycle."
+      }
+    ],
+    "cta": "Save this",
+    "caption": "The awkward part of business, automated.\nOne sheet, polite WhatsApp templates, a UPI link and auto status updates.\nSave this for your next billing cycle.",
+    "hashtags": [
+      "#whatsappautomation",
+      "#aiautomation",
+      "#nocode",
+      "#businessautomation",
+      "#smallbusinessindia",
+      "#zelexto",
+      "#kochi"
+    ],
+    "post_time": "09:00"
+  }
+}

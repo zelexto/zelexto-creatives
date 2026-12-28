@@ -1,0 +1,132 @@
+{
+  "date": "2027-01-13",
+  "weekday": "Wed",
+  "pillar": "AI",
+  "topic": "An AI support agent trained on your FAQs — what it can do, what it shouldn't, and guardrails",
+  "trend_note": "Governing what an AI agent can access, the way you would an employee, is a 2027 prediction theme (TRENDS #4), and AI disclosure rules are also expected to grow.",
+  "verify": "Present disclosure rules as a prediction. The DPDP Act is still being phased in, so check its current status before mentioning any obligations. The delivery example is a CONCEPT.",
+  "reel": {
+    "title": "Sorry, I didn't understand that",
+    "style": "motion-graphic",
+    "existing_asset": "",
+    "hook": "\"Sorry, I didn't understand that.\"",
+    "beats": [
+      {
+        "t": "0–1.5s",
+        "visual": "An old-style chatbot on a chat screen replies 'Sorry, I didn't understand that' three times, each bubble a little more cracked.",
+        "text": "\"Sorry, I didn't understand that.\""
+      },
+      {
+        "t": "1.5–7s",
+        "visual": "A menu bot shows 'Press 1 for timings, 2 for prices'. The customer types 'do u deliver to aluva?' and gets stuck in a loop.",
+        "text": "Old chatbots follow a script."
+      },
+      {
+        "t": "7–14s",
+        "visual": "The same question goes to an AI agent: 'Yes, we deliver to Aluva. Order before 4 PM for same-day.' A small 'From your FAQ' source tag. CONCEPT tag.",
+        "text": "AI agents read your FAQs and answer.",
+        "vo": "It understands the question, not just keywords."
+      },
+      {
+        "t": "14–20s",
+        "visual": "A guardrails panel slides in. Can: answer FAQs, check order status. Can't: approve refunds, give medical advice. Hands off: when angry or unsure.",
+        "text": "With clear rules on what it can't do."
+      },
+      {
+        "t": "20–25s",
+        "visual": "The chat passes to a human avatar with a three-line summary card.",
+        "text": "Unsure? It hands over to your team."
+      },
+      {
+        "t": "25–29s",
+        "visual": "Zelexto end card.",
+        "text": "DM \"AI\" to scope yours"
+      }
+    ],
+    "cta": "DM \"AI\"",
+    "caption": "\"Sorry, I didn't understand that.\" Your customers have heard it enough.\nAn AI support agent answers from your real FAQs, follows your rules and hands tricky chats to your team.\nGuardrails are in today's carousel.\nDM \"AI\" and we'll scope one for your business.",
+    "hashtags": [
+      "#aiagents",
+      "#aiautomation",
+      "#whatsappautomation",
+      "#businessautomation",
+      "#zelexto",
+      "#kochi"
+    ],
+    "audio": "A sad error beep repeating on beat 1, a looping elevator-music joke on beat 2, then a clean modern pulse from beat 3.",
+    "post_time": "19:30"
+  },
+  "post": {
+    "layout": "versus",
+    "headline": "Chatbot vs AI *agent*",
+    "subtext": "One follows a script. The other understands the question.",
+    "visual": "Two columns. Left, 'Chatbot': rigid menu buttons, 'Press 1, 2, 3', a dead-end icon. Right, 'AI agent': a natural question, a grounded answer tagged 'from your FAQ', and a handoff arrow to a human. CONCEPT tag.",
+    "cta": "Save this",
+    "caption": "Chatbot vs AI agent: they're not the same thing.\nA chatbot follows a menu. An agent understands, answers from your info and knows when to hand over.\nSave this for when someone tries to sell you 'AI'.",
+    "hashtags": [
+      "#aiagents",
+      "#aiautomation",
+      "#businessautomation",
+      "#smallbusinessindia",
+      "#zelexto"
+    ],
+    "post_time": "13:00"
+  },
+  "carousel": {
+    "title": "An AI support agent trained on your FAQs",
+    "style": "canvas",
+    "slides": [
+      {
+        "n": 1,
+        "headline": "Train an AI agent on your *FAQs*",
+        "body": "What it can do, what it shouldn't, and the guardrails that keep it safe."
+      },
+      {
+        "n": 2,
+        "headline": "It starts with your *answers*",
+        "body": "Prices, timings, delivery areas, policies. Your real FAQs become its knowledge."
+      },
+      {
+        "n": 3,
+        "headline": "It *understands* questions",
+        "body": "Typos, Manglish, half sentences. It matches meaning, not just keywords."
+      },
+      {
+        "n": 4,
+        "headline": "It can look things *up*",
+        "body": "Connected to your systems, it checks order status or open slots. Read-only by default."
+      },
+      {
+        "n": 5,
+        "headline": "What it *shouldn't* do",
+        "body": "Promise refunds, give medical or legal advice, or invent answers it can't find."
+      },
+      {
+        "n": 6,
+        "headline": "Guardrails, *written* down",
+        "body": "Answer only from approved info. Hand off when unsure. Log every chat. Say it's AI."
+      },
+      {
+        "n": 7,
+        "headline": "Humans stay in *charge*",
+        "body": "Angry customer or tricky case? It passes the chat to your team with a summary."
+      },
+      {
+        "n": 8,
+        "headline": "Support that never *sleeps*",
+        "body": "FAQs in, guardrails on, humans on call. Book a free consultation to scope yours."
+      }
+    ],
+    "cta": "Book a free consultation",
+    "caption": "An AI support agent is only as good as its answers and its rules.\nWhat it should do, what it shouldn't, and how to keep humans in charge.\nBook a free consultation and we'll scope one with you.",
+    "hashtags": [
+      "#aiagents",
+      "#aiautomation",
+      "#whatsappautomation",
+      "#nocode",
+      "#zelexto",
+      "#kerala"
+    ],
+    "post_time": "09:00"
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-25",
+  "weekday": "Fri",
+  "pillar": "FESTIVE",
+  "topic": "Christmas: 5 upgrades to gift your business in 2027",
+  "trend_note": "Christmas Day. Warm greeting, but every piece still gives owners something useful to act on in January.",
+  "verify": "",
+  "reel": {
+    "title": "5 gifts your business actually wants",
+    "style": "motion-graphic",
+    "existing_asset": "",
+    "hook": "Five gifts your business actually wants",
+    "beats": [
+      {
+        "t": "0–1.5s",
+        "visual": "A violet-ribboned gift box shakes on a warm dark background with soft fairy lights",
+        "text": "Five gifts your business actually wants"
+      },
+      {
+        "t": "1.5–6s",
+        "visual": "Box 1 opens: a phone screen loads a page instantly",
+        "text": "A website that loads fast"
+      },
+      {
+        "t": "6–10s",
+        "visual": "Box 2 opens: a green WhatsApp button pops out and sticks to a page",
+        "text": "One-tap WhatsApp on every page"
+      },
+      {
+        "t": "10–14s",
+        "visual": "Box 3 opens: a map pin with a complete Google Business Profile card",
+        "text": "A complete Google profile"
+      },
+      {
+        "t": "14–19s",
+        "visual": "Box 4 opens: a chat bubble replies at 2:07 AM (CONCEPT)",
+        "text": "An automation that replies at 2am",
+        "vo": "And one that books, too."
+      },
+      {
+        "t": "19–24s",
+        "visual": "Box 5 opens: a booking calendar with a UPI tick",
+        "text": "Booking and UPI, no phone calls"
+      },
+      {
+        "t": "24–28s",
+        "visual": "All five boxes line up under a star; CTA card",
+        "text": "Merry Christmas. Comment \"GIFT\" for the list."
+      }
+    ],
+    "cta": "Comment \"GIFT\" for the checklist",
+    "caption": "Five gifts your business actually wants this year.\nNone come wrapped. All of them keep working after the holidays.\nComment \"GIFT\" and we'll send you the checklist.\nMerry Christmas from all of us in Kochi.",
+    "hashtags": [
+      "#zelexto",
+      "#kochi",
+      "#kerala",
+      "#smallbusinessindia",
+      "#christmas2026",
+      "#websitetips",
+      "#businessautomation"
+    ],
+    "audio": "Soft acoustic Christmas instrumental (royalty-free), gentle bell SFX on each box opening",
+    "post_time": "19:30"
+  },
+  "post": {
+    "layout": "Big-type",
+    "headline": "Merry Christmas from *Kochi*.",
+    "subtext": "Thank you for reading, sharing and sending us the hard questions this year. Rest well. 2027 is coming.",
+    "visual": "Canvas background, oversized serif headline. A small star drawn as a blinking text cursor. zelexto.studio wordmark and 09°56′N · 76°15′E in the corner.",
+    "cta": "Share with a founder",
+    "caption": "Merry Christmas from Kochi.\nTo every founder who worked through December: take the day off. Seriously.\nShare this with one who needs to hear it.",
+    "hashtags": [
+      "#zelexto",
+      "#kochi",
+      "#kerala",
+      "#christmas2026",
+      "#founderlife",
+      "#smallbusinessindia"
+    ],
+    "post_time": "13:00"
+  },
+  "carousel": {
+    "title": "5 upgrades to gift your business in 2027",
+    "style": "canvas",
+    "slides": [
+      {
+        "n": 1,
+        "headline": "5 upgrades to *gift* your business",
+        "body": "None of them come wrapped. All of them keep working after the holidays."
+      },
+      {
+        "n": 2,
+        "headline": "A *faster* website",
+        "body": "Most visitors arrive on phones and mobile data. A slow page loses them before the menu loads."
+      },
+      {
+        "n": 3,
+        "headline": "A *WhatsApp* button",
+        "body": "On every page, one tap, with a prefilled message. Make starting a conversation effortless."
+      },
+      {
+        "n": 4,
+        "headline": "A complete *profile*",
+        "body": "Google Business Profile with hours, photos, services and the right category. Free, and often seen first."
+      },
+      {
+        "n": 5,
+        "headline": "One *automation*",
+        "body": "Auto-reply to enquiries, confirm bookings or ask for a review after a visit. Start with one."
+      },
+      {
+        "n": 6,
+        "headline": "A way to *book*",
+        "body": "Let customers book, order or pay by UPI without calling you in your busiest hour."
+      },
+      {
+        "n": 7,
+        "headline": "Your 2027 *list*",
+        "body": "Speed, WhatsApp, profile, automation, booking. Pick the two that hurt most. Save this for January."
+      }
+    ],
+    "cta": "Save this",
+    "caption": "Christmas gift ideas for the one thing you never buy for: your business.\nFive upgrades, all useful by February.\nSave this and open it again on 2 January.",
+    "hashtags": [
+      "#zelexto",
+      "#smallbusinessindia",
+      "#websitetips",
+      "#localseo",
+      "#whatsappautomation",
+      "#christmas2026"
+    ],
+    "post_time": "09:00"
+  }
+}

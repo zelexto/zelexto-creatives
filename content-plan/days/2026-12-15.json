@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-15",
+  "weekday": "Tue",
+  "pillar": "PULSE",
+  "topic": "The web has a second visitor now: AI agents that browse, compare and book for customers — is your site agent-ready?",
+  "trend_note": "Funding is flowing into \"agent-ready web\" infrastructure (agent identity, login and payment layers), and O'Reilly Radar (Dec 2026) suggests giving web apps interfaces agents can use.",
+  "verify": "Re-check the latest agent-browsing and agent-payment news before posting. Describe it as \"AI agents\" generally; avoid naming products or quoting funding amounts unless verified that week.",
+  "reel": {
+    "title": "Your next visitor might not be human",
+    "style": "screen-record",
+    "existing_asset": "",
+    "hook": "Your next visitor might not be human.",
+    "beats": [
+      {
+        "t": "0–1.5s",
+        "visual": "Browser frame on a CONCEPT salon site. A cursor moves too fast and too straight, with a small robot tag following it.",
+        "text": "Your next visitor might not be human.",
+        "vo": ""
+      },
+      {
+        "t": "1.5–7s",
+        "visual": "Side panel shows an AI agent log: \"Find a salon in Edappally, Saturday 4 PM, under ₹1,500.\"",
+        "text": "AI agents now shop for people.",
+        "vo": "Customers are starting to send AI agents to compare and book for them."
+      },
+      {
+        "t": "7–13s",
+        "visual": "Agent lands on a cluttered site. Prices hidden in an image, booking via \"DM us\". Log turns red: \"Could not find price. Skipping.\"",
+        "text": "Can't read it? It *skips* you.",
+        "vo": "If an agent can't read your prices or book a slot, it moves on."
+      },
+      {
+        "t": "13–21s",
+        "visual": "Agent on a clean CONCEPT site: clear services list, structured prices, simple booking form. Log turns green: \"Slot found. Booked.\"",
+        "text": "Clear sites get booked.",
+        "vo": "Clear structure, real prices on the page and a simple booking flow."
+      },
+      {
+        "t": "21–27s",
+        "visual": "Ink end card with a share icon. Carousel thumbnail slides in.",
+        "text": "Agent-ready checklist in today's carousel",
+        "vo": "Send this to a founder whose site still says \"DM for price\"."
+      }
+    ],
+    "cta": "Share with a founder",
+    "caption": "Your next website visitor might be an AI agent shopping for a customer.\nIf it can't read your prices or book a slot, it skips you.\nAgent-ready checklist in today's carousel.\nShare with a founder.",
+    "hashtags": [
+      "#aiagents",
+      "#webdevelopment",
+      "#aisearch",
+      "#smallbusinessindia",
+      "#zelexto",
+      "#kerala"
+    ],
+    "audio": "Glitchy digital bed, soft robotic blips on each log line, error buzz on the red log, clean chime on \"Booked\".",
+    "post_time": "19:30"
+  },
+  "post": {
+    "layout": "terminal",
+    "headline": "Your website has a *new* visitor.",
+    "subtext": "AI agents now browse, compare and book on behalf of customers. Is your site ready for both?",
+    "visual": "Terminal window on ink. Lines: \"> agent.visit('yourbusiness.in')\", \"> reading prices… not found\", \"> booking flow… DM only\", \"> result: skipped\". Last line blinking in violet. Label: CONCEPT.",
+    "cta": "Comment \"AGENT\" for the checklist",
+    "caption": "Your website now has two audiences: people and AI agents.\nAgents need clear structure, readable prices and a simple way to book.\nComment \"AGENT\" for the agent-ready checklist.",
+    "hashtags": [
+      "#aiagents",
+      "#websitetips",
+      "#webdevelopment",
+      "#businessautomation",
+      "#zelexto",
+      "#kochi"
+    ],
+    "post_time": "13:00"
+  },
+  "carousel": {
+    "title": "Is your site agent-ready?",
+    "style": "dark",
+    "slides": [
+      {
+        "n": 1,
+        "headline": "Is your site *agent-ready*?",
+        "body": "AI agents are starting to browse, compare and book for customers. Here's what they need."
+      },
+      {
+        "n": 2,
+        "headline": "Real *text*, not pictures",
+        "body": "Menus, prices and services as text on the page. An image of a price list is invisible to most agents."
+      },
+      {
+        "n": 3,
+        "headline": "A clear *structure*",
+        "body": "Proper headings, one page per service and simple navigation. Humans like it too."
+      },
+      {
+        "n": 4,
+        "headline": "Schema says *what* you are",
+        "body": "Structured data spells out your business type, hours, location and offerings in a machine-readable way."
+      },
+      {
+        "n": 5,
+        "headline": "Booking without a *DM*",
+        "body": "\"DM for details\" stops an agent cold. A simple form or booking page lets it finish the job."
+      },
+      {
+        "n": 6,
+        "headline": "Fast and *stable*",
+        "body": "Pages that load quickly and don't break mid-flow. Agents don't wait around either."
+      },
+      {
+        "n": 7,
+        "headline": "Decide what agents can *do*",
+        "body": "Viewing and enquiring are easy wins. Payments and accounts need careful rules. Plan it, don't drift into it."
+      },
+      {
+        "n": 8,
+        "headline": "Build for both *visitors*.",
+        "body": "Clear for humans, readable for agents. DM \"AUDIT\" and we'll check yours."
+      }
+    ],
+    "cta": "DM \"AUDIT\"",
+    "caption": "Tech pulse: AI agents are becoming web users.\nWhat that means for your business site, in 6 practical checks.\nDM \"AUDIT\" and we'll check how agent-ready you are.",
+    "hashtags": [
+      "#aiagents",
+      "#aisearch",
+      "#webdevelopment",
+      "#websitetips",
+      "#smallbusinessindia",
+      "#zelexto",
+      "#kerala"
+    ],
+    "post_time": "09:00"
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "date": "2027-01-22",
+  "weekday": "Fri",
+  "pillar": "SEO",
+  "topic": "6 mistakes that make your website invisible on Google",
+  "trend_note": "As AI answers take over more of Search, basic indexing and structure matter even more: if Google can't crawl a page, neither classic results nor AI features can use it.",
+  "verify": "",
+  "reel": {
+    "title": "Your website might be hiding",
+    "style": "motion-graphic",
+    "existing_asset": "",
+    "hook": "Your website might be hiding from Google.",
+    "beats": [
+      {
+        "t": "0–1.5s",
+        "visual": "A website card ducks behind a giant Google-style search bar (generic, no logo). Peek animation.",
+        "text": "Your website might be hiding from Google."
+      },
+      {
+        "t": "1.5–8s",
+        "visual": "Code snippet zooms in: <meta name=\"robots\" content=\"noindex\"> glowing red.",
+        "text": "1. A leftover 'noindex' tag",
+        "vo": "Number one: a noindex tag left over from the test site. It literally tells Google to skip you."
+      },
+      {
+        "t": "8–14s",
+        "visual": "robots.txt file with 'Disallow: /' highlighted.",
+        "text": "2. robots.txt blocking everything",
+        "vo": "Two: a robots file that blocks the whole site."
+      },
+      {
+        "t": "14–20s",
+        "visual": "Three quick flash cards: 'No sitemap', 'Text inside images', 'Same title on every page'.",
+        "text": "3–5. No sitemap. Text in images. Same titles.",
+        "vo": "No sitemap, important text trapped inside images, and the same title on every page."
+      },
+      {
+        "t": "20–26s",
+        "visual": "Phone with a slow loading bar crawling; user swipes away.",
+        "text": "6. Painfully slow on mobile",
+        "vo": "And six: a site that crawls on mobile."
+      },
+      {
+        "t": "26–30s",
+        "visual": "CTA card.",
+        "text": "Want us to check yours? DM \"AUDIT\""
+      }
+    ],
+    "cta": "DM \"AUDIT\"",
+    "caption": "Your website might be telling Google to go away, and you'd never know.\nNoindex tags, blocked robots files, no sitemap, text in images, duplicate titles, slow mobile pages.\nAll six explained in today's carousel.\nWant a quick check? DM \"AUDIT\".",
+    "hashtags": [
+      "#seo",
+      "#websitetips",
+      "#localseo",
+      "#webdevelopment",
+      "#smallbusinessindia",
+      "#zelexto"
+    ],
+    "audio": "Playful sneaky pizzicato bed; alarm 'boop' on each mistake; clean resolve on the CTA.",
+    "post_time": "19:30"
+  },
+  "post": {
+    "layout": "terminal",
+    "headline": "Is your site telling Google to *leave*?",
+    "subtext": "One line of code can hide your whole website. It's often left behind after launch.",
+    "visual": "Dark terminal window. Line 1: '$ view-source yourwebsite.in'. Line 3 highlighted in red: <meta name=\"robots\" content=\"noindex\">. A small annotation arrow: 'This line = invisible on Google'.",
+    "cta": "Comment \"CHECK\" for the checklist",
+    "caption": "One line of code can make your whole site invisible on Google.\nIt's called noindex, and it often survives from the test version.\nComment \"CHECK\" and we'll send the 6-point visibility checklist.",
+    "hashtags": [
+      "#seo",
+      "#websitetips",
+      "#webdevelopment",
+      "#developerlife",
+      "#zelexto",
+      "#kochi"
+    ],
+    "post_time": "13:00"
+  },
+  "carousel": {
+    "title": "6 mistakes that make your website invisible",
+    "style": "canvas",
+    "slides": [
+      {
+        "n": 1,
+        "headline": "6 mistakes that make you *invisible*",
+        "body": "Your site can look perfect and still be hidden from Google. Check these six this weekend."
+      },
+      {
+        "n": 2,
+        "headline": "1. A leftover *noindex*",
+        "body": "A tag from the test site that tells Google 'don't list this'. Check your page source or Search Console."
+      },
+      {
+        "n": 3,
+        "headline": "2. A blocking *robots.txt*",
+        "body": "'Disallow: /' tells crawlers to stay out of the entire site. One line, total invisibility."
+      },
+      {
+        "n": 4,
+        "headline": "3. No *sitemap*",
+        "body": "No sitemap and no Search Console setup means Google finds your pages slowly, or not at all."
+      },
+      {
+        "n": 5,
+        "headline": "4. Text inside *images*",
+        "body": "Services and prices baked into a JPEG can't be read like text. Put important words in real text."
+      },
+      {
+        "n": 6,
+        "headline": "5. The same *title* everywhere",
+        "body": "Every page called 'Home'? Give each page a unique title that says what it is and where you are."
+      },
+      {
+        "n": 7,
+        "headline": "6. Slow on *mobile*",
+        "body": "Huge images and heavy scripts make pages crawl on phones. Visitors leave, and it hurts how you show up."
+      },
+      {
+        "n": 8,
+        "headline": "Visible beats *beautiful*",
+        "body": "Noindex, robots.txt, sitemap, real text, unique titles, mobile speed. Save this and check your site this weekend."
+      }
+    ],
+    "cta": "Save this",
+    "caption": "Six quiet mistakes that hide good websites from Google.\nMost take minutes to fix once you know where to look.\nSave this and check your site this weekend.",
+    "hashtags": [
+      "#seo",
+      "#localseo",
+      "#websitetips",
+      "#aisearch",
+      "#smallbusinessindia",
+      "#zelexto",
+      "#kerala"
+    ],
+    "post_time": "09:00"
+  }
+}

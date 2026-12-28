@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-23",
+  "weekday": "Wed",
+  "pillar": "AI",
+  "topic": "Your AI agent doesn't take Christmas off — holiday enquiries answered at 2 AM",
+  "trend_note": "Christmas and New Year week: owners and staff take leave, enquiries keep coming. Voice and chat AI agents are a widely discussed 2027 trend.",
+  "verify": "The existing reel's lock screens show \"Thursday, 11 December\" and \"Friday, 12 December\" (2025 weekdays; in 2026 these dates fall on Fri/Sat). Fine as a demo, but re-render with neutral dates if anyone will notice. All chats in the reel are CONCEPT/demo data.",
+  "reel": {
+    "title": "2:13 AM",
+    "style": "motion-graphic",
+    "existing_asset": "videos/2am-ai-agent/out/zelexto-2am-ai-agent.mp4",
+    "hook": "Your customers don't keep office hours.",
+    "beats": [
+      {
+        "t": "0–5s",
+        "visual": "Phone lock screen at 2:13 AM, \"3 unread enquiries\": \"Do you deliver to Kakkanad?\", \"What's the price for an office order?\", \"Are you open this Sunday?\"",
+        "text": "Your customers don't keep office hours.",
+        "vo": ""
+      },
+      {
+        "t": "5–9s",
+        "visual": "Dark room, the phone face down on a nightstand.",
+        "text": "You're *asleep*. Most replies wait till morning.",
+        "vo": ""
+      },
+      {
+        "t": "9–15s",
+        "visual": "\"Unless your AI agent is awake.\" Then a live chat: customer asks about delivery to Kakkanad, agent confirms, asks if it's an event, then offers call slots. Verbs land: Answers. Qualifies. Books.",
+        "text": "Unless your AI agent is *awake*.",
+        "vo": ""
+      },
+      {
+        "t": "15–19s",
+        "visual": "Lock screen at 8:00 AM with notifications: follow-up sent, new lead added to CRM, call booked 11:00 AM.",
+        "text": "Wake up to booked *calls*.",
+        "vo": ""
+      },
+      {
+        "t": "19–24s",
+        "visual": "\"Built around your business.\" Capability cards: AI chat agents · Lead qualification · Booking & CRM automation · Custom integrations.",
+        "text": "Built around *your* business.",
+        "vo": ""
+      },
+      {
+        "t": "24–28s",
+        "visual": "End card: \"Put your business on autopilot.\" Lime CTA \"Book a free AI consultation\".",
+        "text": "Put your business on *autopilot*.",
+        "vo": ""
+      }
+    ],
+    "cta": "Book a free consultation",
+    "caption": "It's 2 AM on Christmas week. Someone just asked if you're open.\nYour AI agent doesn't take holidays: it answers, qualifies and books.\nBook a free AI consultation before the new-year rush.",
+    "hashtags": [
+      "#aiagents",
+      "#aiautomation",
+      "#whatsappautomation",
+      "#businessautomation",
+      "#smallbusinessindia",
+      "#zelexto"
+    ],
+    "audio": "Use the reel's original synthesized soundtrack (baked in). Optional: very faint sleigh-bell layer under the first 5s for the Christmas tie-in.",
+    "post_time": "19:30"
+  },
+  "post": {
+    "layout": "versus",
+    "headline": "Out of office vs AI *agent*.",
+    "subtext": "One says \"back on the 2nd\". The other books the order tonight.",
+    "visual": "Versus split. Left, grey: auto-reply bubble \"We are closed for holidays. Will revert after 2 Jan.\" Right, violet: AI agent bubble answering a cake-order question, offering two pickup slots, and \"Order confirmed\". Label: CONCEPT.",
+    "cta": "DM \"AI\"",
+    "caption": "Out-of-office says \"we'll get back to you\". Customers don't wait that long.\nAn AI agent answers, takes the order and books it, even on 25 December.\nDM \"AI\" to set one up for the new year.",
+    "hashtags": [
+      "#aiagents",
+      "#whatsappautomation",
+      "#aiautomation",
+      "#smallbusinessindia",
+      "#zelexto",
+      "#kochi"
+    ],
+    "post_time": "13:00"
+  },
+  "carousel": {
+    "title": "The holiday AI agent: what to set up",
+    "style": "dark",
+    "slides": [
+      {
+        "n": 1,
+        "headline": "Your AI agent doesn't take *Christmas* off",
+        "body": "How to keep answering enquiries while your team is on holiday."
+      },
+      {
+        "n": 2,
+        "headline": "Load your *holiday* facts",
+        "body": "Closed days, delivery cut-offs, revised hours. The agent answers with today's truth, not last month's."
+      },
+      {
+        "n": 3,
+        "headline": "Answer the *top* questions",
+        "body": "Open on Sunday? Deliver to my area? Price for a bulk order? Give it clear answers to each."
+      },
+      {
+        "n": 4,
+        "headline": "Take bookings for *later*",
+        "body": "Closed till the 2nd? The agent still books slots for when you reopen. The demand doesn't vanish."
+      },
+      {
+        "n": 5,
+        "headline": "Capture every *lead*",
+        "body": "Name, number, need and timing go straight into your sheet or CRM. No lost chats."
+      },
+      {
+        "n": 6,
+        "headline": "Know when to *hand over*",
+        "body": "Complaints, custom quotes and urgent issues get flagged to a human, with the full chat attached."
+      },
+      {
+        "n": 7,
+        "headline": "Set the *limits*",
+        "body": "Decide what it can promise and what it can't: discounts, refunds, delivery times. Rules first."
+      },
+      {
+        "n": 8,
+        "headline": "Rest. It's *covered*.",
+        "body": "Facts, answers, bookings, leads, handover, limits. Comment \"HOLIDAY\" for the checklist."
+      }
+    ],
+    "cta": "Comment \"HOLIDAY\" for the checklist",
+    "caption": "Your team deserves a holiday. Your enquiries won't take one.\nHow to set up an AI agent that covers you over Christmas and New Year.\nComment \"HOLIDAY\" for the setup checklist.",
+    "hashtags": [
+      "#aiagents",
+      "#aiautomation",
+      "#whatsappautomation",
+      "#businessautomation",
+      "#nocode",
+      "#zelexto",
+      "#kerala"
+    ],
+    "post_time": "09:00"
+  }
+}

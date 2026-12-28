@@ -1,0 +1,130 @@
+{
+  "date": "2027-01-25",
+  "weekday": "Mon",
+  "pillar": "MYTH",
+  "topic": "'Chatbots annoy customers' — bad bots vs useful AI agents",
+  "trend_note": "Voice and chat AI on business phone lines and WhatsApp is widely predicted to become common in 2027, so the difference between a menu bot and a useful agent matters now.",
+  "verify": "Language support (for example Malayalam and Manglish) depends on the model and setup; test before promising it to a client. Keep 2027 adoption framed as a prediction.",
+  "reel": {
+    "title": "They don't hate bots. Just bad ones.",
+    "style": "meme/skit",
+    "existing_asset": "",
+    "hook": "They don't hate bots. Just bad ones.",
+    "beats": [
+      {
+        "t": "0–1.5s",
+        "visual": "Split screen. Left: grey 'Bad bot'. Right: violet 'Useful agent'. Customer in the middle looking tired.",
+        "text": "They don't hate bots. Just bad ones."
+      },
+      {
+        "t": "1.5–8s",
+        "visual": "Left side: customer types 'I need to change my appointment'. Bot: 'Sorry, I didn't understand. Press 1 for Timings, 2 for Offers, 3 for Main Menu.'",
+        "text": "Bad bot: press 1, 2, 3…",
+        "vo": "The bad bot gives you a menu. Again."
+      },
+      {
+        "t": "8–13s",
+        "visual": "Customer types it again. Bot: 'Press 1 for Timings.' Customer stares into camera.",
+        "text": "Loop. Loop. Loop."
+      },
+      {
+        "t": "13–21s",
+        "visual": "Right side: same message. Agent: 'Sure. Thursday 4 PM or Friday 11 AM?' Customer taps Friday. 'Done. Confirmation sent on WhatsApp.'",
+        "text": "Useful agent: understands, then acts",
+        "vo": "A useful agent understands the question and actually does the job."
+      },
+      {
+        "t": "21–27s",
+        "visual": "Customer asks something tricky. Agent: 'Let me pass you to our team, they'll have the full chat.'",
+        "text": "Knows when to hand over",
+        "vo": "And when it can't help, it hands you to a human, with the context."
+      },
+      {
+        "t": "27–31s",
+        "visual": "CTA card with 'CONCEPT' tag.",
+        "text": "Want the useful kind? DM \"AI\""
+      }
+    ],
+    "cta": "DM \"AI\"",
+    "caption": "Customers don't hate bots. They hate 'Press 1 for main menu'.\nA useful AI agent understands plain language, gets things done and hands over to a human when needed.\nMyth vs reality in today's carousel. (CONCEPT demo.)\nWant the useful kind? DM \"AI\".",
+    "hashtags": [
+      "#aiagents",
+      "#whatsappautomation",
+      "#aiautomation",
+      "#businessautomation",
+      "#smallbusinessindia",
+      "#zelexto"
+    ],
+    "audio": "Left side: flat elevator-music loop; right side: crisp upbeat track. Hard audio switch on the split.",
+    "post_time": "19:30"
+  },
+  "post": {
+    "layout": "Impact",
+    "headline": "Press 1 for *frustration*.",
+    "subtext": "That's a menu, not AI. Useful agents understand, act, and know when to call a human.",
+    "visual": "Giant phone keypad filling the frame, every key greyed out except '1', which is labelled 'frustration' in violet. Small labels on other keys: '2: repeat menu', '3: start again', '0: give up'.",
+    "cta": "Save this",
+    "caption": "Press 1 for frustration. Press 2 to hear this menu again.\nThat's why people think chatbots are annoying. Useful agents are a different thing.\nSave this for when you plan your customer support.",
+    "hashtags": [
+      "#aiagents",
+      "#foundermemes",
+      "#businessautomation",
+      "#smallbusinessindia",
+      "#zelexto",
+      "#kerala"
+    ],
+    "post_time": "13:00"
+  },
+  "carousel": {
+    "title": "Myth: chatbots annoy customers",
+    "style": "canvas",
+    "slides": [
+      {
+        "n": 1,
+        "headline": "Myth: chatbots *annoy* customers",
+        "body": "Reality is more specific. Customers don't hate automation. They hate being stuck. Here's the difference."
+      },
+      {
+        "n": 2,
+        "headline": "Reality: *bad* bots annoy",
+        "body": "Rigid menus, keyword matching, no way out. 'Sorry, I didn't understand' on repeat."
+      },
+      {
+        "n": 3,
+        "headline": "A useful agent *understands*",
+        "body": "Customers type the way they talk. A well-set-up agent can handle plain questions, not just exact keywords."
+      },
+      {
+        "n": 4,
+        "headline": "It actually *does* things",
+        "body": "Checks slots, books, reschedules and sends the confirmation. Not just a link to your FAQ page."
+      },
+      {
+        "n": 5,
+        "headline": "It knows when to *stop*",
+        "body": "Complaints, edge cases, upset customers: it hands over to a person with the full chat, so nobody repeats themselves."
+      },
+      {
+        "n": 6,
+        "headline": "It stays in its *lane*",
+        "body": "It answers only from your approved info. No invented prices, no promises you didn't make."
+      },
+      {
+        "n": 7,
+        "headline": "Build the *useful* kind",
+        "body": "Understands, acts, hands over, stays honest. Book a free consultation to see what fits your business."
+      }
+    ],
+    "cta": "Book a free consultation",
+    "caption": "Myth: chatbots annoy customers. Reality: bad bots do.\nThe useful kind understands, acts, hands over to humans and never makes things up.\nBook a free consultation, link in bio.",
+    "hashtags": [
+      "#aiagents",
+      "#aiautomation",
+      "#whatsappautomation",
+      "#businessautomation",
+      "#zelexto",
+      "#kochi"
+    ],
+    "post_time": "09:00"
+  }
+}

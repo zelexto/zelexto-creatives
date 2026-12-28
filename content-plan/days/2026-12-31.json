@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-31",
+  "weekday": "Thu",
+  "pillar": "BUILD",
+  "topic": "Our stack explained simply (Next.js, React Native/Flutter, Node, Postgres, AI APIs): you buy the result, we pick the tools",
+  "trend_note": "New Year's Eve: light, confident end-of-year piece.",
+  "verify": "",
+  "reel": {
+    "title": "Our stack, in plain words",
+    "style": "motion-graphic",
+    "existing_asset": "",
+    "hook": "You don't need to know React.",
+    "beats": [
+      {
+        "t": "0–1.5s",
+        "visual": "A wall of tech logos and jargon falls away like confetti",
+        "text": "You don't need to know React.",
+        "vo": "You buy the result. We pick the tools."
+      },
+      {
+        "t": "1.5–6s",
+        "visual": "A browser window loads a page instantly; label \"Next.js\"",
+        "text": "Websites: Next.js. Fast, and easy for Google to read."
+      },
+      {
+        "t": "6–11s",
+        "visual": "One code block splits into an iPhone and an Android phone",
+        "text": "Apps: React Native or Flutter. One codebase, both phones."
+      },
+      {
+        "t": "11–16s",
+        "visual": "Engine-room animation: gears for bookings, payments and WhatsApp",
+        "text": "Backend: Node. The engine room."
+      },
+      {
+        "t": "16–21s",
+        "visual": "A secure vault of order cards; label \"Postgres\"",
+        "text": "Data: Postgres. Where your orders live safely."
+      },
+      {
+        "t": "21–25s",
+        "visual": "A violet spark layer over the app: replies, summaries, search",
+        "text": "AI APIs: the smart layer."
+      },
+      {
+        "t": "25–29s",
+        "visual": "CTA card with a subtle \"2027\" countdown",
+        "text": "See what we build. Link in bio."
+      }
+    ],
+    "cta": "Link in bio",
+    "caption": "You don't need to know React to get a great website or app.\nHere's our stack in plain words, so you know what you're paying for.\nYou buy the result. We pick the tools.\nSee our work: link in bio.",
+    "hashtags": [
+      "#nextjs",
+      "#reactnative",
+      "#flutter",
+      "#webdevelopment",
+      "#appdevelopment",
+      "#zelexto"
+    ],
+    "audio": "Confident electronic track building towards a New Year's drop",
+    "post_time": "19:30"
+  },
+  "post": {
+    "layout": "terminal",
+    "headline": "2027 is *loading*.",
+    "subtext": "$ deploy 2027 → 99% · last-minute bugs fixed · Happy New Year's Eve from the studio.",
+    "visual": "A dark terminal window: a progress bar stuck at 99% made of tiny firework dots, a blinking cursor and \"npm run 2027\" in monospace.",
+    "cta": "Share with a founder",
+    "caption": "2027 is loading. Stuck at 99%, like every deploy ever.\nHappy New Year's Eve from the Zelexto studio in Kochi.\nShare with the founder who's still answering client calls tonight.",
+    "hashtags": [
+      "#developerlife",
+      "#newyear2027",
+      "#zelexto",
+      "#kochi",
+      "#startuplife"
+    ],
+    "post_time": "13:00"
+  },
+  "carousel": {
+    "title": "Our stack, explained simply",
+    "style": "canvas",
+    "slides": [
+      {
+        "n": 1,
+        "headline": "Our stack, explained *simply*",
+        "body": "You buy the result. We pick the tools. Here's what they are, in plain words."
+      },
+      {
+        "n": 2,
+        "headline": "Next.js for *websites*",
+        "body": "Pages load fast and search engines read them easily. Good for speed and basic SEO."
+      },
+      {
+        "n": 3,
+        "headline": "React Native or Flutter for *apps*",
+        "body": "One codebase for iPhone and Android. Faster to build, simpler to maintain."
+      },
+      {
+        "n": 4,
+        "headline": "Node for the *backend*",
+        "body": "The engine room: logins, bookings, payments, WhatsApp messages and the logic behind them."
+      },
+      {
+        "n": 5,
+        "headline": "Postgres for your *data*",
+        "body": "Customers, orders and records in a proven database, backed up properly."
+      },
+      {
+        "n": 6,
+        "headline": "AI APIs for the *smart* parts",
+        "body": "Replies, summaries, search and document reading, plugged in where they save real time."
+      },
+      {
+        "n": 7,
+        "headline": "Why it *matters* to you",
+        "body": "Widely used tools mean easier hiring, long-term support and no lock-in to one person."
+      },
+      {
+        "n": 8,
+        "headline": "You bring the *goal*",
+        "body": "We'll recommend the stack and explain why. DM \"BUILD\"."
+      }
+    ],
+    "cta": "DM \"BUILD\"",
+    "caption": "Next.js, React Native, Flutter, Node, Postgres. What do they actually mean for your business?\nOur stack, explained without the jargon.\nYou bring the goal. DM \"BUILD\".",
+    "hashtags": [
+      "#nextjs",
+      "#reactnative",
+      "#flutter",
+      "#webdevelopment",
+      "#appdevelopment",
+      "#zelexto",
+      "#kochi"
+    ],
+    "post_time": "09:00"
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "date": "2027-01-21",
+  "weekday": "Thu",
+  "pillar": "BUILD",
+  "topic": "Inside a booking app: auth, UPI payments, notifications, admin panel",
+  "trend_note": "",
+  "verify": "",
+  "reel": {
+    "title": "One tap. A lot happens.",
+    "style": "screen-record",
+    "existing_asset": "",
+    "hook": "One tap. Twelve things happen.",
+    "beats": [
+      {
+        "t": "0–1.5s",
+        "visual": "Phone frame, a clean salon booking app (CONCEPT). Thumb taps 'Book now'. Freeze frame with a glitch.",
+        "text": "One tap. Twelve things happen."
+      },
+      {
+        "t": "1.5–7s",
+        "visual": "The screen peels back to show an OTP login layer.",
+        "text": "Login: OTP, sessions, security",
+        "vo": "First, who are you? OTP login, sessions, keeping accounts safe."
+      },
+      {
+        "t": "7–13s",
+        "visual": "Calendar grid; two users grab the same slot, one gets 'Slot just taken'.",
+        "text": "Slots: no double booking",
+        "vo": "Then the slot check. Two people can't book the same chair."
+      },
+      {
+        "t": "13–19s",
+        "visual": "UPI payment sheet, success tick, plus a small 'failed → retry' path.",
+        "text": "Payments: UPI, failures, refunds",
+        "vo": "Payment by UPI, plus what happens when it fails or needs a refund."
+      },
+      {
+        "t": "19–25s",
+        "visual": "Notifications fan out: push, WhatsApp confirmation, reminder the day before.",
+        "text": "Notifications + reminders",
+        "vo": "Confirmation and reminders go out automatically."
+      },
+      {
+        "t": "25–30s",
+        "visual": "Admin dashboard on a laptop: today's bookings, staff, cancellations, labelled 'demo data'.",
+        "text": "Admin panel: the owner's cockpit",
+        "vo": "And behind it all, an admin panel to run the day."
+      },
+      {
+        "t": "30–33s",
+        "visual": "CTA card with 'CONCEPT' tag.",
+        "text": "Planning an app? DM \"BUILD\""
+      }
+    ],
+    "cta": "DM \"BUILD\"",
+    "caption": "You tap 'Book now'. Behind it: login, slot checks, UPI, notifications and an admin panel.\nThat's why 'just a simple booking app' is never just a screen.\nFull layer-by-layer breakdown in today's carousel. (CONCEPT app.)\nPlanning one? DM \"BUILD\".",
+    "hashtags": [
+      "#appdevelopment",
+      "#reactnative",
+      "#flutter",
+      "#uxdesign",
+      "#zelexto",
+      "#kochi"
+    ],
+    "audio": "Tense-to-satisfying build: ticking synth, each layer reveal on a bass hit, resolve on the admin panel.",
+    "post_time": "19:30"
+  },
+  "post": {
+    "layout": "Overlay",
+    "headline": "What you see is just the *tip*.",
+    "subtext": "Above water: a 'Book now' button. Below: everything that makes it work.",
+    "visual": "Iceberg illustration in brand style. Above the waterline: a phone with a single 'Book now' button. Below the waterline, stacked labels getting darker: Login & OTP · Slot logic · UPI payments · Refunds · Notifications · Admin panel · Security & backups. 'CONCEPT' tag bottom corner.",
+    "cta": "Share with a founder",
+    "caption": "What you see vs what we build.\nThe button is the tip. The app is everything underneath.\nShare with a founder who thinks an app is 'just a few screens'.",
+    "hashtags": [
+      "#appdevelopment",
+      "#startuplife",
+      "#uxdesign",
+      "#webdevelopment",
+      "#zelexto",
+      "#kerala"
+    ],
+    "post_time": "13:00"
+  },
+  "carousel": {
+    "title": "Inside a booking app (CONCEPT)",
+    "style": "dark",
+    "slides": [
+      {
+        "n": 1,
+        "headline": "Inside a booking *app*",
+        "body": "A layer-by-layer look at what's behind one 'Book now' button. CONCEPT app, built to explain."
+      },
+      {
+        "n": 2,
+        "headline": "Layer 1: *login*",
+        "body": "OTP sign-in, sessions and account safety. Customers stay logged in; strangers stay out."
+      },
+      {
+        "n": 3,
+        "headline": "Layer 2: *slots*",
+        "body": "Live availability, staff schedules, holidays and buffers. Two people can never grab the same slot."
+      },
+      {
+        "n": 4,
+        "headline": "Layer 3: *payments*",
+        "body": "UPI and cards through a payment gateway. Plus the hard part: failed payments, partial refunds and cancellations."
+      },
+      {
+        "n": 5,
+        "headline": "Layer 4: *notifications*",
+        "body": "Booking confirmation, a reminder before the appointment, and alerts when something changes. Push, SMS or WhatsApp."
+      },
+      {
+        "n": 6,
+        "headline": "Layer 5: the *admin* panel",
+        "body": "The owner's cockpit: today's bookings, staff, pricing, cancellations and simple reports, from any laptop."
+      },
+      {
+        "n": 7,
+        "headline": "Layer 6: *invisible* work",
+        "body": "Security, backups, speed and app store updates. Nobody sees it. Everybody notices when it's missing."
+      },
+      {
+        "n": 8,
+        "headline": "Now you know the *iceberg*",
+        "body": "Login, slots, payments, notifications, admin, security. Planning an app? Book a free consultation and we'll map yours."
+      }
+    ],
+    "cta": "Book a free consultation",
+    "caption": "One 'Book now' button. Six layers underneath.\nLogin, slots, UPI payments, notifications, admin panel and the invisible security work.\nPlanning an app? Book a free consultation, link in bio.",
+    "hashtags": [
+      "#appdevelopment",
+      "#flutter",
+      "#reactnative",
+      "#uxdesign",
+      "#smallbusinessindia",
+      "#zelexto",
+      "#kochi"
+    ],
+    "post_time": "09:00"
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-16",
+  "weekday": "Wed",
+  "pillar": "AI",
+  "topic": "WhatsApp enquiry → AI qualifies → books into your calendar, automatically",
+  "trend_note": "Agentic workflow automation is one of the most-cited 2027 predictions for small businesses (a prediction, not a fact). WhatsApp Business is already the main customer channel in India.",
+  "verify": "Confirm current WhatsApp Business Platform rules for automated replies and message templates before posting, and don't imply any specific pricing for messages.",
+  "reel": {
+    "title": "The enquiry you replied to tomorrow",
+    "style": "screen-record",
+    "existing_asset": "",
+    "hook": "You replied. They already booked elsewhere.",
+    "beats": [
+      {
+        "t": "0–1.5s",
+        "visual": "WhatsApp chat (CONCEPT physio clinic). Customer at 9:42 PM: \"Any slot tomorrow?\" Reply arrives at 10:15 AM next day. Customer: \"Booked somewhere else, thanks.\"",
+        "text": "You replied. They already booked elsewhere.",
+        "vo": ""
+      },
+      {
+        "t": "1.5–7s",
+        "visual": "Rewind effect. Same 9:42 PM message, but an AI assistant replies in seconds.",
+        "text": "Now with an AI *agent*.",
+        "vo": "Same message. This time an AI agent picks it up."
+      },
+      {
+        "t": "7–14s",
+        "visual": "Agent asks two questions: \"Is this for back or knee pain?\" and \"Morning or evening?\" Answers appear. A small \"Qualified\" tag lights up.",
+        "text": "It asks the right questions.",
+        "vo": "It asks what your front desk would ask."
+      },
+      {
+        "t": "14–20s",
+        "visual": "Agent shows three free slots pulled from a calendar. Customer taps \"Tomorrow 8 AM\". Calendar invite and reminder animate in.",
+        "text": "Then books the slot.",
+        "vo": "Then it books straight into your calendar and sends a reminder."
+      },
+      {
+        "t": "20–26s",
+        "visual": "Flow diagram: WhatsApp → AI qualifies → Calendar → Your team notified. \"demo data\" tag in the corner.",
+        "text": "You just show up.",
+        "vo": "Your team only steps in when it matters."
+      },
+      {
+        "t": "26–30s",
+        "visual": "End card with \"AI\" keyword in lime.",
+        "text": "DM \"AI\" to set this up",
+        "vo": ""
+      }
+    ],
+    "cta": "DM \"AI\"",
+    "caption": "You replied in the morning. They'd already booked somewhere else.\nAn AI agent on WhatsApp can answer, qualify and book while you sleep.\nFull workflow in today's carousel.\nDM \"AI\" to set it up.",
+    "hashtags": [
+      "#whatsappautomation",
+      "#aiautomation",
+      "#aiagents",
+      "#businessautomation",
+      "#smallbusinessindia",
+      "#zelexto",
+      "#kochi"
+    ],
+    "audio": "WhatsApp-style pop on each message (recreated, not the real sound), rewind whoosh at 1.5s, upbeat minimal synth after.",
+    "post_time": "19:30"
+  },
+  "post": {
+    "layout": "receipt",
+    "headline": "Every unanswered enquiry is a lost *booking*.",
+    "subtext": "You never see this bill. You still pay it.",
+    "visual": "A long thermal receipt titled \"MISSED THIS WEEK\". Lines: \"Sat 9:42 PM · Slot enquiry · No reply\", \"Sun 7:10 AM · Price question · Seen\", \"Mon 11:30 PM · Booking request · Replied too late\". Total: \"Bookings lost: ?\". Label: CONCEPT.",
+    "cta": "Book a free consultation",
+    "caption": "How many WhatsApp enquiries did you answer too late this week?\nYou don't get a bill for them, but you still pay.\nBook a free consultation and we'll map an AI agent to your enquiries.",
+    "hashtags": [
+      "#whatsappautomation",
+      "#aiautomation",
+      "#smallbusinessindia",
+      "#businessautomation",
+      "#zelexto",
+      "#kerala"
+    ],
+    "post_time": "13:00"
+  },
+  "carousel": {
+    "title": "WhatsApp to booked, automatically",
+    "style": "canvas",
+    "slides": [
+      {
+        "n": 1,
+        "headline": "From WhatsApp to *booked*. Automatically.",
+        "body": "The exact workflow, step by step. No extra staff."
+      },
+      {
+        "n": 2,
+        "headline": "Step 1: the *enquiry*",
+        "body": "A customer messages your WhatsApp Business number. Any hour, any day."
+      },
+      {
+        "n": 3,
+        "headline": "Step 2: instant *reply*",
+        "body": "The AI agent answers in seconds, in your tone, using your services, prices from and FAQs."
+      },
+      {
+        "n": 4,
+        "headline": "Step 3: it *qualifies*",
+        "body": "Two or three questions: what they need, when, where. Time-wasters filtered, real leads tagged."
+      },
+      {
+        "n": 5,
+        "headline": "Step 4: it *books*",
+        "body": "It offers free slots from your calendar. The customer picks one. Confirmation and reminder go out."
+      },
+      {
+        "n": 6,
+        "headline": "Step 5: your team gets *context*",
+        "body": "Lead saved with notes. Tricky questions get handed to a human with the full chat."
+      },
+      {
+        "n": 7,
+        "headline": "What it *saves*",
+        "body": "Late replies, back-and-forth scheduling and forgotten follow-ups. Your team does the work that needs people."
+      },
+      {
+        "n": 8,
+        "headline": "Answer fast. Book *more*.",
+        "body": "Enquiry, reply, qualify, book, hand over. Save this, then DM us when you're ready."
+      }
+    ],
+    "cta": "Save this",
+    "caption": "AI playbook: WhatsApp enquiry to booked appointment, with no one awake.\nFive steps, built around your calendar and your team.\nSave this for when your inbox gets busy.",
+    "hashtags": [
+      "#whatsappautomation",
+      "#aiagents",
+      "#aiautomation",
+      "#businessautomation",
+      "#nocode",
+      "#zelexto",
+      "#smallbusinessindia"
+    ],
+    "post_time": "09:00"
+  }
+}

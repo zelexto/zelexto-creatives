@@ -1,0 +1,137 @@
+{
+  "date": "2027-01-28",
+  "weekday": "Thu",
+  "pillar": "BUILD",
+  "topic": "Animated websites: when motion helps, when it hurts (speed, accessibility, reduced motion)",
+  "trend_note": "CSS scroll-driven animations and the View Transitions API make smooth motion cheaper to build than heavy JavaScript libraries, so the question shifts from 'can we' to 'should we'.",
+  "verify": "Check current browser support for CSS scroll-driven animations and the View Transitions API (e.g. caniuse.com) before posting any support claims.",
+  "reel": {
+    "title": "Pretty animation. Lost customer.",
+    "style": "motion-graphic",
+    "existing_asset": "",
+    "hook": "Pretty animation. Lost customer.",
+    "beats": [
+      {
+        "t": "0–1.5s",
+        "visual": "A fancy logo intro spins on a phone… and spins… a thumb swipes away. 'CONCEPT' tag.",
+        "text": "Pretty animation. Lost customer."
+      },
+      {
+        "t": "1.5–8s",
+        "visual": "Timer counts up over a 6-second intro loader.",
+        "text": "Motion that makes people wait = hurts",
+        "vo": "If motion makes people wait, it's costing you customers."
+      },
+      {
+        "t": "8–15s",
+        "visual": "Same site, redone: content shows instantly, sections gently reveal on scroll.",
+        "text": "Motion that guides the eye = helps",
+        "vo": "Good motion guides the eye to what matters."
+      },
+      {
+        "t": "15–21s",
+        "visual": "Button press with a tiny bounce and 'Added ✓'; page change with a smooth shared-element transition.",
+        "text": "Motion that confirms an action = helps",
+        "vo": "It confirms an action and makes page changes feel smooth."
+      },
+      {
+        "t": "21–27s",
+        "visual": "Settings toggle 'Reduce motion: ON'; the site switches to simple fades.",
+        "text": "Respect 'reduce motion'",
+        "vo": "And it respects people who switch motion off."
+      },
+      {
+        "t": "27–31s",
+        "visual": "CTA card.",
+        "text": "Want motion with a purpose? DM \"BUILD\""
+      }
+    ],
+    "cta": "DM \"BUILD\"",
+    "caption": "A 6-second animated intro is a 6-second reason to leave.\nGood motion guides, confirms and stays fast. It also respects 'reduce motion' settings.\nWhen it helps and when it hurts: full guide in today's carousel.\nDM \"BUILD\" for a site that moves with purpose.",
+    "hashtags": [
+      "#websiteanimation",
+      "#webdesign",
+      "#uxdesign",
+      "#webdevelopment",
+      "#nextjs",
+      "#zelexto"
+    ],
+    "audio": "Starts with a cheesy 'whoosh' intro sound looping annoyingly, then cuts to a clean minimal beat for the good version.",
+    "post_time": "19:30"
+  },
+  "post": {
+    "layout": "Split",
+    "headline": "Motion with a *purpose*",
+    "subtext": "If it doesn't guide, explain or confirm, it's decoration.",
+    "visual": "Split layout. Left (greyed): 'Decoration': 6-second intro, everything bouncing, autoplay video, scroll-jacking. Right (violet accents): 'Purpose': guides the eye, confirms actions, smooth page changes, reduce-motion friendly.",
+    "cta": "Save this",
+    "caption": "Every animation on your website should have a job.\nGuide the eye, explain a change, confirm an action. Otherwise it's just slowing people down.\nSave this before your next redesign.",
+    "hashtags": [
+      "#websiteanimation",
+      "#uxdesign",
+      "#webdesign",
+      "#websitetips",
+      "#zelexto",
+      "#kochi"
+    ],
+    "post_time": "13:00"
+  },
+  "carousel": {
+    "title": "Animated websites: when motion helps, when it hurts",
+    "style": "canvas",
+    "slides": [
+      {
+        "n": 1,
+        "headline": "When motion *helps* (and when it hurts)",
+        "body": "Animation can make a site feel premium or make people leave. The difference is purpose."
+      },
+      {
+        "n": 2,
+        "headline": "Helps: guiding *attention*",
+        "body": "A gentle reveal on scroll points the eye to your offer, your proof, your button."
+      },
+      {
+        "n": 3,
+        "headline": "Helps: confirming *actions*",
+        "body": "A small tick on 'Added to cart' or 'Booked' tells people it worked. Less doubt, fewer double taps."
+      },
+      {
+        "n": 4,
+        "headline": "Hurts: making people *wait*",
+        "body": "Long intros and loaders before content. Nobody visits your site to watch your logo spin."
+      },
+      {
+        "n": 5,
+        "headline": "Hurts: heavy *pages*",
+        "body": "Big video backgrounds and stacks of animation libraries slow phones down, especially on patchy mobile data."
+      },
+      {
+        "n": 6,
+        "headline": "Respect *reduced* motion",
+        "body": "Some people get dizzy from motion and switch it off. A good site detects that and calms down automatically."
+      },
+      {
+        "n": 7,
+        "headline": "Modern CSS does the *heavy* lifting",
+        "body": "Scroll-driven animations and view transitions now run in the browser itself, often without heavy scripts."
+      },
+      {
+        "n": 8,
+        "headline": "Motion should *serve*",
+        "body": "Guide, confirm, stay fast, respect reduced motion. Save this before your next redesign."
+      }
+    ],
+    "cta": "Save this",
+    "caption": "Animated websites look amazing until they make people wait.\nMotion should guide, confirm and stay fast, and respect people who turn it off.\nSave this before your next redesign.",
+    "hashtags": [
+      "#websiteanimation",
+      "#webdesign",
+      "#uxdesign",
+      "#webdevelopment",
+      "#nextjs",
+      "#zelexto",
+      "#kerala"
+    ],
+    "post_time": "09:00"
+  }
+}

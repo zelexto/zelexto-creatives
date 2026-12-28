@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-30",
+  "weekday": "Wed",
+  "pillar": "AI",
+  "topic": "5 tasks to automate before 2027 (lead capture, follow-ups, invoices, review requests, weekly reports)",
+  "trend_note": "Last working days of the year; owners are setting up January systems. Ties to TRENDS.md #4: owners are looking for people to build automations for them.",
+  "verify": "",
+  "reel": {
+    "title": "5 jobs to stop doing by hand",
+    "style": "screen-record",
+    "existing_asset": "",
+    "hook": "Still copy-pasting leads at midnight?",
+    "beats": [
+      {
+        "t": "0–1.5s",
+        "visual": "Tired hand doing Ctrl+C / Ctrl+V between WhatsApp and Excel at 11:58 PM",
+        "text": "Still copy-pasting leads at midnight?"
+      },
+      {
+        "t": "1.5–6s",
+        "visual": "CONCEPT flow: website form → Google Sheet row → WhatsApp alert (demo data)",
+        "text": "1. Leads land in one sheet. Automatically."
+      },
+      {
+        "t": "6–10s",
+        "visual": "CONCEPT: a lead with no reply for 2 days gets a friendly reminder message",
+        "text": "2. Follow-ups send themselves"
+      },
+      {
+        "t": "10–14s",
+        "visual": "CONCEPT: job marked \"Done\" → invoice with UPI link sent (demo data)",
+        "text": "3. Invoices go out when work's done"
+      },
+      {
+        "t": "14–18s",
+        "visual": "CONCEPT: day-after-visit WhatsApp with a Google review link",
+        "text": "4. Review requests, on autopilot"
+      },
+      {
+        "t": "18–23s",
+        "visual": "CONCEPT: Monday 9 AM email summary card (demo data)",
+        "text": "5. Weekly report, every Monday"
+      },
+      {
+        "t": "23–27s",
+        "visual": "CTA card",
+        "text": "Full workflows in the carousel. Save it."
+      }
+    ],
+    "cta": "Save this",
+    "caption": "Still copy-pasting leads at midnight? Five jobs to hand to automation before 2027.\nAll screens are CONCEPT builds with demo data.\nFull workflows in today's carousel. Save this.",
+    "hashtags": [
+      "#aiautomation",
+      "#businessautomation",
+      "#whatsappautomation",
+      "#nocode",
+      "#zelexto",
+      "#smallbusinessindia"
+    ],
+    "audio": "Upbeat lo-fi; satisfying whoosh as each flow completes",
+    "post_time": "19:30"
+  },
+  "post": {
+    "layout": "versus",
+    "headline": "Stop copy-pasting into *Excel*.",
+    "subtext": "New lead → row in your sheet → alert on your WhatsApp. Automatic. You just reply.",
+    "visual": "Left: a tired hand on Ctrl+C / Ctrl+V with a messy spreadsheet. Right: the same sheet filling itself with a WhatsApp alert, labelled CONCEPT · demo data.",
+    "cta": "Book a free consultation",
+    "caption": "Stop copy-pasting into Excel. Your evenings deserve better.\nOne automation can move every new lead into your sheet and ping you on WhatsApp.\nBook a free consultation and we'll map yours.",
+    "hashtags": [
+      "#aiautomation",
+      "#businessautomation",
+      "#whatsappautomation",
+      "#zelexto",
+      "#kochi",
+      "#smallbusinessindia"
+    ],
+    "post_time": "13:00"
+  },
+  "carousel": {
+    "title": "5 tasks to automate before 2027",
+    "style": "canvas",
+    "slides": [
+      {
+        "n": 1,
+        "headline": "5 tasks to *automate* before 2027",
+        "body": "Boring, repeatable and eating your evenings. Start with whichever hurts most."
+      },
+      {
+        "n": 2,
+        "headline": "Lead *capture*",
+        "body": "Website form, Instagram DM or ad lead lands in one sheet or CRM, and you get a WhatsApp alert."
+      },
+      {
+        "n": 3,
+        "headline": "Polite *follow-ups*",
+        "body": "No reply in two days? A friendly reminder goes out. You only step in when they answer."
+      },
+      {
+        "n": 4,
+        "headline": "*Invoices*",
+        "body": "Mark a job done and the invoice goes out with a UPI link. Payment status updates itself."
+      },
+      {
+        "n": 5,
+        "headline": "Review *requests*",
+        "body": "A day after the visit, a short WhatsApp thanks them and links to your Google review page."
+      },
+      {
+        "n": 6,
+        "headline": "Weekly *reports*",
+        "body": "Leads, bookings and sales summarised and sent to you every Monday. No spreadsheet digging."
+      },
+      {
+        "n": 7,
+        "headline": "Rule: automate the *boring*",
+        "body": "Keep humans for pricing, judgment and complaints. Let the system do the copy-paste."
+      },
+      {
+        "n": 8,
+        "headline": "Pick *one* for January",
+        "body": "Tell us which task eats your time. DM \"AI\" and we'll map the workflow."
+      }
+    ],
+    "cta": "DM \"AI\"",
+    "caption": "Five tasks every small business should automate before 2027.\nLead capture, follow-ups, invoices, review requests, weekly reports.\nPick one, then DM \"AI\" and we'll map it with you.",
+    "hashtags": [
+      "#aiautomation",
+      "#aiagents",
+      "#businessautomation",
+      "#whatsappautomation",
+      "#nocode",
+      "#zelexto",
+      "#smallbusinessindia"
+    ],
+    "post_time": "09:00"
+  }
+}

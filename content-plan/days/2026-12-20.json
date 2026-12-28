@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-20",
+  "weekday": "Sun",
+  "pillar": "STUDIO",
+  "topic": "Still loading… — old site vs rebuilt site (concept rebuild)",
+  "trend_note": "",
+  "verify": "Make sure the CONCEPT tag is visible on Sharma Interiors (fictional) in the reel and carousel. Confirm the free audit offer is still running and who handles the DMs over the holiday week.",
+  "reel": {
+    "title": "Still loading…",
+    "style": "motion-graphic",
+    "existing_asset": "videos/still-loading/out/zelexto-still-loading.mp4",
+    "hook": "Your website should sell, not stall.",
+    "beats": [
+      {
+        "t": "0–5s",
+        "visual": "An outdated \"Sharma Interiors\" site (CONCEPT, fictional) in a browser marked \"Not secure\": marquee text, \"WELCOME TO OUR WEBSITE!!!\", visitor counter, \"Best viewed at 800×600\". A cursor misclicks as the layout shifts, then a \"Loading, please wait…\" spinner stalls.",
+        "text": "A customer finds you on Google…",
+        "vo": ""
+      },
+      {
+        "t": "5–8s",
+        "visual": "The cursor heads to the back button and clicks. The site is gone.",
+        "text": "…and leaves before it loads.",
+        "vo": ""
+      },
+      {
+        "t": "8–11s",
+        "visual": "Headline words land on ink.",
+        "text": "Your website should *sell*, not stall.",
+        "vo": ""
+      },
+      {
+        "t": "11–18s",
+        "visual": "Code editor (app/page.tsx) builds the new site: Hero \"Rooms that breathe.\", sticky \"Book a visit\" button, SEO title \"Interior designers in Kochi\". Ticks: Loads fast · Mobile-first · SEO-ready.",
+        "text": "Let's *rebuild* it.",
+        "vo": ""
+      },
+      {
+        "t": "18–24s",
+        "visual": "The rebuilt Sharma Interiors site (CONCEPT) on desktop and phone: \"Rooms that breathe.\", room cards Living / Bedroom / Studio, Book a visit. Then \"If it runs on a screen, we build it.\" with chips Websites · Web apps · Mobile apps · AI automation · SEO basics.",
+        "text": "Every *screen*.",
+        "vo": ""
+      },
+      {
+        "t": "24–28s",
+        "visual": "End card: \"Your website should work for you.\" Lime CTA \"Get a free website audit\". Websites · Apps · AI · SEO.",
+        "text": "Your website should *work* for you.",
+        "vo": ""
+      }
+    ],
+    "cta": "DM \"AUDIT\" (free website audit)",
+    "caption": "A customer finds you on Google… and leaves before it loads.\nOld site vs rebuilt site. Sharma Interiors is a concept, but the problem is real.\nDM \"AUDIT\" for a free website audit.",
+    "hashtags": [
+      "#zelexto",
+      "#webdesign",
+      "#webdevelopment",
+      "#websitetips",
+      "#kochi",
+      "#smallbusinessindia"
+    ],
+    "audio": "Use the reel's original synthesized soundtrack (baked in). No added music.",
+    "post_time": "11:00"
+  },
+  "post": {
+    "layout": "Monitor hero",
+    "headline": "Free website audit. *Honest* answers.",
+    "subtext": "Speed, mobile, SEO basics and what to fix first. No obligation to build with us.",
+    "visual": "A desktop monitor showing an audit report (demo data): speed, mobile and SEO rows with red/amber/green dots and a \"Fix first\" list. Clean canvas background, Zelexto mark bottom left.",
+    "cta": "Link in bio",
+    "caption": "Not sure if your website is helping or hurting?\nWe'll audit it for free: speed, mobile, SEO basics, and what to fix first.\nRequest yours via the link in bio.",
+    "hashtags": [
+      "#websitetips",
+      "#seo",
+      "#webdevelopment",
+      "#smallbusinessindia",
+      "#zelexto",
+      "#kerala"
+    ],
+    "post_time": "13:00"
+  },
+  "carousel": {
+    "title": "Old site vs rebuilt: a concept teardown",
+    "style": "canvas",
+    "slides": [
+      {
+        "n": 1,
+        "headline": "Old site vs *rebuilt*",
+        "body": "A concept teardown of \"Sharma Interiors\", a fictional Kochi studio. CONCEPT."
+      },
+      {
+        "n": 2,
+        "headline": "\"Not *secure*\"",
+        "body": "No SSL means a browser warning before anyone sees your work. The rebuild ships with HTTPS by default."
+      },
+      {
+        "n": 3,
+        "headline": "Loading, please *wait*",
+        "body": "Huge images and old code. The rebuild compresses everything and loads fast on mobile data."
+      },
+      {
+        "n": 4,
+        "headline": "\"Welcome to our *website*!!!\"",
+        "body": "Says nothing. The rebuild opens with what they do: \"Rooms that breathe.\" Then proof, then a button."
+      },
+      {
+        "n": 5,
+        "headline": "Nine services, *zero* focus",
+        "body": "The old list shouts everything. The rebuild shows three clear room types with real photos."
+      },
+      {
+        "n": 6,
+        "headline": "One *button* that matters",
+        "body": "Old: \"Click here for gallery\". New: a sticky \"Book a visit\" that follows you down the page."
+      },
+      {
+        "n": 7,
+        "headline": "Findable by *design*",
+        "body": "Page titles like \"Interior designers in Kochi\", schema and a sitemap, built in from day one."
+      },
+      {
+        "n": 8,
+        "headline": "Your site should *sell*.",
+        "body": "Secure, fast, focused, one clear action, findable. Save this and compare it with your own site."
+      }
+    ],
+    "cta": "Save this",
+    "caption": "Old site vs rebuilt site: a concept teardown.\nSharma Interiors is fictional. The mistakes are everywhere.\nSave this and compare it with your own site.",
+    "hashtags": [
+      "#webdesign",
+      "#webdevelopment",
+      "#uxdesign",
+      "#websitetips",
+      "#zelexto",
+      "#kochi",
+      "#smallbusinessindia"
+    ],
+    "post_time": "09:00"
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-12",
+  "weekday": "Sat",
+  "pillar": "FUN",
+  "topic": "'Just a simple website like Amazon' — what 'simple' really hides",
+  "trend_note": "",
+  "verify": "",
+  "reel": {
+    "title": "Just a simple website. Like Amazon.",
+    "style": "meme/skit",
+    "existing_asset": "",
+    "hook": "Just a simple website. Like Amazon.",
+    "beats": [
+      {
+        "t": "0–1.5s",
+        "visual": "Client (actor) leaning back in a plastic chair, phone on speaker, chai in hand. Very relaxed.",
+        "text": "Just a simple website. Like Amazon.",
+        "vo": "Client: \"Nothing big. Just a simple website. Like Amazon.\""
+      },
+      {
+        "t": "1.5–5s",
+        "visual": "Cut to developer. Slow dramatic zoom on his face. Record-scratch SFX.",
+        "text": "Simple, he said.",
+        "vo": ""
+      },
+      {
+        "t": "5–12s",
+        "visual": "Client keeps talking. Each request pops on screen as a sticker and stacks up: Login. UPI. Tracking. Reviews. Offers. \"App also.\"",
+        "text": "Just small additions.",
+        "vo": "Client: \"Small thing only. Login, payment, tracking… and app also.\""
+      },
+      {
+        "t": "12–18s",
+        "visual": "Developer calmly picks up a marker and draws a box around three stickers labelled PHASE 1. The other stickers slide off screen.",
+        "text": "Phase 1 first. Then *grow*.",
+        "vo": "Developer: \"We start with what sells. The rest comes when customers ask.\""
+      },
+      {
+        "t": "18–23s",
+        "visual": "Client nods, sips chai. Beat. \"Budget is ₹5,000 only.\" Developer turns slowly to camera, deadpan.",
+        "text": "Budget: ₹5,000 only.",
+        "vo": ""
+      },
+      {
+        "t": "23–27s",
+        "visual": "End card on canvas: zelexto.studio and a share icon.",
+        "text": "Send this to a founder who said it",
+        "vo": ""
+      }
+    ],
+    "cta": "Share with a founder",
+    "caption": "\"Just a simple website. Like Amazon.\" We've all heard it.\nSimple is possible. It just starts with phase 1.\nWhat 'simple' really hides is in today's carousel.\nShare with a founder who said this.",
+    "hashtags": [
+      "#foundermemes",
+      "#clientlife",
+      "#developerlife",
+      "#startuplife",
+      "#smallbusinessindia",
+      "#zelexto"
+    ],
+    "audio": "Trending dramatic-zoom sting at 1.5s, record scratch, then light comic bass loop. Keep VO dialogue audible.",
+    "post_time": "11:00"
+  },
+  "post": {
+    "layout": "chat",
+    "headline": "My nephew can build it. He's *14*.",
+    "subtext": "He also runs our Instagram, fixes the printer and installed WhatsApp on Amma's phone.",
+    "visual": "A WhatsApp chat screenshot (fictional). Client: \"Bro what is your rate for website?\" … \"Ok we will check. My nephew can build it.\" Last bubble: \"He has exams till March.\" Seen ticks in blue.",
+    "cta": "Link in bio",
+    "caption": "Every business has a nephew. Respect to the nephew.\nBut when his exams start, who updates your website?\nWe build sites you can actually rely on. Link in bio.",
+    "hashtags": [
+      "#foundermemes",
+      "#clientlife",
+      "#smallbusinessindia",
+      "#webdevelopment",
+      "#kerala",
+      "#zelexto"
+    ],
+    "post_time": "13:00"
+  },
+  "carousel": {
+    "title": "What 'simple' really hides",
+    "style": "canvas",
+    "slides": [
+      {
+        "n": 1,
+        "headline": "\"Just a *simple* website like Amazon.\"",
+        "body": "Here's what's hiding inside that one word."
+      },
+      {
+        "n": 2,
+        "headline": "Search that actually *works*",
+        "body": "Typos, filters, sorting, \"did you mean\". Customers expect it. Someone has to build it."
+      },
+      {
+        "n": 3,
+        "headline": "Payments that don't *fail*",
+        "body": "UPI, cards, refunds, failed transactions, GST invoices. Every edge case is code."
+      },
+      {
+        "n": 4,
+        "headline": "Accounts and *logins*",
+        "body": "OTP, password resets, order history, saved addresses. Small on screen, big underneath."
+      },
+      {
+        "n": 5,
+        "headline": "Stock and *orders*",
+        "body": "What is in stock, what shipped, what came back. Plus an admin panel for your team."
+      },
+      {
+        "n": 6,
+        "headline": "Speed at *scale*",
+        "body": "Fast with 10 visitors is easy. Fast during a big sale is engineering."
+      },
+      {
+        "n": 7,
+        "headline": "The fix: build in *phases*",
+        "body": "Launch what sells first. Add features when real customers ask for them."
+      },
+      {
+        "n": 8,
+        "headline": "Simple is a *strategy*.",
+        "body": "Tell us your \"like Amazon\" idea and we'll scope phase 1. DM \"BUILD\"."
+      }
+    ],
+    "cta": "DM \"BUILD\"",
+    "caption": "\"Simple website like Amazon\" is not simple. But it can start simple.\nHere's what sits under one word.\nDM \"BUILD\" and we'll scope your phase 1.",
+    "hashtags": [
+      "#webdevelopment",
+      "#appdevelopment",
+      "#startuplife",
+      "#smallbusinessindia",
+      "#kochi",
+      "#zelexto",
+      "#clientlife"
+    ],
+    "post_time": "09:00"
+  }
+}

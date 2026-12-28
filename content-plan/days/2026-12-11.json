@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-11",
+  "weekday": "Fri",
+  "pillar": "SEO",
+  "topic": "Google's AI Mode answers before anyone clicks — how to be the source it cites",
+  "trend_note": "Google pushed AI Mode as a main way into Search at I/O 2026. Queries are getting longer and more conversational, and AI answers often cite pages outside the classic top 10. Google treats AEO/GEO as part of SEO, so fundamentals still win.",
+  "verify": "Check AI Mode's current availability and look in India (English and Malayalam) before posting, and screen-record a fresh example rather than reusing an old one. Don't quote click-loss figures.",
+  "reel": {
+    "title": "Google answered. Nobody clicked.",
+    "style": "motion-graphic",
+    "existing_asset": "",
+    "hook": "Google answered. Nobody clicked.",
+    "beats": [
+      {
+        "t": "0–1.5s",
+        "visual": "Search bar types \"dental clinic near Kakkanad open on Sunday?\" and an AI answer panel snaps in instantly. Cursor hovers, never clicks.",
+        "text": "Google answered. Nobody clicked.",
+        "vo": ""
+      },
+      {
+        "t": "1.5–7s",
+        "visual": "Zoom into the AI answer card. Three small source chips glow under it; the rest of the results fade to grey.",
+        "text": "AI picks a few sources to quote.",
+        "vo": "More searches now get an AI answer before anyone sees a link."
+      },
+      {
+        "t": "7–13s",
+        "visual": "Split screen of two CONCEPT clinic sites. Left: a hero banner and \"Welcome!!!\". Right: hours, location, services and a short FAQ. A violet tick lands on the right one.",
+        "text": "It quotes the page that is *clear*.",
+        "vo": "It doesn't quote the prettiest page. It quotes the clearest one."
+      },
+      {
+        "t": "13–21s",
+        "visual": "Four checklist rows tick in one by one over the clear site: plain answers, facts on the page, schema, Google Business Profile.",
+        "text": "Be the page worth quoting.",
+        "vo": "Plain answers, real facts, schema and a complete Google profile."
+      },
+      {
+        "t": "21–27s",
+        "visual": "Ink background, carousel thumbnail slides in with a bookmark icon pulsing. End card with zelexto.studio.",
+        "text": "Full breakdown in today's carousel",
+        "vo": "Save this, then check your own site."
+      }
+    ],
+    "cta": "Save this",
+    "caption": "Google answered. Nobody clicked. So who did it quote?\nAI answers pick a few sources. Clear pages win.\nFull breakdown in today's carousel.\nSave this and check your site this weekend.",
+    "hashtags": [
+      "#zelexto",
+      "#seo",
+      "#aisearch",
+      "#localseo",
+      "#websitetips",
+      "#smallbusinessindia",
+      "#kochi"
+    ],
+    "audio": "Minimal tick-tock pulse, soft keyboard clicks on the search bar, a bright chime when the tick lands. No vocals.",
+    "post_time": "19:30"
+  },
+  "post": {
+    "layout": "search",
+    "headline": "Someone asked AI about your *business*.",
+    "subtext": "What did it say? Wrong hours, an old number, or nothing at all?",
+    "visual": "A phone showing an AI search chat. User: \"Is [Your Business] open on Sunday and do they take UPI?\" AI reply: \"I couldn't find reliable information about this business.\" Label: CONCEPT.",
+    "cta": "DM \"AUDIT\"",
+    "caption": "Someone asked AI about your business. What did it say?\nIf the answer is wrong or empty, your site and Google profile aren't telling it enough.\nDM \"AUDIT\" and we'll check what AI can find about you.",
+    "hashtags": [
+      "#zelexto",
+      "#aisearch",
+      "#googlebusinessprofile",
+      "#localseo",
+      "#smallbusinessindia",
+      "#kerala"
+    ],
+    "post_time": "13:00"
+  },
+  "carousel": {
+    "title": "How to be the source AI quotes",
+    "style": "dark",
+    "slides": [
+      {
+        "n": 1,
+        "headline": "Google answers first. Be the *source*.",
+        "body": "How to get your business quoted in AI search answers."
+      },
+      {
+        "n": 2,
+        "headline": "Answer the *real* questions",
+        "body": "List what customers actually ask. Answer each one in two plain sentences on your site."
+      },
+      {
+        "n": 3,
+        "headline": "Put facts on the *page*",
+        "body": "Hours, area, services, prices from. If it's only inside an image or PDF, search can't read it well."
+      },
+      {
+        "n": 4,
+        "headline": "Add *schema* markup",
+        "body": "Structured data tells search engines what you are, where you are and when you open."
+      },
+      {
+        "n": 5,
+        "headline": "Complete your Google *profile*",
+        "body": "Categories, hours, photos, services and review replies. Local search starts here, AI or not."
+      },
+      {
+        "n": 6,
+        "headline": "Keep it *fast*",
+        "body": "Slow, broken pages are hard to crawl and harder to trust. Speed is still a basic."
+      },
+      {
+        "n": 7,
+        "headline": "Stay *consistent*",
+        "body": "Same name, address and number on your site, Google profile, WhatsApp and Instagram."
+      },
+      {
+        "n": 8,
+        "headline": "Clear beats *clever*.",
+        "body": "Answers, facts, schema, profile, speed, consistency. Comment \"CITED\" for the checklist."
+      }
+    ],
+    "cta": "Comment \"CITED\" for the checklist",
+    "caption": "AI search answers first. Here's how to be the page it quotes.\n6 basics, no tricks.\nComment \"CITED\" and we'll send you the checklist.",
+    "hashtags": [
+      "#seo",
+      "#aisearch",
+      "#websitetips",
+      "#googlebusinessprofile",
+      "#webdevelopment",
+      "#zelexto",
+      "#kerala",
+      "#smallbusinessindia"
+    ],
+    "post_time": "09:00"
+  }
+}

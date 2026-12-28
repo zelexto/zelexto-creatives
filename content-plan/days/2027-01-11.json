@@ -1,0 +1,127 @@
+{
+  "date": "2027-01-11",
+  "weekday": "Mon",
+  "pillar": "MYTH",
+  "topic": "'More features = better app' — ship the core, cut the rest",
+  "trend_note": "",
+  "verify": "",
+  "reel": {
+    "title": "Myth: more features, better app",
+    "style": "motion-graphic",
+    "existing_asset": "",
+    "hook": "More features. Fewer users. Here's why.",
+    "beats": [
+      {
+        "t": "0–1.5s",
+        "visual": "A red MYTH stamp slams onto 'More features = better app'.",
+        "text": "More features. Fewer users. Here's why."
+      },
+      {
+        "t": "1.5–7s",
+        "visual": "An app screen fills up: chat, wallet, loyalty points, games, feed, AR try-on buttons pile on until 'Book' is buried.",
+        "text": "Every 'just one more' buries the main button."
+      },
+      {
+        "t": "7–13s",
+        "visual": "A launch-date marker slides further right along a timeline, and a budget bar stretches.",
+        "text": "Launch slips. Budget stretches.",
+        "vo": "Each extra feature pushes launch further away."
+      },
+      {
+        "t": "13–19s",
+        "visual": "A violet REALITY stamp. The screen clears to three steps: pick service, pick slot, pay.",
+        "text": "Reality: ship the core first.",
+        "vo": "Ship the one thing customers came for."
+      },
+      {
+        "t": "19–25s",
+        "visual": "Arrows from user feedback bubbles point to 'Feature #2', which unlocks.",
+        "text": "Let real users choose feature #2."
+      },
+      {
+        "t": "25–29s",
+        "visual": "Zelexto end card.",
+        "text": "DM \"BUILD\". We'll find your core."
+      }
+    ],
+    "cta": "DM \"BUILD\"",
+    "caption": "More features usually means a later launch and a more confusing app.\nShip the one thing customers came for, then let them tell you what's next.\nThe full scoping method is in today's carousel.\nDM \"BUILD\" and we'll help you find your core.",
+    "hashtags": [
+      "#appdevelopment",
+      "#startuplife",
+      "#uxdesign",
+      "#smallbusinessindia",
+      "#zelexto",
+      "#kochi"
+    ],
+    "audio": "A heavy stamp thud on MYTH, a cluttered glitchy build-up through beat 3, then a clean, airy beat on REALITY.",
+    "post_time": "19:30"
+  },
+  "post": {
+    "layout": "receipt",
+    "headline": "Feature *creep*, itemised.",
+    "subtext": "Total: a launch that never happens.",
+    "visual": "A long paper receipt on canvas: Booking ✓, Payments ✓, In-app chat, Loyalty points, Social feed, AR try-on, Dark mode for the admin panel, 'Swiggy-style tracking'... TOTAL: Launch date TBD. Torn bottom edge.",
+    "cta": "Share with a founder",
+    "caption": "Feature creep, itemised. Most of us have written this receipt.\nEach line feels small, but together they push the launch back for months.\nShare this with a founder who keeps saying 'just one more'.",
+    "hashtags": [
+      "#foundermemes",
+      "#startuplife",
+      "#appdevelopment",
+      "#developerlife",
+      "#zelexto"
+    ],
+    "post_time": "13:00"
+  },
+  "carousel": {
+    "title": "Ship the core, cut the rest",
+    "style": "canvas",
+    "slides": [
+      {
+        "n": 1,
+        "headline": "More features won't save your *app*",
+        "body": "Why the best first versions do one thing really well."
+      },
+      {
+        "n": 2,
+        "headline": "Myth: more is *better*",
+        "body": "A long feature list feels safe. It actually delays launch and confuses users."
+      },
+      {
+        "n": 3,
+        "headline": "Find the one *job*",
+        "body": "What must a customer finish in under a minute? Book, order or pay. That's your core."
+      },
+      {
+        "n": 4,
+        "headline": "List, then *cut*",
+        "body": "Write down every feature. Mark each 'needed at launch' or 'nice later'. Be ruthless."
+      },
+      {
+        "n": 5,
+        "headline": "Launch *small*, learn fast",
+        "body": "Real customers show you what's missing. Guesses don't."
+      },
+      {
+        "n": 6,
+        "headline": "Feature two is *earned*",
+        "body": "Build it when users ask for it, when data shows the need, or when it pays for itself."
+      },
+      {
+        "n": 7,
+        "headline": "Core first, then *grow*",
+        "body": "One job, ruthless cuts, early launch, earned features. Comment \"MVP\" for our scoping checklist."
+      }
+    ],
+    "cta": "Comment \"MVP\" for the checklist",
+    "caption": "The best first apps do one job really well.\nHow to find your core, cut the rest and launch sooner.\nComment \"MVP\" and we'll send our scoping checklist.",
+    "hashtags": [
+      "#appdevelopment",
+      "#startuplife",
+      "#uxdesign",
+      "#webdevelopment",
+      "#zelexto"
+    ],
+    "post_time": "09:00"
+  }
+}

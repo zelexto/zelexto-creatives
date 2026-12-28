@@ -1,0 +1,134 @@
+{
+  "date": "2027-01-06",
+  "weekday": "Wed",
+  "pillar": "AI",
+  "topic": "AI voice receptionist: missed calls become booked appointments",
+  "trend_note": "2027 small-business prediction lists expect voice AI on business phone lines to become common. Present it as a prediction, not fact.",
+  "verify": "Treat 'voice AI on phone lines is going mainstream' as a prediction. Before posting, check that the voice platform you demo supports Malayalam, Hindi and Tamil, and check call-recording consent under the DPDP Act, which is still being phased in.",
+  "reel": {
+    "title": "The call nobody picked up",
+    "style": "motion-graphic",
+    "existing_asset": "",
+    "hook": "Your phone rang. Nobody picked up.",
+    "beats": [
+      {
+        "t": "0–1.5s",
+        "visual": "Phone buzzing on a salon counter, screen flashes 'Missed call' with a red badge ticking up. Hard cut on the third ring.",
+        "text": "Your phone rang. Nobody picked up."
+      },
+      {
+        "t": "1.5–6s",
+        "visual": "Split screen: owner mid-haircut, hands full; phone face-down vibrating. Caller on the other side shrugs and dials someone else.",
+        "text": "You were busy. They called the next salon.",
+        "vo": "You were with a customer. The caller didn't wait."
+      },
+      {
+        "t": "6–13s",
+        "visual": "Same call, now answered: violet voice waveform card labelled 'AI receptionist · CONCEPT'. Transcript bubbles: 'Any slot tomorrow evening?' → 'Yes, 5:30 PM is free. Shall I book it?'",
+        "text": "Now every call gets answered.",
+        "vo": "An AI receptionist picks up, in your business's name."
+      },
+      {
+        "t": "13–19s",
+        "visual": "Flow animates left to right: Call → AI answers → checks calendar → books slot → WhatsApp confirmation sent.",
+        "text": "Answers. Checks slots. Books. Confirms on WhatsApp."
+      },
+      {
+        "t": "19–24s",
+        "visual": "Caller bubble: 'I want a refund.' AI: 'Let me connect you to the owner.' Arrow hands the call to a human avatar.",
+        "text": "Tricky call? It hands over to you.",
+        "vo": "Anything sensitive goes straight to you."
+      },
+      {
+        "t": "24–28s",
+        "visual": "Zelexto end card, violet accent, 'AI' keyword large.",
+        "text": "Stop losing calls. DM \"AI\""
+      }
+    ],
+    "cta": "DM \"AI\"",
+    "caption": "Your phone rang mid-appointment. Nobody answered. They booked somewhere else.\nAn AI voice receptionist picks up, checks your calendar and books the slot.\nAnything tricky gets passed to you.\nFull setup in today's carousel.\nDM \"AI\" and we'll map it for your business.",
+    "hashtags": [
+      "#aiautomation",
+      "#aiagents",
+      "#businessautomation",
+      "#smallbusinessindia",
+      "#zelexto",
+      "#kochi"
+    ],
+    "audio": "A phone-ring loop cut off by a record scratch at beat 2. A soft lo-fi pulse from beat 3, and a bright chime when the booking is confirmed.",
+    "post_time": "19:30"
+  },
+  "post": {
+    "layout": "Big-type",
+    "headline": "How many calls did you *miss* this week?",
+    "subtext": "Every unanswered ring is a customer choosing someone else.",
+    "visual": "Huge stacked type on an ink background. Behind it, a faint call log of red 'Missed call' rows with no counts. Small violet 'AI receptionist' tag at the bottom left.",
+    "cta": "Share with a founder",
+    "caption": "Be honest: how many calls went unanswered this week?\nBusy hands, a full clinic, a Sunday off. Callers rarely leave voicemails. They just call the next place.\nSend this to a founder who's always on the floor.",
+    "hashtags": [
+      "#smallbusinessindia",
+      "#aiautomation",
+      "#businessautomation",
+      "#kerala",
+      "#zelexto"
+    ],
+    "post_time": "13:00"
+  },
+  "carousel": {
+    "title": "How an AI voice receptionist works",
+    "style": "dark",
+    "slides": [
+      {
+        "n": 1,
+        "headline": "Missed calls are missed *bookings*.",
+        "body": "Here's how an AI receptionist answers for you. Swipe."
+      },
+      {
+        "n": 2,
+        "headline": "It *answers* every call",
+        "body": "Day, night, lunch break. It greets callers in your business's name and tone."
+      },
+      {
+        "n": 3,
+        "headline": "It knows your *calendar*",
+        "body": "Connected to your booking system, it offers real free slots, not guesses."
+      },
+      {
+        "n": 4,
+        "headline": "It *books* and confirms",
+        "body": "Slot booked, WhatsApp confirmation sent, reminder scheduled. No follow-up needed from you."
+      },
+      {
+        "n": 5,
+        "headline": "It hands off the *hard* calls",
+        "body": "Complaints, refunds, anything unusual: it transfers to you or takes a callback note."
+      },
+      {
+        "n": 6,
+        "headline": "Set the *rules* first",
+        "body": "What it can say, what it can't promise, when to hand over. And tell callers it's AI."
+      },
+      {
+        "n": 7,
+        "headline": "Best fit: *appointment* businesses",
+        "body": "Clinics, salons, studios, service centres. Anywhere one call means one booking."
+      },
+      {
+        "n": 8,
+        "headline": "Never miss a *call* again",
+        "body": "Answer, check, book, confirm, hand off. Save this for your next team meeting."
+      }
+    ],
+    "cta": "Save this",
+    "caption": "Missed calls are missed bookings. Here's how an AI receptionist setup works, step by step.\nAnswer, check slots, book, confirm on WhatsApp, hand off the hard calls.\nSave this before you hire for the front desk.",
+    "hashtags": [
+      "#aiagents",
+      "#aiautomation",
+      "#whatsappautomation",
+      "#businessautomation",
+      "#zelexto",
+      "#kerala"
+    ],
+    "post_time": "09:00"
+  }
+}

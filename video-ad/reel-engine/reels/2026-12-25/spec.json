@@ -1,0 +1,270 @@
+{
+  "date": "2026-12-25",
+  "pillar": "FESTIVE",
+  "title": "5 gifts your business actually wants",
+  "scenes": [
+    {
+      "type": "hook",
+      "dur": 2.8,
+      "label": "Merry Christmas",
+      "labelDot": true,
+      "text": "Five gifts your business | actually *wants.*",
+      "size": 140,
+      "zoom": 0.08,
+      "shake": true,
+      "sfx": [
+        {
+          "t": 0.1,
+          "k": "shimmer"
+        }
+      ]
+    },
+    {
+      "type": "phone",
+      "dur": 4.2,
+      "tr": "zoom",
+      "label": "Gift 1",
+      "title": "A website that loads *fast.*",
+      "site": {
+        "style": "clean",
+        "accent": "#6C4CF5",
+        "blocks": [
+          {
+            "type": "nav",
+            "brand": "Kochi *Bakehouse*",
+            "links": [
+              "Order"
+            ]
+          },
+          {
+            "type": "hero",
+            "title": "Plum cakes, | *baked* today.",
+            "sub": "Pickup in Kadavanthra.",
+            "cta": "Order now",
+            "size": 50
+          },
+          {
+            "type": "img",
+            "h": 260,
+            "src": "photos/window-coffee.jpg"
+          },
+          {
+            "type": "price",
+            "items": [
+              [
+                "Plum cake",
+                "Order"
+              ],
+              [
+                "Christmas box",
+                "Order"
+              ]
+            ]
+          }
+        ]
+      },
+      "scroll": [
+        {
+          "to": 200,
+          "at": 1.6,
+          "dur": 1.6
+        }
+      ],
+      "concept": true,
+      "sfx": [
+        {
+          "t": 0.3,
+          "k": "chime"
+        }
+      ]
+    },
+    {
+      "type": "browser",
+      "dur": 4.2,
+      "tr": "push",
+      "label": "Gift 2",
+      "title": "One-tap WhatsApp on | every *page.*",
+      "url": "kochibakehouse.in",
+      "site": {
+        "style": "clean",
+        "accent": "#6C4CF5",
+        "blocks": [
+          {
+            "type": "nav",
+            "brand": "Kochi *Bakehouse*",
+            "links": [
+              "Cakes",
+              "Order"
+            ]
+          },
+          {
+            "type": "hero",
+            "title": "Plum cakes, | *baked* today.",
+            "sub": "Pickup in Kadavanthra."
+          },
+          {
+            "type": "button",
+            "text": "Chat on WhatsApp"
+          },
+          {
+            "type": "img",
+            "h": 300,
+            "src": "photos/morning.jpg"
+          },
+          {
+            "type": "facts",
+            "items": [
+              [
+                "pin",
+                "Pickup",
+                "Kadavanthra"
+              ],
+              [
+                "whatsapp",
+                "Order",
+                "On WhatsApp, any time"
+              ]
+            ]
+          }
+        ]
+      },
+      "cursor": [
+        {
+          "x": 700,
+          "y": 700,
+          "at": 0.8
+        },
+        {
+          "x": 190,
+          "y": 440,
+          "at": 2.0,
+          "move": 0.6,
+          "click": true
+        }
+      ],
+      "concept": true
+    },
+    {
+      "type": "checklist",
+      "dur": 4.6,
+      "tr": "circle",
+      "label": "Gift 3",
+      "title": "A complete Google *profile.*",
+      "cardTitle": "Kochi Bakehouse · Google profile",
+      "items": [
+        "Opening hours",
+        "Real photos",
+        "Phone and website",
+        "Map pin in Kochi"
+      ],
+      "size": 44,
+      "at": 0.5,
+      "gap": 0.8,
+      "concept": true
+    },
+    {
+      "type": "chat",
+      "dur": 5.2,
+      "tr": "whip",
+      "label": "Gift 4",
+      "title": "An automation that | replies at *2am.*",
+      "header": {
+        "name": "Kochi Bakehouse",
+        "status": "AI assistant · online",
+        "online": true
+      },
+      "at": 0.3,
+      "messages": [
+        {
+          "sys": "Today · 2:07 AM"
+        },
+        {
+          "from": "them",
+          "text": "Can I order a plum cake for tomorrow?",
+          "time": "2:07 AM"
+        },
+        {
+          "from": "ai",
+          "text": "Yes! Pickup or delivery?",
+          "time": "2:07 AM"
+        },
+        {
+          "from": "ai",
+          "slots": [
+            "Pickup 11 AM",
+            "Pickup 5 PM"
+          ],
+          "pick": 1
+        }
+      ],
+      "vo": "And one that books, too.",
+      "voAt": 2.6,
+      "concept": true,
+      "demo": "Demo data"
+    },
+    {
+      "type": "flow",
+      "dur": 4.4,
+      "tr": "push",
+      "label": "Gift 5",
+      "title": "Booking and UPI, | no phone *calls.*",
+      "nodes": [
+        {
+          "icon": "cal",
+          "label": "Pick a slot",
+          "sub": "From the website"
+        },
+        {
+          "icon": "rupee",
+          "label": "Pay with UPI",
+          "sub": "One tap"
+        },
+        {
+          "icon": "check",
+          "label": "Booked",
+          "sub": "Confirmation sent"
+        }
+      ],
+      "at": 0.5,
+      "concept": true
+    },
+    {
+      "type": "chips",
+      "dur": 3.2,
+      "tr": "zoom",
+      "title": "Merry *Christmas.*",
+      "titleSize": 110,
+      "items": [
+        "Fast website",
+        "WhatsApp button",
+        "Google profile",
+        "2am automation",
+        "Booking + UPI"
+      ],
+      "icons": [
+        "bolt",
+        "whatsapp",
+        "pin",
+        "bot",
+        "cal"
+      ],
+      "at": 0.3,
+      "gap": 0.22,
+      "sfx": [
+        {
+          "t": 0.2,
+          "k": "shimmer"
+        }
+      ]
+    }
+  ],
+  "end": {
+    "tag": "Your 2027 *list.*",
+    "cta": "Comment \"GIFT\" for the checklist",
+    "icon": "comment",
+    "dur": 4.4
+  },
+  "audio": {
+    "mood": "bright"
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "date": "2027-01-08",
+  "weekday": "Fri",
+  "pillar": "SEO",
+  "topic": "Local SEO for Kochi businesses: winning 'near me' searches with Google Business Profile",
+  "trend_note": "AI answers are becoming a bigger part of Search (TRENDS #2), and a complete local profile remains one of the basics for staying visible.",
+  "verify": "Google Business Profile features and menus change often. Check current options (categories, services, booking links, chat) before posting. The listings shown are fictional.",
+  "reel": {
+    "title": "Near me, but not you",
+    "style": "screen-record",
+    "existing_asset": "",
+    "hook": "They searched 'near me'. Found them.",
+    "beats": [
+      {
+        "t": "0–1.5s",
+        "visual": "Phone screen: thumb types 'dentist near me Kakkanad'. The results start to load.",
+        "text": "They searched 'near me'. Found them."
+      },
+      {
+        "t": "1.5–7s",
+        "visual": "The map pack shows three fictional clinics (CONCEPT). A violet outline marks the empty spot where yours should be.",
+        "text": "Three results. You're not one of them."
+      },
+      {
+        "t": "7–13s",
+        "visual": "Zoom into a weak listing: no photos, 'Hours may differ', unanswered reviews.",
+        "text": "Old hours. No photos. Silent reviews."
+      },
+      {
+        "t": "13–20s",
+        "visual": "A checklist ticks itself off: category, hours, photos, services, website link, review replies.",
+        "text": "Fix six basics. One afternoon."
+      },
+      {
+        "t": "20–26s",
+        "visual": "The listing is now complete. Tapping 'Website' opens a fast mobile site with a call button at the top.",
+        "text": "Complete profile + fast website = found."
+      },
+      {
+        "t": "26–30s",
+        "visual": "CTA card with the keyword large.",
+        "text": "Comment \"LOCAL\" for the checklist"
+      }
+    ],
+    "cta": "Comment \"LOCAL\" for the checklist",
+    "caption": "They searched 'near me'. They found your competitor.\nYour Google Business Profile is often the first thing people see, before your website.\nSix basics fix most of it, and the full list is in today's carousel.\nComment \"LOCAL\" and we'll send you the checklist.",
+    "hashtags": [
+      "#localseo",
+      "#googlebusinessprofile",
+      "#seo",
+      "#kochi",
+      "#kerala",
+      "#smallbusinessindia",
+      "#zelexto"
+    ],
+    "audio": "Phone keyboard taps, then a tense low synth on beats 2–3 that opens into a bright beat once the profile is fixed.",
+    "post_time": "19:30"
+  },
+  "post": {
+    "layout": "search",
+    "headline": "Near me = near *you*?",
+    "subtext": "A half-filled Google Business Profile sends 'near me' customers next door.",
+    "visual": "Search-bar mockup reading 'café near me Fort Kochi' with a blinking cursor. Below it, three grey result cards and one empty violet-outlined slot labelled 'Your business?'. CONCEPT tag.",
+    "cta": "DM \"AUDIT\"",
+    "caption": "Near me should mean near you.\nIf your profile has old hours, no photos and unanswered reviews, Google has better options to show.\nDM \"AUDIT\" and we'll check your listing and website.",
+    "hashtags": [
+      "#localseo",
+      "#googlebusinessprofile",
+      "#kochi",
+      "#websitetips",
+      "#zelexto"
+    ],
+    "post_time": "13:00"
+  },
+  "carousel": {
+    "title": "Win 'near me' searches in Kochi",
+    "style": "dark",
+    "slides": [
+      {
+        "n": 1,
+        "headline": "Win 'near me' searches in *Kochi*",
+        "body": "Your Google Business Profile checklist: six fixes, one afternoon."
+      },
+      {
+        "n": 2,
+        "headline": "Pick the right *category*",
+        "body": "Your main category decides which searches you show up in. Be specific: 'Dental clinic', not 'Clinic'."
+      },
+      {
+        "n": 3,
+        "headline": "Keep your hours *honest*",
+        "body": "Update them for holidays and festivals. Wrong hours mean a wasted trip and an angry review."
+      },
+      {
+        "n": 4,
+        "headline": "Add real *photos*",
+        "body": "Storefront, interior, team, products. Help people recognise you from the road."
+      },
+      {
+        "n": 5,
+        "headline": "Reply to every *review*",
+        "body": "Thank the good ones. Answer the bad ones calmly. Future customers read your replies."
+      },
+      {
+        "n": 6,
+        "headline": "List your *services*",
+        "body": "Write them the way customers search: 'root canal', 'bridal makeup', 'AC repair'."
+      },
+      {
+        "n": 7,
+        "headline": "Link a fast *website*",
+        "body": "Your profile earns the click, and your website closes it. Make sure it's quick on mobile."
+      },
+      {
+        "n": 8,
+        "headline": "Recap: get *found* nearby",
+        "body": "Category, hours, photos, reviews, services, website. Share this with a Kochi business owner."
+      }
+    ],
+    "cta": "Share with a founder",
+    "caption": "Six Google Business Profile fixes that help you show up in 'near me' searches.\nNo ads and no tricks, just a complete and honest listing plus a fast website.\nShare this with a Kochi business owner who needs it.",
+    "hashtags": [
+      "#localseo",
+      "#googlebusinessprofile",
+      "#seo",
+      "#websitetips",
+      "#kochi",
+      "#zelexto"
+    ],
+    "post_time": "09:00"
+  }
+}

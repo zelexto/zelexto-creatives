@@ -1,0 +1,132 @@
+{
+  "date": "2027-01-16",
+  "weekday": "Sat",
+  "pillar": "FUN",
+  "topic": "POV: your website on patchy 4G in Munnar",
+  "trend_note": "",
+  "verify": "Check how 'Slow 4G' throttling is labelled in the current version of Chrome DevTools before posting the carousel.",
+  "reel": {
+    "title": "POV: Munnar, one bar",
+    "style": "meme/skit",
+    "existing_asset": "",
+    "hook": "POV: your website in Munnar, one bar.",
+    "beats": [
+      {
+        "t": "0–1.5s",
+        "visual": "Misty tea-estate hills. A hand holds a phone high, and the signal icon shows one bar with an 'E'.",
+        "text": "POV: your website in Munnar, one bar."
+      },
+      {
+        "t": "1.5–6s",
+        "visual": "A tourist on a homestay balcony opens a restaurant's website. White screen and a spinner.",
+        "text": "Loading...",
+        "vo": "Bro just wants to see the menu."
+      },
+      {
+        "t": "6–11s",
+        "visual": "The tourist walks around the balcony holding the phone up to the sky, then climbs onto a plastic chair. Still spinning.",
+        "text": "Phone to the sky. Still loading."
+      },
+      {
+        "t": "11–16s",
+        "visual": "The hero image finally loads one stripe at a time, like it's 2005.",
+        "text": "Your 9MB hero photo, arriving in instalments."
+      },
+      {
+        "t": "16–22s",
+        "visual": "They give up, open a competitor's light site, which loads instantly, and tap 'Call'.",
+        "text": "The other place loaded. They got the call."
+      },
+      {
+        "t": "22–27s",
+        "visual": "The tourist sips chai, smug. End card.",
+        "text": "Send this to a site that needs a diet."
+      }
+    ],
+    "cta": "Share with a founder",
+    "caption": "POV: a customer opens your website from a Munnar homestay with one bar of signal.\nIf your site needs Wi-Fi to work, you're losing hill-station customers.\nHow to fix it is in today's carousel.\nSend this to a founder whose site needs a diet.",
+    "hashtags": [
+      "#developerlife",
+      "#foundermemes",
+      "#websitetips",
+      "#kerala",
+      "#zelexto",
+      "#smallbusinessindia"
+    ],
+    "audio": "A dial-up modem sound on beat 2, comic tension music while they hunt for signal, and a 'ding!' when the competitor's site loads.",
+    "post_time": "11:00"
+  },
+  "post": {
+    "layout": "Impact",
+    "headline": "Still *loading*...",
+    "subtext": "Your customer, somewhere between Munnar and Mattupetty.",
+    "visual": "A giant violet loading spinner over a misty tea-hill photo, a one-bar 'E' signal icon in the corner, and huge centred type.",
+    "cta": "Comment \"SPEED\" for the checklist",
+    "caption": "Still loading... and your customer has already moved on.\nHill stations, trains and basements: not everyone browses on Wi-Fi.\nComment \"SPEED\" and we'll send our slow-network checklist.",
+    "hashtags": [
+      "#websitetips",
+      "#webdevelopment",
+      "#foundermemes",
+      "#kerala",
+      "#zelexto"
+    ],
+    "post_time": "13:00"
+  },
+  "carousel": {
+    "title": "Make your site work on bad networks",
+    "style": "dark",
+    "slides": [
+      {
+        "n": 1,
+        "headline": "Your customers aren't all on *Wi-Fi*",
+        "body": "Hill stations, trains, basements. How to make your site load on one bar."
+      },
+      {
+        "n": 2,
+        "headline": "Shrink your *images*",
+        "body": "Resize them and convert to WebP or AVIF. Often the biggest single speed win."
+      },
+      {
+        "n": 3,
+        "headline": "Load what's *visible* first",
+        "body": "Lazy-load images below the fold so the top of the page appears first."
+      },
+      {
+        "n": 4,
+        "headline": "Fewer fonts, fewer *scripts*",
+        "body": "Every extra font, slider and widget is another download on a weak signal."
+      },
+      {
+        "n": 5,
+        "headline": "Put the *phone* number up top",
+        "body": "If the page stalls, customers can still tap to call or WhatsApp you."
+      },
+      {
+        "n": 6,
+        "headline": "Make it work *offline*",
+        "body": "A PWA can cache key pages, so menus and contact details open with no signal."
+      },
+      {
+        "n": 7,
+        "headline": "Test on slow *4G*",
+        "body": "Chrome DevTools can throttle your connection. Open your site like a customer in Munnar would."
+      },
+      {
+        "n": 8,
+        "headline": "Built light, loads *anywhere*",
+        "body": "Small images, visible-first loading, fewer scripts, call button up top, offline-ready. Save this."
+      }
+    ],
+    "cta": "Save this",
+    "caption": "Your website should work on one bar in Munnar, not just on office Wi-Fi.\nSeven fixes for slow networks.\nSave this and send it to whoever runs your site.",
+    "hashtags": [
+      "#websitetips",
+      "#webdevelopment",
+      "#seo",
+      "#nextjs",
+      "#zelexto",
+      "#kochi"
+    ],
+    "post_time": "09:00"
+  }
+}

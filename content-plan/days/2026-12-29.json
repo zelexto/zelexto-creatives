@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-29",
+  "weekday": "Tue",
+  "pillar": "PULSE",
+  "topic": "Tech that will matter for your business in 2027 (predictions, clearly framed as predictions)",
+  "trend_note": "Year-end prediction season. Draws on TRENDS.md #1, #2 and #4: agents as web users, Google AI Mode, voice AI, AI bundled into office tools, agent access and AI disclosure rules.",
+  "verify": "Everything here is a prediction; keep the word \"prediction\" on screen. Before posting, confirm that Google AI Mode is still the default framing for Search, that Copilot is still bundled into Microsoft 365 Business plans (reported from July 2026), and the current phase-in status of India's DPDP rules. Don't name vendors unless confirmed.",
+  "reel": {
+    "title": "5 predictions for your business in 2027",
+    "style": "motion-graphic",
+    "existing_asset": "",
+    "hook": "What changes for your business in 2027?",
+    "beats": [
+      {
+        "t": "0–1.5s",
+        "visual": "A 2026 → 2027 counter flips with a glitch; small \"PREDICTIONS\" label top-left",
+        "text": "What changes for your business in 2027?"
+      },
+      {
+        "t": "1.5–6s",
+        "visual": "A cursor labelled \"AI agent\" browses a café site and taps Book",
+        "text": "Prediction 1: AI agents book for customers"
+      },
+      {
+        "t": "6–11s",
+        "visual": "Search bar typing a long question; an AI answer card appears above the links",
+        "text": "Prediction 2: search answers first, links later"
+      },
+      {
+        "t": "11–16s",
+        "visual": "A ringing shop phone answered by a waveform (CONCEPT)",
+        "text": "Prediction 3: AI answers the phone"
+      },
+      {
+        "t": "16–21s",
+        "visual": "Familiar office-app icons each get a small AI sparkle",
+        "text": "Prediction 4: AI inside tools you already pay for"
+      },
+      {
+        "t": "21–26s",
+        "visual": "A key card labelled \"agent access\" with permission toggles",
+        "text": "Prediction 5: rules for what AI can access"
+      },
+      {
+        "t": "26–30s",
+        "visual": "CTA card",
+        "text": "Full breakdown in the carousel. Share it."
+      }
+    ],
+    "cta": "Share with a founder",
+    "caption": "Five predictions for small businesses in 2027.\nPredictions, not promises, but worth preparing for.\nFull breakdown and what to do now in today's carousel.\nShare with a founder planning next year.",
+    "hashtags": [
+      "#aiagents",
+      "#aisearch",
+      "#aiautomation",
+      "#smallbusinessindia",
+      "#zelexto",
+      "#techtrends"
+    ],
+    "audio": "Futuristic synth pulse; glitch SFX on each prediction number",
+    "post_time": "19:30"
+  },
+  "post": {
+    "layout": "Big-type",
+    "headline": "Fill the *blank*: 2027 is the year of ___.",
+    "subtext": "A) AI agents  B) AI search  C) AI on the phone line  D) Still WhatsApp, obviously. Comment your letter.",
+    "visual": "Huge type with a blinking underline in the blank. Four rounded option chips below, styled like a story poll.",
+    "cta": "Comment your letter (A, B, C or D)",
+    "caption": "Fill the blank: 2027 is the year of ___.\nWe have a guess. We want yours first.\nComment A, B, C or D.",
+    "hashtags": [
+      "#aiagents",
+      "#aisearch",
+      "#smallbusinessindia",
+      "#startuplife",
+      "#zelexto",
+      "#kochi"
+    ],
+    "post_time": "13:00"
+  },
+  "carousel": {
+    "title": "5 tech predictions for your business in 2027",
+    "style": "dark",
+    "slides": [
+      {
+        "n": 1,
+        "headline": "5 tech *predictions* for 2027",
+        "body": "Predictions, not promises. What we're watching, and what to do about each now."
+      },
+      {
+        "n": 2,
+        "headline": "AI agents become *customers*",
+        "body": "Assistants may compare, book and pay for people. Clear pages and simple booking flows help them."
+      },
+      {
+        "n": 3,
+        "headline": "Search *answers* first",
+        "body": "Google's AI Mode answers questions directly. Be the clear, trustworthy page it quotes."
+      },
+      {
+        "n": 4,
+        "headline": "AI on the *phone* line",
+        "body": "Voice AI answering calls, taking bookings and flagging urgent ones is expected to become common."
+      },
+      {
+        "n": 5,
+        "headline": "AI inside your *tools*",
+        "body": "Office suites and CRMs are bundling AI. Check what you already pay for before buying more."
+      },
+      {
+        "n": 6,
+        "headline": "Agent *access* rules",
+        "body": "Treat each AI agent like a new hire: decide what data it can see and what it can do."
+      },
+      {
+        "n": 7,
+        "headline": "AI *disclosure*",
+        "body": "Expect more rules on telling customers when they're talking to AI, and on handling their data."
+      },
+      {
+        "n": 8,
+        "headline": "Which one hits you *first*?",
+        "body": "Pick one and prepare. Need it built? DM \"AI\"."
+      }
+    ],
+    "cta": "DM \"AI\"",
+    "caption": "Five tech predictions that could change how small businesses run in 2027.\nClearly labelled: predictions. But each comes with one thing you can do now.\nWant help with one of them? DM \"AI\".",
+    "hashtags": [
+      "#aiagents",
+      "#aiautomation",
+      "#aisearch",
+      "#businessautomation",
+      "#zelexto",
+      "#smallbusinessindia"
+    ],
+    "post_time": "09:00"
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-28",
+  "weekday": "Mon",
+  "pillar": "MYTH",
+  "topic": "\"A website is a one-time cost\": hosting, security, updates, backups",
+  "trend_note": "Renewal season: many domains, hosting plans and SSL certificates renew around the year end.",
+  "verify": "",
+  "reel": {
+    "title": "Myth: a website is a one-time cost",
+    "style": "motion-graphic",
+    "existing_asset": "",
+    "hook": "Your website isn't a one-time cost.",
+    "beats": [
+      {
+        "t": "0–1.5s",
+        "visual": "A \"PAY ONCE, DONE FOREVER\" sticker gets stamped MYTH in red",
+        "text": "Your website isn't a one-time cost."
+      },
+      {
+        "t": "1.5–6s",
+        "visual": "Calendar flips; domain and hosting cards show \"Renews yearly\"",
+        "text": "Domain + hosting renew every year",
+        "vo": "Miss one renewal and the site, or your email, goes dark."
+      },
+      {
+        "t": "6–11s",
+        "visual": "Shield icon with a \"patch available\" badge blinking",
+        "text": "Code needs security updates"
+      },
+      {
+        "t": "11–16s",
+        "visual": "A page breaks, then restores from a backup with a rewind animation",
+        "text": "Backups, so one mistake isn't the end"
+      },
+      {
+        "t": "16–21s",
+        "visual": "Menu card on screen shows last year's prices; a customer's angry emoji pops up",
+        "text": "Old prices online = awkward billing"
+      },
+      {
+        "t": "21–26s",
+        "visual": "\"REALITY\" stamp in violet: Build once. Care always.",
+        "text": "Budget for care, not just the build"
+      },
+      {
+        "t": "26–29s",
+        "visual": "CTA card",
+        "text": "Comment \"CARE\" for the checklist."
+      }
+    ],
+    "cta": "Comment \"CARE\" for the checklist",
+    "caption": "Your website isn't a one-time cost, and that's not a scam.\nRenewals, updates, backups and fresh content keep it alive.\nComment \"CARE\" and we'll send you the website care checklist.",
+    "hashtags": [
+      "#webdevelopment",
+      "#websitetips",
+      "#smallbusinessindia",
+      "#zelexto",
+      "#kochi",
+      "#websitesecurity"
+    ],
+    "audio": "Punchy myth-buster beat; stamp SFX on MYTH and REALITY",
+    "post_time": "19:30"
+  },
+  "post": {
+    "layout": "Split",
+    "headline": "You sweep the shop. Who sweeps the *website*?",
+    "subtext": "Hosting, updates, backups, fresh content. A website is a shopfront, and shopfronts need upkeep.",
+    "visual": "Left: a broom leaning on a freshly washed Kerala shop shutter in morning light. Right: a browser window with dust, cobwebs and an expired-padlock warning.",
+    "cta": "Share with a founder",
+    "caption": "You sweep the shop every morning. When did someone last sweep the website?\nUpdates, backups and fresh info are the daily cleaning of the internet.\nShare with a founder who thinks \"it's done\".",
+    "hashtags": [
+      "#smallbusinessindia",
+      "#websitetips",
+      "#webdesign",
+      "#zelexto",
+      "#kerala"
+    ],
+    "post_time": "13:00"
+  },
+  "carousel": {
+    "title": "What a website needs after launch",
+    "style": "canvas",
+    "slides": [
+      {
+        "n": 1,
+        "headline": "\"A website is a *one-time* cost\"",
+        "body": "Myth. Here's what keeps it running after launch day."
+      },
+      {
+        "n": 2,
+        "headline": "Domain and *hosting*",
+        "body": "Both renew, usually yearly. Miss one and your site or business email can go dark."
+      },
+      {
+        "n": 3,
+        "headline": "Security *updates*",
+        "body": "Frameworks, plugins and servers get patches. Skipping them leaves known holes open."
+      },
+      {
+        "n": 4,
+        "headline": "*Backups*",
+        "body": "Automatic, off-site and tested. One bad edit or hack shouldn't cost you the whole site."
+      },
+      {
+        "n": 5,
+        "headline": "SSL and *uptime*",
+        "body": "The padlock must stay valid, and someone should know the site is down before customers do."
+      },
+      {
+        "n": 6,
+        "headline": "Fresh *content*",
+        "body": "Prices, menus, hours, photos. Outdated info costs trust, and search engines notice stale pages."
+      },
+      {
+        "n": 7,
+        "headline": "Reality: budget for *care*",
+        "body": "Before you sign, ask: who handles this after launch? Want a check? DM \"AUDIT\"."
+      }
+    ],
+    "cta": "DM \"AUDIT\"",
+    "caption": "\"A website is a one-time cost\" is one of the most expensive myths in small business.\nHere's what it actually needs after launch.\nNot sure what's covered on yours? DM \"AUDIT\".",
+    "hashtags": [
+      "#webdevelopment",
+      "#websitetips",
+      "#smallbusinessindia",
+      "#seo",
+      "#zelexto",
+      "#kochi"
+    ],
+    "post_time": "09:00"
+  }
+}

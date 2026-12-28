@@ -1,0 +1,132 @@
+{
+  "date": "2027-01-27",
+  "weekday": "Wed",
+  "pillar": "AI",
+  "topic": "Concept walkthrough: a month of AI automation in a small clinic (bookings, reminders, FAQs, follow-ups)",
+  "trend_note": "Voice and chat AI on business lines and agentic workflow automation are among the most cited 2027 predictions for small businesses. Clinics are a clear, relatable use case.",
+  "verify": "CONCEPT only, no real clinic. All dashboard figures are demo data. Patient data falls under India's DPDP Act (phasing in) and healthcare communication may have extra rules; verify current requirements. The agent must never give medical advice.",
+  "reel": {
+    "title": "Who answers your clinic at 11pm?",
+    "style": "screen-record",
+    "existing_asset": "",
+    "hook": "Who answers your clinic at 11pm?",
+    "beats": [
+      {
+        "t": "0–1.5s",
+        "visual": "Dark clinic reception, phone buzzing on an empty desk, clock reads 11:04 PM.",
+        "text": "Who answers your clinic at 11pm?"
+      },
+      {
+        "t": "1.5–7s",
+        "visual": "Phone frame: WhatsApp chat (CONCEPT). Patient: 'Can I book with the doctor tomorrow?' Agent offers two slots; booked.",
+        "text": "Week 1: bookings, any hour",
+        "vo": "Week one: patients book on WhatsApp, any time, straight into the calendar."
+      },
+      {
+        "t": "7–13s",
+        "visual": "Reminder message the evening before, with 'Reschedule' and 'Confirm' buttons.",
+        "text": "Week 2: reminders + easy reschedule",
+        "vo": "Week two: automatic reminders, with one-tap reschedule."
+      },
+      {
+        "t": "13–19s",
+        "visual": "Quick FAQ answers: timings, parking, what to bring. A medical question gets: 'Please speak to the doctor; connecting you to the front desk.'",
+        "text": "Week 3: FAQs, never medical advice",
+        "vo": "Week three: routine questions answered. Medical questions always go to a human."
+      },
+      {
+        "t": "19–25s",
+        "visual": "Post-visit follow-up: 'How are you feeling? Book your review visit here.'",
+        "text": "Week 4: follow-ups that don't slip",
+        "vo": "Week four: follow-ups and review visits that don't get forgotten."
+      },
+      {
+        "t": "25–30s",
+        "visual": "Front-desk dashboard on a laptop, labelled 'CONCEPT · demo data'. CTA card.",
+        "text": "Comment \"CLINIC\" for the checklist"
+      }
+    ],
+    "cta": "Comment \"CLINIC\" for the checklist",
+    "caption": "Who answers your clinic at 11pm? (CONCEPT walkthrough)\nBookings, reminders, FAQs and follow-ups, rolled out week by week. Medical questions always go to a human.\nFull month plan in today's carousel.\nComment \"CLINIC\" for the setup checklist.",
+    "hashtags": [
+      "#aiautomation",
+      "#whatsappautomation",
+      "#aiagents",
+      "#businessautomation",
+      "#kochi",
+      "#zelexto"
+    ],
+    "audio": "Calm, clean ambient track; soft notification chimes; no alarm sounds (keep it reassuring).",
+    "post_time": "19:30"
+  },
+  "post": {
+    "layout": "Monitor hero",
+    "headline": "Front desk on *autopilot*",
+    "subtext": "Your staff stay. The repetitive work goes. CONCEPT · demo data.",
+    "visual": "Laptop monitor hero showing a clean clinic front-desk dashboard: Today's bookings, Reminders sent, FAQs answered, Handed to staff. All numbers marked 'demo data'. Big 'CONCEPT' tag in the top corner.",
+    "cta": "DM \"AI\"",
+    "caption": "The front desk, minus the repetitive bits.\nBookings, reminders and routine questions handled; your team handles the people. (CONCEPT, demo data.)\nWant this for your clinic? DM \"AI\".",
+    "hashtags": [
+      "#aiautomation",
+      "#aiagents",
+      "#businessautomation",
+      "#smallbusinessindia",
+      "#zelexto",
+      "#kerala"
+    ],
+    "post_time": "13:00"
+  },
+  "carousel": {
+    "title": "A month of AI in a small clinic (CONCEPT)",
+    "style": "dark",
+    "slides": [
+      {
+        "n": 1,
+        "headline": "A month of AI in a small *clinic*",
+        "body": "A CONCEPT walkthrough: what we'd automate, week by week, without replacing a single person."
+      },
+      {
+        "n": 2,
+        "headline": "Week 1: *bookings*",
+        "body": "Patients book on WhatsApp or the website any time. Slots sync to the clinic calendar. No double bookings."
+      },
+      {
+        "n": 3,
+        "headline": "Week 2: *reminders*",
+        "body": "Automatic reminder the day before, with one-tap confirm or reschedule. Freed slots open up for others."
+      },
+      {
+        "n": 4,
+        "headline": "Week 3: *FAQs*",
+        "body": "Timings, location, parking, what to bring: answered from the clinic's approved info. Nothing invented."
+      },
+      {
+        "n": 5,
+        "headline": "Week 4: *follow-ups*",
+        "body": "Post-visit check-ins and review-visit reminders, so care plans don't slip through the cracks."
+      },
+      {
+        "n": 6,
+        "headline": "The *guardrails*",
+        "body": "No medical advice, ever. Urgent words trigger a 'call us now' reply. Staff can take over any chat. Consent for patient data."
+      },
+      {
+        "n": 7,
+        "headline": "Calmer front desk, *same* team",
+        "body": "Bookings, reminders, FAQs, follow-ups, with guardrails. Book a free consultation to plan yours."
+      }
+    ],
+    "cta": "Book a free consultation",
+    "caption": "What would one month of AI automation look like in a small clinic? (CONCEPT)\nWeek 1 bookings, week 2 reminders, week 3 FAQs, week 4 follow-ups. Strict guardrails throughout.\nBook a free consultation, link in bio.",
+    "hashtags": [
+      "#aiautomation",
+      "#aiagents",
+      "#whatsappautomation",
+      "#nocode",
+      "#smallbusinessindia",
+      "#zelexto",
+      "#kochi"
+    ],
+    "post_time": "09:00"
+  }
+}

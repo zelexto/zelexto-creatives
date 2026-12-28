@@ -1,0 +1,125 @@
+{
+  "date": "2027-01-09",
+  "weekday": "Sat",
+  "pillar": "FUN",
+  "topic": "Developer vs client: the revision loop",
+  "trend_note": "",
+  "verify": "",
+  "reel": {
+    "title": "Small change only",
+    "style": "meme/skit",
+    "existing_asset": "",
+    "hook": "\"Small change only.\" Famous last words.",
+    "beats": [
+      {
+        "t": "0–1.5s",
+        "visual": "A WhatsApp message pops up on the developer's phone: 'Small change only'. The developer sips chai, confident.",
+        "text": "\"Small change only.\" Famous last words."
+      },
+      {
+        "t": "1.5–6s",
+        "visual": "The developer enlarges the logo. The client replies with one word: 'Bigger.'",
+        "text": "Revision 1: make the logo bigger."
+      },
+      {
+        "t": "6–11s",
+        "visual": "The logo is now huge and covers the menu. Client: 'Little smaller. But can it pop?'",
+        "text": "Revision 4: smaller, but make it pop."
+      },
+      {
+        "t": "11–17s",
+        "visual": "Chai glasses pile up on the desk and the wall clock spins. A voice note arrives: 'My cousin says blue is better.'",
+        "text": "Revision 9: the cousin has entered the chat."
+      },
+      {
+        "t": "17–23s",
+        "visual": "The client sends a screenshot of version 1: 'This one. Perfect.' The developer freezes and the camera zooms in dramatically.",
+        "text": "Revision 14: \"The first one was best.\""
+      },
+      {
+        "t": "23–27s",
+        "visual": "The developer stares into the camera. End card.",
+        "text": "Tag a founder who's done this."
+      }
+    ],
+    "cta": "Share with a founder",
+    "caption": "\"Small change only\" is how every 14-round revision story starts.\nSend this to the founder whose cousin has opinions.\nWe love feedback, and we love a clear brief even more.\nHow to write one is in today's carousel.",
+    "hashtags": [
+      "#clientlife",
+      "#developerlife",
+      "#foundermemes",
+      "#startuplife",
+      "#zelexto",
+      "#kerala"
+    ],
+    "audio": "A WhatsApp-style notification sound on every revision, light comic BGM (original or licensed), and a dramatic dun-dun stinger on beat 5.",
+    "post_time": "11:00"
+  },
+  "post": {
+    "layout": "chat",
+    "headline": "Can you make the logo *bigger*?",
+    "subtext": "Every designer, every week.",
+    "visual": "WhatsApp-style chat on canvas. Client: 'Can you make the logo bigger?' Dev: 'Done.' Client: 'Bigger.' Dev: 'Done.' Client: 'Now it's too big.' Blue ticks. In the last bubble, a tiny screenshot where the logo fills the entire phone screen.",
+    "cta": "Comment \"BRIEF\" for the checklist",
+    "caption": "Can you make the logo bigger? (Every designer just flinched.)\nA clear brief saves everyone the loop.\nComment \"BRIEF\" and we'll send our one-page project brief checklist.",
+    "hashtags": [
+      "#clientlife",
+      "#developerlife",
+      "#foundermemes",
+      "#webdesign",
+      "#zelexto"
+    ],
+    "post_time": "13:00"
+  },
+  "carousel": {
+    "title": "How to brief a developer so revisions stay short",
+    "style": "canvas",
+    "slides": [
+      {
+        "n": 1,
+        "headline": "Fewer revisions start with a better *brief*",
+        "body": "Five things to send before any website or app project starts."
+      },
+      {
+        "n": 2,
+        "headline": "Say the *goal*, not the look",
+        "body": "'More bookings from Instagram visitors' beats 'make it modern'. We design toward a goal."
+      },
+      {
+        "n": 3,
+        "headline": "Share three *references*",
+        "body": "Sites you like, with one line on why: 'clean menu', 'big photos', 'easy booking'."
+      },
+      {
+        "n": 4,
+        "headline": "Name one *decision* maker",
+        "body": "One person signs off. Feedback from five relatives in a group chat is how round 14 happens."
+      },
+      {
+        "n": 5,
+        "headline": "Send content *early*",
+        "body": "Logo, photos, prices, text. Missing content causes more delays than design does."
+      },
+      {
+        "n": 6,
+        "headline": "Batch your *feedback*",
+        "body": "One list per round, not twenty messages a day. Clear rounds mean a faster launch."
+      },
+      {
+        "n": 7,
+        "headline": "Brief well, launch *faster*",
+        "body": "Goal, references, one decision maker, early content, batched feedback. Save this for your next project."
+      }
+    ],
+    "cta": "Save this",
+    "caption": "The secret to fewer revisions is a better brief, not a better designer.\nFive things to send before your website or app project starts.\nSave this for your next project.",
+    "hashtags": [
+      "#webdesign",
+      "#uxdesign",
+      "#startuplife",
+      "#smallbusinessindia",
+      "#zelexto"
+    ],
+    "post_time": "09:00"
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "date": "2026-12-16",
+  "pillar": "AI",
+  "title": "The enquiry you replied to tomorrow",
+  "scenes": [
+    {
+      "type": "chat",
+      "dur": 4.6,
+      "title": "You replied. They already | *booked* elsewhere.",
+      "titleSize": 92,
+      "header": {
+        "name": "Align Physio",
+        "status": "last seen yesterday"
+      },
+      "aiLabel": false,
+      "at": 0.3,
+      "messages": [
+        {
+          "sys": "Today · 9:42 PM"
+        },
+        {
+          "from": "them",
+          "text": "Any slot tomorrow?",
+          "time": "9:42 PM"
+        },
+        {
+          "sys": "Next day · 10:15 AM"
+        },
+        {
+          "from": "me",
+          "text": "Hi! Sorry for the late reply. Yes, we have slots.",
+          "time": "10:15 AM",
+          "typing": false
+        },
+        {
+          "from": "them",
+          "text": "Booked somewhere else, thanks.",
+          "time": "10:16 AM"
+        }
+      ],
+      "concept": true,
+      "demo": "Demo data"
+    },
+    {
+      "type": "chat",
+      "dur": 4.4,
+      "tr": "zoom",
+      "title": "Now with an AI *agent.*",
+      "label": "Rewind · same message",
+      "labelDot": true,
+      "header": {
+        "name": "Align Physio",
+        "status": "AI assistant · online",
+        "online": true
+      },
+      "at": 0.4,
+      "messages": [
+        {
+          "sys": "Today · 9:42 PM"
+        },
+        {
+          "from": "them",
+          "text": "Any slot tomorrow?",
+          "time": "9:42 PM"
+        },
+        {
+          "from": "ai",
+          "text": "Hi! Yes, we have slots tomorrow. Two quick questions first.",
+          "time": "9:42 PM"
+        }
+      ],
+      "vo": "Same message. This time an AI agent picks it up.",
+      "voAt": 0.5,
+      "concept": true,
+      "demo": "Demo data",
+      "sfx": [
+        {
+          "t": 0.02,
+          "k": "riser",
+          "d": 0.5
+        }
+      ]
+    },
+    {
+      "type": "chat",
+      "dur": 7.0,
+      "tr": "push",
+      "title": [
+        {
+          "text": "It asks the right *questions.*",
+          "at": 0
+        },
+        {
+          "text": "Then *books* the slot.",
+          "at": 4.0
+        }
+      ],
+      "header": {
+        "name": "Align Physio",
+        "status": "AI assistant · online",
+        "online": true
+      },
+      "at": 0.3,
+      "messages": [
+        {
+          "from": "ai",
+          "text": "Is this for back or knee pain?",
+          "time": "9:42 PM"
+        },
+        {
+          "from": "them",
+          "text": "Back pain",
+          "time": "9:43 PM"
+        },
+        {
+          "from": "ai",
+          "text": "Morning or evening?",
+          "time": "9:43 PM"
+        },
+        {
+          "from": "them",
+          "text": "Morning",
+          "time": "9:43 PM"
+        },
+        {
+          "tag": "Qualified"
+        },
+        {
+          "from": "ai",
+          "slots": [
+            "Tomorrow 8 AM",
+            "Tomorrow 10 AM",
+            "Tomorrow 11 AM"
+          ],
+          "pick": 0
+        }
+      ],
+      "vo": [
+        {
+          "text": "It asks what your front desk would ask.",
+          "at": 0.4
+        },
+        {
+          "text": "Then it books straight into your calendar.",
+          "at": 4.1
+        }
+      ],
+      "concept": true,
+      "demo": "Demo data"
+    },
+    {
+      "type": "notifs",
+      "dur": 4.4,
+      "tr": "whip",
+      "title": "Booked. *Reminded.*",
+      "time": "9:44",
+      "date": "Wednesday, 16 December",
+      "wallpaper": "violet",
+      "items": [
+        {
+          "app": "Calendar",
+          "icon": "cal",
+          "title": "New booking",
+          "body": "Back pain consult · Tomorrow, 8:00 AM"
+        },
+        {
+          "app": "WhatsApp",
+          "icon": "whatsapp",
+          "title": "Align Physio",
+          "body": "Reminder: your visit is tomorrow at 8 AM."
+        }
+      ],
+      "footer": "Booked by the AI assistant",
+      "at": 0.6,
+      "gap": 1.3,
+      "vo": "Straight into your calendar, with a reminder.",
+      "voAt": 0.5,
+      "concept": true,
+      "demo": "Demo data"
+    },
+    {
+      "type": "flow",
+      "dur": 5.2,
+      "tr": "circle",
+      "title": "You just *show up.*",
+      "nodes": [
+        {
+          "icon": "whatsapp",
+          "label": "WhatsApp",
+          "sub": "Customer asks at 9:42 PM"
+        },
+        {
+          "icon": "ai",
+          "label": "AI qualifies",
+          "sub": "Two quick questions"
+        },
+        {
+          "icon": "cal",
+          "label": "Calendar",
+          "sub": "Slot booked, reminder sent"
+        },
+        {
+          "icon": "bell",
+          "label": "Your team notified",
+          "sub": "Only when it matters"
+        }
+      ],
+      "vo": "Your team only steps in when it matters.",
+      "voAt": 0.5,
+      "demo": "Demo data"
+    }
+  ],
+  "end": {
+    "tag": "Answer fast. | Book *more.*",
+    "cta": "DM \"AI\"",
+    "icon": "dm",
+    "dur": 4.4
+  }
+}

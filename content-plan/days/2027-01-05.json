@@ -1,0 +1,134 @@
+{
+  "date": "2027-01-05",
+  "weekday": "Tue",
+  "pillar": "PULSE",
+  "topic": "CES week: on-device AI and AI PCs, and what it means for the software your business runs",
+  "trend_note": "CES usually runs in early January in Las Vegas, and on-device AI and \"AI PCs\" have been a major theme of recent shows.",
+  "verify": "Confirm the CES 2027 dates and that on-device AI / AI PCs are actually a headline theme this year before posting. Don't name products or brands unless they were announced. \"Works offline\" and \"data stays on device\" vary by product, so keep them hedged (\"some\", \"can\"). Check the current DPDP rules phase-in status before keeping that line.",
+  "reel": {
+    "title": "AI is leaving the cloud",
+    "style": "motion-graphic",
+    "existing_asset": "",
+    "hook": "AI is leaving the cloud.",
+    "beats": [
+      {
+        "t": "0–1.5s",
+        "visual": "A glowing AI cloud condenses into a small violet chip that drops into a laptop",
+        "text": "AI is leaving the cloud."
+      },
+      {
+        "t": "1.5–6s",
+        "visual": "Trade-show style title card: CES WEEK",
+        "text": "CES week: AI that runs on the device",
+        "vo": "Laptops and phones now pitch AI that runs on the device itself."
+      },
+      {
+        "t": "6–11s",
+        "visual": "Three icons light up: lightning, lock, no-wifi",
+        "text": "Faster. More private. Some of it works offline."
+      },
+      {
+        "t": "11–16s",
+        "visual": "A new laptop running old billing software; nothing happens",
+        "text": "But old software won't use it"
+      },
+      {
+        "t": "16–21s",
+        "visual": "The same billing screen gets a \"summarise this month\" AI button (CONCEPT)",
+        "text": "Your apps need to be built for it"
+      },
+      {
+        "t": "21–25s",
+        "visual": "CTA card",
+        "text": "Full breakdown in today's carousel. Save it."
+      }
+    ],
+    "cta": "Save this",
+    "caption": "AI is leaving the cloud and moving onto laptops and phones.\nIt's CES week, so expect a lot of \"AI PC\" headlines. Here's what actually matters for your business.\nSave this before you buy new hardware.",
+    "hashtags": [
+      "#ces2027",
+      "#ondeviceai",
+      "#aiautomation",
+      "#techtrends",
+      "#zelexto",
+      "#smallbusinessindia"
+    ],
+    "audio": "Sleek tech-launch synth; a chip \"click\" SFX",
+    "post_time": "19:30"
+  },
+  "post": {
+    "layout": "Trio",
+    "headline": "AI moves into *every* device.",
+    "subtext": "Phone. Laptop. Billing counter. The 2027 question: is your software ready to use it?",
+    "visual": "Three panels showing a phone, a laptop and a shop billing terminal, each with a small glowing violet AI chip.",
+    "cta": "Link in bio",
+    "caption": "AI is moving into every device you own.\nThe hardware is arriving. Your software decides whether you benefit.\nWe build apps and custom software that use it. Link in bio.",
+    "hashtags": [
+      "#ondeviceai",
+      "#ces2027",
+      "#appdevelopment",
+      "#aiagents",
+      "#zelexto",
+      "#kochi"
+    ],
+    "post_time": "13:00"
+  },
+  "carousel": {
+    "title": "On-device AI, explained for business owners",
+    "style": "dark",
+    "slides": [
+      {
+        "n": 1,
+        "headline": "On-device AI, *explained*",
+        "body": "CES week brings a wave of \"AI PC\" launches. Here's what matters for your business."
+      },
+      {
+        "n": 2,
+        "headline": "What it *means*",
+        "body": "The AI runs on the laptop or phone itself, not only on a distant server."
+      },
+      {
+        "n": 3,
+        "headline": "*Faster*",
+        "body": "Small tasks like summarising, transcribing or searching your files don't need a round trip to the cloud."
+      },
+      {
+        "n": 4,
+        "headline": "More *private*",
+        "body": "Some customer data can be processed without leaving the device. Useful as India's data-protection rules phase in."
+      },
+      {
+        "n": 5,
+        "headline": "Works *offline*",
+        "body": "Patchy network at the site or shop? Some AI features keep working without internet."
+      },
+      {
+        "n": 6,
+        "headline": "The *catch*",
+        "body": "New hardware alone does nothing. Your apps and software must be built or updated to use it."
+      },
+      {
+        "n": 7,
+        "headline": "What to *do* now",
+        "body": "Don't rush to replace laptops. First ask whether your apps and workflows can use AI."
+      },
+      {
+        "n": 8,
+        "headline": "Want AI in your *software*?",
+        "body": "Custom apps, AI features, automations. DM \"AI\" and tell us what you run today."
+      }
+    ],
+    "cta": "DM \"AI\"",
+    "caption": "On-device AI and \"AI PCs\", explained for business owners rather than gamers.\nWhat it means, what's real, and what to do before you buy anything.\nWant AI inside the software you already use? DM \"AI\".",
+    "hashtags": [
+      "#ondeviceai",
+      "#ces2027",
+      "#aiautomation",
+      "#appdevelopment",
+      "#zelexto",
+      "#smallbusinessindia",
+      "#techtrends"
+    ],
+    "post_time": "09:00"
+  }
+}

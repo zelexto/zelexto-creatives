@@ -1,0 +1,134 @@
+{
+  "date": "2027-01-14",
+  "weekday": "Thu",
+  "pillar": "FESTIVE",
+  "topic": "Pongal / Makar Sankranti: harvest what you build — plus why your site takes 6 seconds (Core Web Vitals)",
+  "trend_note": "Pongal, Makar Sankranti, Uttarayan and Magh Bihu fall around 14 Jan, with Lohri the day before. The harvest theme ties into 'reap what you build'. Core Web Vitals is evergreen (TRENDS #5).",
+  "verify": "Check the 2027 dates for Thai Pongal and Makar Sankranti, which sometimes fall on 15 Jan. Check Google's current 'good' Core Web Vitals thresholds (LCP ≤ 2.5 s, INP ≤ 200 ms, CLS ≤ 0.1). The '6 seconds' is a rhetorical example, not a statistic.",
+  "reel": {
+    "title": "Harvest season for your website",
+    "style": "motion-graphic",
+    "existing_asset": "",
+    "hook": "Harvest season. Is your website ready?",
+    "beats": [
+      {
+        "t": "0–1.5s",
+        "visual": "A kolam draws itself in violet line art around a clay pot that boils over, with kites drifting in the sky.",
+        "text": "Harvest season. Is your website ready?"
+      },
+      {
+        "t": "1.5–7s",
+        "visual": "The overflowing pot morphs into a browser with a progress bar stuck at 80%. A customer's thumb hovers, then swipes away.",
+        "text": "Slow site? They leave before it loads.",
+        "vo": "Customers don't wait for slow sites, festival or not."
+      },
+      {
+        "t": "7–13s",
+        "visual": "Three gauges animate: LCP (load), INP (response), CLS (stability).",
+        "text": "Google checks: load, response, stability.",
+        "vo": "Google's Core Web Vitals measure exactly that."
+      },
+      {
+        "t": "13–19s",
+        "visual": "Fixes stamp in: compress images, cut scripts, reserve image space, good hosting. The gauges swing to green.",
+        "text": "Lighter images. Fewer scripts. Steady layout."
+      },
+      {
+        "t": "19–24s",
+        "visual": "The site loads instantly and the kolam completes around it. Sugarcane and kites frame the shot.",
+        "text": "Build it right. Harvest all year."
+      },
+      {
+        "t": "24–28s",
+        "visual": "Festive Zelexto end card.",
+        "text": "Happy Pongal & Sankranti. DM \"AUDIT\""
+      }
+    ],
+    "cta": "DM \"AUDIT\"",
+    "caption": "Happy Pongal and Makar Sankranti from Zelexto, Kochi.\nGood harvests start with good roots, and for a website that means speed.\nWhat Google measures and how to fix it: today's carousel.\nDM \"AUDIT\" for a free speed check.",
+    "hashtags": [
+      "#pongal",
+      "#makarsankranti",
+      "#websitetips",
+      "#webdevelopment",
+      "#smallbusinessindia",
+      "#zelexto",
+      "#kochi"
+    ],
+    "audio": "Warm nadaswaram-style melody (royalty-free) over a soft modern beat, with a bubbling-pot sfx on beat 1 and a chime when the gauges turn green.",
+    "post_time": "19:30"
+  },
+  "post": {
+    "layout": "Overlay",
+    "headline": "Happy Pongal. Happy *Sankranti*.",
+    "subtext": "May everything you planted this year come back as a good harvest. From all of us at Zelexto, Kochi.",
+    "visual": "Warm top-down photo of an overflowing clay pongal pot, sugarcane stalks and a rice-flour kolam. Small kite silhouettes in one corner. A soft violet gradient at the bottom holds the text.",
+    "cta": "Share with a founder",
+    "caption": "Happy Pongal, Makar Sankranti, Uttarayan and Bihu to everyone celebrating.\nHere's to a year where what you build keeps paying you back.\nShare this with a founder friend celebrating today.",
+    "hashtags": [
+      "#pongal",
+      "#makarsankranti",
+      "#kerala",
+      "#kochi",
+      "#zelexto"
+    ],
+    "post_time": "13:00"
+  },
+  "carousel": {
+    "title": "Why your site takes 6 seconds",
+    "style": "dark",
+    "slides": [
+      {
+        "n": 1,
+        "headline": "Why your site takes 6 *seconds*",
+        "body": "A festive-season fix: what slows sites down, and what Google measures."
+      },
+      {
+        "n": 2,
+        "headline": "Meet Core Web *Vitals*",
+        "body": "Google's three checks on real users: how fast your site loads, responds and stays steady."
+      },
+      {
+        "n": 3,
+        "headline": "LCP: the *main* thing loads",
+        "body": "How fast your biggest image or headline appears. Good is 2.5 seconds or less."
+      },
+      {
+        "n": 4,
+        "headline": "INP: it *responds*",
+        "body": "Tap a button, something happens. Good is 200 milliseconds or less. Heavy scripts hurt."
+      },
+      {
+        "n": 5,
+        "headline": "CLS: nothing *jumps*",
+        "body": "Buttons shouldn't shift as images load. Reserve space for every image."
+      },
+      {
+        "n": 6,
+        "headline": "The usual *culprits*",
+        "body": "Huge photos straight from a phone, too many plugins and widgets, cheap shared hosting."
+      },
+      {
+        "n": 7,
+        "headline": "Quick *wins*",
+        "body": "Compress images to WebP, lazy-load below the fold, remove unused plugins, use a CDN."
+      },
+      {
+        "n": 8,
+        "headline": "Build it right, *harvest* all year",
+        "body": "Load, respond, stay steady. Happy Pongal and Sankranti. Save this for your next site check."
+      }
+    ],
+    "cta": "Save this",
+    "caption": "Why your site feels slow, and the three things Google actually measures.\nLCP, INP and CLS in plain language, plus quick fixes.\nHappy Pongal and Sankranti. Save this for your next site check.",
+    "hashtags": [
+      "#websitetips",
+      "#seo",
+      "#webdevelopment",
+      "#nextjs",
+      "#pongal",
+      "#zelexto"
+    ],
+    "post_time": "09:00"
+  }
+}

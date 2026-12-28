@@ -1,0 +1,132 @@
+{
+  "date": "2027-01-18",
+  "weekday": "Mon",
+  "pillar": "MYTH",
+  "topic": "'Custom software is only for big companies' — from messy spreadsheets to a simple internal tool",
+  "trend_note": "January is when owners tidy up operations for the year, and 2027 predictions point to small businesses wanting workflows built for them (TRENDS #4, prediction).",
+  "verify": "",
+  "reel": {
+    "title": "Myth: custom software is for big companies",
+    "style": "screen-record",
+    "existing_asset": "",
+    "hook": "Too small for custom software? Wrong.",
+    "beats": [
+      {
+        "t": "0–1.5s",
+        "visual": "Screen-record: a laptop fills with spreadsheet tabs: 'stock_FINAL', 'orders_new(2)', 'staff_leave_REAL'.",
+        "text": "Too small for custom software? Wrong."
+      },
+      {
+        "t": "1.5–7s",
+        "visual": "Fast cuts: copy-paste between sheets, and a WhatsApp photo of a handwritten order being typed in by hand.",
+        "text": "Copy. Paste. Check. Repeat."
+      },
+      {
+        "t": "7–13s",
+        "visual": "A red MYTH stamp over 'Custom software is only for big companies'.",
+        "text": "Myth: custom software is for big companies.",
+        "vo": "Custom doesn't have to mean huge or expensive."
+      },
+      {
+        "t": "13–20s",
+        "visual": "The sheets merge into one simple internal tool with Orders, Stock and Staff tabs. Labelled CONCEPT and demo data.",
+        "text": "Reality: one simple tool, built for your process."
+      },
+      {
+        "t": "20–25s",
+        "visual": "The same tool on a phone: a staff member updates stock and the owner's screen updates instantly.",
+        "text": "Your team updates. You see everything."
+      },
+      {
+        "t": "25–29s",
+        "visual": "Zelexto end card.",
+        "text": "DM \"BUILD\" to retire your spreadsheets"
+      }
+    ],
+    "cta": "DM \"BUILD\"",
+    "caption": "Think you're too small for custom software? Your 14 spreadsheets might disagree.\nA simple internal tool can replace the copy-paste and the 'which file is latest?' calls.\nThe full breakdown is in today's carousel.\nDM \"BUILD\" to retire your spreadsheets.",
+    "hashtags": [
+      "#webdevelopment",
+      "#businessautomation",
+      "#smallbusinessindia",
+      "#startuplife",
+      "#zelexto",
+      "#kochi"
+    ],
+    "audio": "A frantic ticking clock under the spreadsheet chaos and a stamp thud on MYTH, then a calm, confident beat once the tool appears.",
+    "post_time": "19:30"
+  },
+  "post": {
+    "layout": "Trio",
+    "headline": "Your business runs on 14 *spreadsheets*?",
+    "subtext": "Orders, stock and staff in one simple tool, built around how you already work.",
+    "visual": "Three panels: an Orders sheet named 'orders_new(2).xlsx', a Stock sheet named 'stock_FINAL_v3.xlsx', and a Staff sheet full of red cells. A violet arrow under all three points to one clean dashboard labelled CONCEPT · demo data.",
+    "cta": "Share with a founder",
+    "caption": "Your business runs on 14 spreadsheets and one person who knows the formulas?\nThat's exactly when a small custom tool pays off.\nShare this with a founder drowning in .xlsx files.",
+    "hashtags": [
+      "#smallbusinessindia",
+      "#businessautomation",
+      "#startuplife",
+      "#foundermemes",
+      "#zelexto"
+    ],
+    "post_time": "13:00"
+  },
+  "carousel": {
+    "title": "From messy spreadsheets to a simple internal tool",
+    "style": "dark",
+    "slides": [
+      {
+        "n": 1,
+        "headline": "Custom software isn't just for *big* companies",
+        "body": "How to tell when spreadsheets stop working, and what a small, simple tool looks like."
+      },
+      {
+        "n": 2,
+        "headline": "Signs you've *outgrown* sheets",
+        "body": "Files named FINAL_v3. Data typed twice. Only one person understands the formula."
+      },
+      {
+        "n": 3,
+        "headline": "Small doesn't mean *simple*",
+        "body": "A ten-person business still has real orders, stock and staff. Messy tools cost hours."
+      },
+      {
+        "n": 4,
+        "headline": "Start with one *workflow*",
+        "body": "Orders, stock or bookings. Pick the one that hurts most and fix that first."
+      },
+      {
+        "n": 5,
+        "headline": "Built around *your* process",
+        "body": "Your steps, your fields, your labels in Malayalam or English. Easy for staff to learn."
+      },
+      {
+        "n": 6,
+        "headline": "Phones, roles, *alerts*",
+        "body": "Staff update from their phones. You see everything. Low stock pings you on WhatsApp."
+      },
+      {
+        "n": 7,
+        "headline": "Grow it *later*",
+        "body": "Add reports, billing or an AI assistant when you need them, not before."
+      },
+      {
+        "n": 8,
+        "headline": "One tool, less *chaos*",
+        "body": "Spot the signs, pick one workflow, build around your process. Book a free consultation."
+      }
+    ],
+    "cta": "Book a free consultation",
+    "caption": "Custom software isn't only for big companies. It can be one simple tool that replaces your messiest spreadsheet.\nHow to spot the signs and where to start.\nBook a free consultation and bring your worst spreadsheet.",
+    "hashtags": [
+      "#webdevelopment",
+      "#businessautomation",
+      "#appdevelopment",
+      "#smallbusinessindia",
+      "#zelexto",
+      "#kerala"
+    ],
+    "post_time": "09:00"
+  }
+}

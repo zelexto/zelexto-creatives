@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-17",
+  "weekday": "Thu",
+  "pillar": "BUILD",
+  "topic": "Websites that move without being slow: scroll-driven animations explained",
+  "trend_note": "CSS scroll-driven animations and the View Transitions API let browsers handle motion natively, so animated sites no longer need heavy scripts.",
+  "verify": "Check current browser support for CSS scroll-driven animations and View Transitions (especially Safari/iOS) before saying \"works everywhere\". Phrase as \"modern browsers\" unless confirmed.",
+  "reel": {
+    "title": "Your website could feel like this",
+    "style": "screen-record",
+    "existing_asset": "",
+    "hook": "Imagine your website felt like this.",
+    "beats": [
+      {
+        "t": "0–1.5s",
+        "visual": "Phone frame. Thumb scrolls a CONCEPT café site: the hero coffee cup rotates and the headline slides apart as you scroll.",
+        "text": "Imagine your website felt like this.",
+        "vo": ""
+      },
+      {
+        "t": "1.5–7s",
+        "visual": "Keep scrolling: menu cards fan in, a progress bar fills along the top, photos reveal with a soft mask.",
+        "text": "Motion tied to your scroll.",
+        "vo": "This is scroll-driven animation. The page moves as you move."
+      },
+      {
+        "t": "7–13s",
+        "visual": "Tap a menu item. The card smoothly morphs into the full item page (view transition).",
+        "text": "Pages that *flow* into each other.",
+        "vo": "And page changes that flow instead of flash."
+      },
+      {
+        "t": "13–20s",
+        "visual": "Split: a speed score gauge stays green while the animation plays. Small code snippet: animation-timeline: scroll(). Label: CONCEPT.",
+        "text": "Built into the browser. Still fast.",
+        "vo": "Modern browsers do this natively, so it doesn't have to slow you down."
+      },
+      {
+        "t": "20–25s",
+        "visual": "Toggle \"Reduce motion\" in phone settings; the site calmly switches to simple fades.",
+        "text": "And calm for those who need it.",
+        "vo": "Done right, it respects people who prefer less motion."
+      },
+      {
+        "t": "25–29s",
+        "visual": "End card on ink, \"link in bio\" arrow.",
+        "text": "See more concepts: link in bio",
+        "vo": ""
+      }
+    ],
+    "cta": "Link in bio",
+    "caption": "Imagine your website felt like this, and still loaded fast.\nScroll-driven animation is built into modern browsers now.\nHow it works in today's carousel. More concepts: link in bio.",
+    "hashtags": [
+      "#websiteanimation",
+      "#webdesign",
+      "#webdevelopment",
+      "#uxdesign",
+      "#nextjs",
+      "#zelexto",
+      "#kochi"
+    ],
+    "audio": "Smooth, airy electronic track with a soft whoosh synced to each scroll reveal.",
+    "post_time": "19:30"
+  },
+  "post": {
+    "layout": "Split",
+    "headline": "Motion or speed? Have *both*.",
+    "subtext": "Old-school animation meant heavy scripts. Modern browsers animate on scroll natively.",
+    "visual": "Split frame. Left half, grey: a spinner and \"Loading animations… 8 scripts\". Right half, violet: a smooth motion-blur scroll of a CONCEPT site with a green speed gauge.",
+    "cta": "Share with a founder",
+    "caption": "\"Animations will make my site slow.\" Not anymore, if they're built right.\nModern CSS lets the browser do the heavy lifting.\nShare with a founder who thinks they have to choose.",
+    "hashtags": [
+      "#websiteanimation",
+      "#webdesign",
+      "#websitetips",
+      "#uxdesign",
+      "#zelexto"
+    ],
+    "post_time": "13:00"
+  },
+  "carousel": {
+    "title": "Scroll-driven animation, explained simply",
+    "style": "dark",
+    "slides": [
+      {
+        "n": 1,
+        "headline": "Websites that move without being *slow*",
+        "body": "Scroll-driven animation, explained for business owners."
+      },
+      {
+        "n": 2,
+        "headline": "The *old* way",
+        "body": "Animations ran on heavy JavaScript libraries. More code to download, more chances to lag on cheap phones."
+      },
+      {
+        "n": 3,
+        "headline": "The *new* way",
+        "body": "Modern CSS links animation directly to scrolling. The browser handles it, smoothly and with far less code."
+      },
+      {
+        "n": 4,
+        "headline": "Pages that *flow*",
+        "body": "View transitions morph one page into the next, so moving around your site feels like an app."
+      },
+      {
+        "n": 5,
+        "headline": "Motion with a *job*",
+        "body": "Reveal the menu, guide the eye to the booking button, show progress. Decoration alone is noise."
+      },
+      {
+        "n": 6,
+        "headline": "Respect *reduced* motion",
+        "body": "Some people get dizzy from motion. A good build switches to gentle fades when their phone asks."
+      },
+      {
+        "n": 7,
+        "headline": "Check the *speed*",
+        "body": "Test on a mid-range Android over mobile data. If it stutters there, it isn't done."
+      },
+      {
+        "n": 8,
+        "headline": "Move *smart*.",
+        "body": "Native motion, a clear purpose, reduced-motion support, real-phone testing. DM \"BUILD\" for a site that moves."
+      }
+    ],
+    "cta": "DM \"BUILD\"",
+    "caption": "Build lab: how modern websites animate without getting slow.\nNo jargon, just what to ask your developer.\nDM \"BUILD\" if you want a site that moves.",
+    "hashtags": [
+      "#websiteanimation",
+      "#webdevelopment",
+      "#webdesign",
+      "#uxdesign",
+      "#nextjs",
+      "#zelexto",
+      "#kerala"
+    ],
+    "post_time": "09:00"
+  }
+}

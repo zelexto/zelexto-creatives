@@ -1,0 +1,138 @@
+{
+  "date": "2027-01-24",
+  "weekday": "Sun",
+  "pillar": "OFFER",
+  "topic": "How website pricing works (packages from ₹9,999 / ₹14,999) and what's included",
+  "trend_note": "",
+  "verify": "Confirm current package prices, inclusions and the ~7 working-day timeline against brand/zelexto-offer.md before posting. Always write 'from ₹…'.",
+  "reel": {
+    "title": "What a website from ₹14,999 gets you",
+    "style": "talking-head",
+    "existing_asset": "",
+    "hook": "What ₹14,999 actually gets you.",
+    "beats": [
+      {
+        "t": "0–1.5s",
+        "visual": "Founder to camera, holds up a phone showing a polished business site. Price tag graphic pops: 'from ₹14,999'.",
+        "text": "What ₹14,999 actually gets you.",
+        "vo": "Here's what our Business Website from fourteen nine ninety-nine actually includes."
+      },
+      {
+        "t": "1.5–8s",
+        "visual": "Screen-record scroll through a CONCEPT 5-page site; page tabs tick off.",
+        "text": "Up to 5 pages, custom design",
+        "vo": "Up to five pages, designed for your business, not a recycled template."
+      },
+      {
+        "t": "8–14s",
+        "visual": "Same site snapping between desktop, tablet and phone frames.",
+        "text": "Works on every screen",
+        "vo": "Fully responsive, so it looks right on every phone."
+      },
+      {
+        "t": "14–21s",
+        "visual": "Icons appear: contact form, WhatsApp button, search magnifier, lock (SSL), speed gauge.",
+        "text": "Contact form, WhatsApp, basic SEO, SSL, speed",
+        "vo": "Contact form, WhatsApp button, basic on-page SEO, SSL and performance work, all in."
+      },
+      {
+        "t": "21–27s",
+        "visual": "Calendar with ~7 working days highlighted, '2 revision rounds' sticker.",
+        "text": "Live in ~7 working days",
+        "vo": "Two rounds of revisions, deployed and live in about seven working days."
+      },
+      {
+        "t": "27–32s",
+        "visual": "CTA card: 'Business Website from ₹14,999 · Landing Page from ₹9,999'.",
+        "text": "Book a free consultation"
+      }
+    ],
+    "cta": "Book a free consultation",
+    "caption": "What does a website from ₹14,999 actually include? Here's the honest list.\nUp to 5 pages, custom design, responsive, contact form, WhatsApp, basic SEO, SSL, speed, 2 revisions.\nLive in about 7 working days. Full pricing breakdown in today's carousel.\nBook a free consultation, link in bio.",
+    "hashtags": [
+      "#webdevelopment",
+      "#webdesign",
+      "#smallbusinessindia",
+      "#kochi",
+      "#kerala",
+      "#zelexto"
+    ],
+    "audio": "Warm, confident acoustic-electronic bed; soft 'tick' as each inclusion appears.",
+    "post_time": "11:00"
+  },
+  "post": {
+    "layout": "receipt",
+    "headline": "Your *website*, itemised. From ₹14,999.",
+    "subtext": "Business Website package. No mystery line items.",
+    "visual": "A long paper receipt. Items: Up to 5 pages ✓ · Custom design ✓ · Mobile, tablet, desktop ✓ · Contact form ✓ · WhatsApp + social links ✓ · Basic on-page SEO ✓ · Performance + SSL ✓ · Deployment ✓ · 2 revision rounds ✓. Bottom line: 'Business Website: from ₹14,999 · ~7 working days'.",
+    "cta": "Link in bio",
+    "caption": "No vague 'website package'. Here's every line on the receipt.\nBusiness Website from ₹14,999, live in about 7 working days.\nFree consultation first. Link in bio.",
+    "hashtags": [
+      "#webdevelopment",
+      "#webdesign",
+      "#websitetips",
+      "#smallbusinessindia",
+      "#zelexto",
+      "#kochi"
+    ],
+    "post_time": "13:00"
+  },
+  "carousel": {
+    "title": "How website pricing works",
+    "style": "dark",
+    "slides": [
+      {
+        "n": 1,
+        "headline": "How website pricing actually *works*",
+        "body": "Price follows scope: pages, features and how custom it is. Here's how our packages break down."
+      },
+      {
+        "n": 2,
+        "headline": "Landing Page: from *₹9,999*",
+        "body": "One focused page for a campaign, product or launch. One goal, one clear action."
+      },
+      {
+        "n": 3,
+        "headline": "Business Website: from *₹14,999*",
+        "body": "Our most popular package. Up to 5 pages for small and growing businesses."
+      },
+      {
+        "n": 4,
+        "headline": "What's *inside* it",
+        "body": "Custom design, fully responsive, contact form, WhatsApp and social links, basic on-page SEO, speed, SSL, deployment, 2 revision rounds."
+      },
+      {
+        "n": 5,
+        "headline": "Premium: from *₹24,999*",
+        "body": "Custom design and advanced experiences: richer motion, more pages, more personality."
+      },
+      {
+        "n": 6,
+        "headline": "E-commerce: from *₹29,999*",
+        "body": "An online store with products, cart and checkout, built for selling."
+      },
+      {
+        "n": 7,
+        "headline": "Apps and AI: *quoted*",
+        "body": "Web apps, mobile apps, integrations and AI automations are quoted after a free consultation, based on what you need."
+      },
+      {
+        "n": 8,
+        "headline": "Clear price, clear *scope*",
+        "body": "Free consultation, milestone payments, about 7 working days for a Business Website. DM \"BUILD\" to get your quote."
+      }
+    ],
+    "cta": "DM \"BUILD\"",
+    "caption": "Website pricing shouldn't be a mystery.\nLanding Page from ₹9,999. Business Website from ₹14,999. Premium from ₹24,999. E-commerce from ₹29,999.\nApps and AI are quoted after a free consultation.\nDM \"BUILD\" to get yours.",
+    "hashtags": [
+      "#webdevelopment",
+      "#appdevelopment",
+      "#webdesign",
+      "#smallbusinessindia",
+      "#kerala",
+      "#zelexto",
+      "#kochi"
+    ],
+    "post_time": "09:00"
+  }
+}

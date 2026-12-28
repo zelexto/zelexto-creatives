@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-13",
+  "weekday": "Sun",
+  "pillar": "STUDIO",
+  "topic": "Who we are now: development + AI automation + basic SEO, nothing else",
+  "trend_note": "",
+  "verify": "Confirm exactly what \"basic SEO\" covers in the package before the carousel claims it.",
+  "reel": {
+    "title": "That's where we come in",
+    "style": "motion-graphic",
+    "existing_asset": "out/zelexto-reel-9x16.mp4",
+    "hook": "But is it actually working?",
+    "beats": [
+      {
+        "t": "0–6s",
+        "visual": "Ink background. \"Your business looks good…\" types in, then flips to the question. Pain chips drop in: No leads / Hard to find online / Outdated website / Manual workflows.",
+        "text": "But is it actually *working?*",
+        "vo": ""
+      },
+      {
+        "t": "6–8.7s",
+        "visual": "Violet wipe with a lime edge over orbit rings, words land one at a time.",
+        "text": "That's where *we* come in.",
+        "vo": ""
+      },
+      {
+        "t": "8.7–21.9s",
+        "visual": "Services montage: coverflow of real Zelexto portfolio sites, a phone trio of apps, a custom web-app dashboard, a Google search result climbing to #1 (SEO basics), then an AI agent automation flow.",
+        "text": "Websites · Apps · AI agents",
+        "vo": ""
+      },
+      {
+        "t": "22–25.4s",
+        "visual": "Canvas background. \"With Zelexto →\" then the word cycles through clarity, consistency, growth.",
+        "text": "More *clarity*.",
+        "vo": ""
+      },
+      {
+        "t": "25.4–30s",
+        "visual": "End card: zelexto.studio, tagline, lime CTA button.",
+        "text": "Build boldly. Ship *fast.*",
+        "vo": ""
+      }
+    ],
+    "cta": "Book a free consultation",
+    "caption": "Your business looks good. But is it actually working?\nWe build websites, apps and AI automations that do the work.\nWhat we do (and don't) is in today's carousel.\nBook a free consultation: hello@zelexto.com",
+    "hashtags": [
+      "#zelexto",
+      "#kochi",
+      "#webdevelopment",
+      "#appdevelopment",
+      "#aiautomation",
+      "#smallbusinessindia"
+    ],
+    "audio": "Use the reel's original synthesized soundtrack (baked in). No added music.",
+    "post_time": "11:00"
+  },
+  "post": {
+    "layout": "Editorial",
+    "headline": "From first call to *live* in 7 steps.",
+    "subtext": "1 Free call · 2 Scope · 3 Design · 4 Build · 5 SEO basics · 6 Test · 7 Launch. About 7 working days for a business website.",
+    "visual": "Editorial grid: large serif headline on canvas, seven numbered steps down the right in Geist Mono, a thin violet progress line connecting them, Kochi coordinates in the footer.",
+    "cta": "Save this",
+    "caption": "How a Zelexto build actually runs, start to finish.\nNo mystery phases. You see progress at every step.\nAbout 7 working days for a business website.\nSave this for when you're ready to build.",
+    "hashtags": [
+      "#zelexto",
+      "#webdevelopment",
+      "#webdesign",
+      "#kochi",
+      "#smallbusinessindia"
+    ],
+    "post_time": "13:00"
+  },
+  "carousel": {
+    "title": "What Zelexto does now (and what we don't)",
+    "style": "dark",
+    "slides": [
+      {
+        "n": 1,
+        "headline": "We build. That's the *whole* job.",
+        "body": "What Zelexto does now, and what we don't."
+      },
+      {
+        "n": 2,
+        "headline": "Websites that *sell*",
+        "body": "Fast, mobile-first sites built to turn visits into enquiries. Landing pages from ₹9,999. Business websites from ₹14,999."
+      },
+      {
+        "n": 3,
+        "headline": "Web *apps*",
+        "body": "Booking systems, dashboards, portals and internal tools shaped around how your business runs."
+      },
+      {
+        "n": 4,
+        "headline": "Mobile *apps*",
+        "body": "Android and iOS apps for your customers or your team. We start with an MVP, not a mega-project."
+      },
+      {
+        "n": 5,
+        "headline": "AI *automation*",
+        "body": "AI agents that answer WhatsApp enquiries, qualify leads and book calls, connected to tools you already use."
+      },
+      {
+        "n": 6,
+        "headline": "SEO basics, *included*",
+        "body": "Every build ships with basic on-page SEO and performance work, so Google can find you from day one."
+      },
+      {
+        "n": 7,
+        "headline": "What we *don't* do",
+        "body": "Ads, social media management and branding campaigns. We're builders, and we stay builders."
+      },
+      {
+        "n": 8,
+        "headline": "One studio in *Kochi*.",
+        "body": "Websites, apps, AI and SEO basics. Free consultation. Share this with a founder who needs a builder."
+      }
+    ],
+    "cta": "Share with a founder",
+    "caption": "Quick update on who we are.\nZelexto builds websites, web apps, mobile apps, custom software and AI automations. SEO basics come with every build.\nWe don't do ads or social media. Share with a founder who needs a builder.",
+    "hashtags": [
+      "#zelexto",
+      "#kochi",
+      "#kerala",
+      "#webdevelopment",
+      "#appdevelopment",
+      "#aiagents",
+      "#smallbusinessindia"
+    ],
+    "post_time": "09:00"
+  }
+}

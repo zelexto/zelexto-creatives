@@ -1,0 +1,137 @@
+{
+  "date": "2027-01-07",
+  "weekday": "Thu",
+  "pillar": "BUILD",
+  "topic": "PWA vs native app vs website — which one do you actually need?",
+  "trend_note": "Evergreen. With new-year budgets, 'do we need an app?' is a common January question.",
+  "verify": "What PWAs can do on iPhone (home-screen install, web push since iOS 16.4) changes with iOS updates. Check current iOS and Android PWA support before posting.",
+  "reel": {
+    "title": "Don't build an app (yet)",
+    "style": "talking-head",
+    "existing_asset": "",
+    "hook": "Don't build an app. Yet.",
+    "beats": [
+      {
+        "t": "0–1.5s",
+        "visual": "Founder to camera holding a phone, swipes an app icon off the screen. Quick punch-in.",
+        "text": "Don't build an app. Yet."
+      },
+      {
+        "t": "1.5–7s",
+        "visual": "Founder talking; three labels pop beside them: Website / PWA / Native app.",
+        "text": "Three options. Very different costs.",
+        "vo": "Before you spend on an app, know your three options."
+      },
+      {
+        "t": "7–13s",
+        "visual": "B-roll: a business website on a phone, Google result tapped, WhatsApp button pressed. 'Website' label glows.",
+        "text": "Website: get found, build trust, take enquiries.",
+        "vo": "If people need to find you and contact you, start with a website."
+      },
+      {
+        "t": "13–19s",
+        "visual": "Screen-record: 'Add to Home Screen' from a browser, icon lands on the home screen, opens full-screen.",
+        "text": "PWA: app-like, installs from a link.",
+        "vo": "A PWA installs straight from your site. No app store, and it handles weak networks."
+      },
+      {
+        "t": "19–25s",
+        "visual": "App store page, then icons for camera, GPS, offline and notifications.",
+        "text": "Native: daily use, deep phone features.",
+        "vo": "Go native when customers open it every week, or you need the camera, GPS or heavy offline use."
+      },
+      {
+        "t": "25–30s",
+        "visual": "Founder points to camera, then Zelexto end card.",
+        "text": "Not sure? We'll tell you straight.",
+        "vo": "Not sure which? Book a free consultation. We'll give you an honest answer."
+      }
+    ],
+    "cta": "Book a free consultation",
+    "caption": "Don't build an app yet. First check which of these three you actually need.\nWebsite, PWA or native app: different jobs, different budgets.\nThe full decision guide is in today's carousel.\nBook a free consultation and get a straight answer.",
+    "hashtags": [
+      "#appdevelopment",
+      "#webdevelopment",
+      "#reactnative",
+      "#flutter",
+      "#smallbusinessindia",
+      "#zelexto",
+      "#kochi"
+    ],
+    "audio": "A minimal upbeat bed under the voice, with a soft pop on each label.",
+    "post_time": "19:30"
+  },
+  "post": {
+    "layout": "Editorial (decision flow)",
+    "headline": "Website, PWA or app? Follow the *arrows*.",
+    "subtext": "Answer three questions and you have your answer.",
+    "visual": "A clean flowchart on the canvas background. 'Do customers need to find you on Google?' → Website. 'Will they use it every week?' → PWA. 'Need the camera, GPS, offline use or an app-store listing?' → Native app. Violet arrows, with the Zelexto mark at the bottom right.",
+    "cta": "Save this",
+    "caption": "Website, PWA or app? Three questions settle it.\nMost businesses start with a great website and grow from there.\nSave this for when someone says 'we need an app'.",
+    "hashtags": [
+      "#webdevelopment",
+      "#appdevelopment",
+      "#uxdesign",
+      "#smallbusinessindia",
+      "#zelexto"
+    ],
+    "post_time": "13:00"
+  },
+  "carousel": {
+    "title": "PWA vs native app vs website",
+    "style": "canvas",
+    "slides": [
+      {
+        "n": 1,
+        "headline": "Which one do you *actually* need?",
+        "body": "Website, PWA or native app. How to choose without wasting your budget."
+      },
+      {
+        "n": 2,
+        "headline": "Start with a *website*",
+        "body": "It's your base: gets found on Google, builds trust, takes enquiries and WhatsApp clicks."
+      },
+      {
+        "n": 3,
+        "headline": "A PWA is a website that *installs*",
+        "body": "Home-screen icon, works on weak networks, updates instantly. No app store needed."
+      },
+      {
+        "n": 4,
+        "headline": "Native is for *daily* use",
+        "body": "Built for iOS and Android. Best for camera, GPS, heavy offline or frequent use."
+      },
+      {
+        "n": 5,
+        "headline": "Watch the hidden *costs*",
+        "body": "Apps need store approvals, updates and ongoing maintenance. Budget for that, not just launch."
+      },
+      {
+        "n": 6,
+        "headline": "One simple *test*",
+        "body": "Will customers open it every week? If not, a great website or PWA usually wins."
+      },
+      {
+        "n": 7,
+        "headline": "You can *grow* into it",
+        "body": "Website now, PWA next, native app when demand proves it. Each step builds on the last."
+      },
+      {
+        "n": 8,
+        "headline": "Still unsure? Ask a *builder*",
+        "body": "Website to be found, PWA to engage, native for daily use. DM \"BUILD\" for honest advice."
+      }
+    ],
+    "cta": "DM \"BUILD\"",
+    "caption": "Website, PWA or native app? Here's the full breakdown.\nThe right answer depends on how often customers will open it, not on what's trendy.\nDM \"BUILD\" and we'll tell you which one fits.",
+    "hashtags": [
+      "#webdevelopment",
+      "#appdevelopment",
+      "#flutter",
+      "#nextjs",
+      "#zelexto",
+      "#kerala"
+    ],
+    "post_time": "09:00"
+  }
+}

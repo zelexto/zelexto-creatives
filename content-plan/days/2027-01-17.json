@@ -1,0 +1,131 @@
+{
+  "date": "2027-01-17",
+  "weekday": "Sun",
+  "pillar": "STUDIO",
+  "topic": "Websites that move: 5 animated website concepts we could build for you",
+  "trend_note": "Reuses the finished websites-that-move reel. Modern CSS scroll-driven animations and View Transitions make motion cheaper than before (TRENDS #5). LUMA, Northfold, Fieldwork, OFFBEAT and Orbitly are fictional CONCEPTs.",
+  "verify": "Browser support for scroll-driven animations and View Transitions varies, so don't claim 'works everywhere' without checking current support.",
+  "reel": {
+    "title": "Websites that move",
+    "style": "motion-graphic",
+    "existing_asset": "videos/websites-that-move/out/zelexto-websites-that-move.mp4",
+    "hook": "Your website is a brochure.",
+    "beats": [
+      {
+        "t": "0–3s",
+        "visual": "A generic template site in a browser card: blue nav, 'Your Business', 'Welcome to our website', lorem ipsum boxes.",
+        "text": "Your website is a brochure."
+      },
+      {
+        "t": "3–6s",
+        "visual": "The tag 'Static · forgettable · skipped' appears, and the page breaks apart into slices onto an ink background.",
+        "text": "It could be an experience."
+      },
+      {
+        "t": "6–11s",
+        "visual": "/01 LUMA, a shoe-brand concept: a scroll progress bar, giant 'Lighter than air.' type, product callouts and 'Shop the drop →'.",
+        "text": "/01 LUMA · CONCEPT"
+      },
+      {
+        "t": "11–16s",
+        "visual": "/02 Northfold portfolio ('Selected work (05)') and /03 Fieldwork services ('What we ship.'), with a cursor clicking through and ripple taps.",
+        "text": "/02 Northfold · /03 Fieldwork"
+      },
+      {
+        "t": "16–22s",
+        "visual": "/04 OFFBEAT event site ('VOL. 03 · OPEN AIR', 'Get passes ↗'), then /05 Orbitly dashboard with live charts marked DEMO DATA.",
+        "text": "/04 OFFBEAT · /05 Orbitly"
+      },
+      {
+        "t": "22–28s",
+        "visual": "Zelexto end card.",
+        "text": "Book a free consultation"
+      }
+    ],
+    "cta": "Book a free consultation",
+    "caption": "Your website is a brochure. It could be an experience.\nFive animated concepts we built to show what's possible: a product drop, a portfolio, services, an event and a web app.\nAll are concepts, and all can be built for your brand.\nBook a free consultation.",
+    "hashtags": [
+      "#websiteanimation",
+      "#webdesign",
+      "#webdevelopment",
+      "#nextjs",
+      "#zelexto",
+      "#kochi"
+    ],
+    "audio": "The reel's original synthesized soundtrack. Don't swap it.",
+    "post_time": "11:00"
+  },
+  "post": {
+    "layout": "Monitor hero",
+    "headline": "If you can imagine it, we can *build* it.",
+    "subtext": "Animated websites and web apps, made in Kochi.",
+    "visual": "A large monitor mockup showing the LUMA concept mid-scroll, with giant 'Lighter than air.' type and soft motion trails. CONCEPT tag at the top right.",
+    "cta": "Link in bio",
+    "caption": "If you can imagine it, we can build it.\nWebsites with motion that serves the story and still loads fast.\nSee the concepts: link in bio.",
+    "hashtags": [
+      "#websiteanimation",
+      "#webdesign",
+      "#uxdesign",
+      "#kerala",
+      "#zelexto"
+    ],
+    "post_time": "13:00"
+  },
+  "carousel": {
+    "title": "5 animated website concepts we could build for you",
+    "style": "canvas",
+    "slides": [
+      {
+        "n": 1,
+        "headline": "5 websites that *move*",
+        "body": "Concepts we made to show what's possible. All fictional, all buildable for your brand."
+      },
+      {
+        "n": 2,
+        "headline": "/01 LUMA: the product *drop*",
+        "body": "A scroll-driven product story for a shoe brand. Type flies, details reveal, 'Shop the drop' lands."
+      },
+      {
+        "n": 3,
+        "headline": "/02 Northfold: the *portfolio*",
+        "body": "Work that opens like a gallery. Great for interior designers, architects and photographers."
+      },
+      {
+        "n": 4,
+        "headline": "/03 Fieldwork: services that *show*",
+        "body": "Each service animates into view with what you get. Clear for consultants, clinics and studios."
+      },
+      {
+        "n": 5,
+        "headline": "/04 OFFBEAT: the *event*",
+        "body": "A poster-style site with line-up, venue and passes. Built for gigs, festivals and launches."
+      },
+      {
+        "n": 6,
+        "headline": "/05 Orbitly: the web *app*",
+        "body": "A live dashboard with users, orders and automations. Shown with demo data."
+      },
+      {
+        "n": 7,
+        "headline": "Motion with *manners*",
+        "body": "Loads fast, respects reduced-motion settings, works on mobile. Animation should help, never slow things down."
+      },
+      {
+        "n": 8,
+        "headline": "Your brand, *moving*",
+        "body": "Product drop, portfolio, services, event or web app: which is yours? DM \"BUILD\"."
+      }
+    ],
+    "cta": "DM \"BUILD\"",
+    "caption": "Five animated website concepts, and what each one is good for.\nAll fictional, all buildable, all fast on mobile.\nDM \"BUILD\" and tell us which one fits your brand.",
+    "hashtags": [
+      "#websiteanimation",
+      "#webdesign",
+      "#webdevelopment",
+      "#uxdesign",
+      "#zelexto",
+      "#kochi"
+    ],
+    "post_time": "09:00"
+  }
+}

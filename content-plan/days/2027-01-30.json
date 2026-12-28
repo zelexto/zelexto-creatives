@@ -1,0 +1,137 @@
+{
+  "date": "2027-01-30",
+  "weekday": "Sat",
+  "pillar": "FUN",
+  "topic": "What 'just a small change' actually means — plus 'January in 10 lessons, save this' recap",
+  "trend_note": "Last post of the Dec–Jan plan: a shareable laugh plus a recap carousel of the month's most useful lessons.",
+  "verify": "",
+  "reel": {
+    "title": "\"Just a small change\"",
+    "style": "meme/skit",
+    "existing_asset": "",
+    "hook": "\"Just one small change, okay?\"",
+    "beats": [
+      {
+        "t": "0–1.5s",
+        "visual": "Developer at a laptop. Phone lights up with a WhatsApp voice note notification (generic). Voice: 'Just one small change, okay?'",
+        "text": "\"Just one small change, okay?\""
+      },
+      {
+        "t": "1.5–7s",
+        "visual": "Developer, relaxed: 'Sure.' Sticky note 1 appears: 'Make the logo bigger.'",
+        "text": "Change 1: make the logo bigger",
+        "vo": "Make the logo a little bigger, no?"
+      },
+      {
+        "t": "7–13s",
+        "visual": "Second voice note. Sticky note 2: 'Also add online payment.' Developer's smile freezes.",
+        "text": "Change 2: also add online payment",
+        "vo": "Also, small thing, online payment add cheyyamo?"
+      },
+      {
+        "t": "13–19s",
+        "visual": "Third voice note. Sticky note 3: 'And customer login. Like Swiggy.'",
+        "text": "Change 3: login. Like Swiggy.",
+        "vo": "And customers should log in. Like Swiggy, simple."
+      },
+      {
+        "t": "19–25s",
+        "visual": "Fourth voice note: 'By tomorrow? Function at home.' Wall now covered in sticky notes. Developer slowly turns to camera.",
+        "text": "Deadline: tomorrow. Function at home.",
+        "vo": "By tomorrow okay? There's a function at home."
+      },
+      {
+        "t": "25–30s",
+        "visual": "Calm end card.",
+        "text": "Small changes are fine. Scope them first."
+      }
+    ],
+    "cta": "Share with a founder",
+    "caption": "\"Just one small change\" → logo, payments, login and an app like Swiggy. By tomorrow.\nWe love changes. We just write them down first, so the timeline stays honest.\nShare with a founder who's sent this voice note.",
+    "hashtags": [
+      "#clientlife",
+      "#developerlife",
+      "#foundermemes",
+      "#startuplife",
+      "#zelexto",
+      "#kochi"
+    ],
+    "audio": "WhatsApp-style voice note 'blip' before each request; escalating comedic tension music; silent beat before the end card.",
+    "post_time": "11:00"
+  },
+  "post": {
+    "layout": "tier-list",
+    "headline": "Not every small change is *small*",
+    "subtext": "An honest tier list, from 'done in minutes' to 'that's a new project'.",
+    "visual": "Tier list grid. S (actually small): 'Change the phone number'. A: 'Swap a few photos'. B: 'Add one new page'. C: 'Make it pop' (needs a conversation). F (not small): 'Add login, payments and an app, by tomorrow'.",
+    "cta": "DM \"BUILD\"",
+    "caption": "Where does your 'small change' land on the list?\nSome take minutes. Some are a whole new project, and that's okay, as long as we scope them.\nGot a 'small change' that's actually big? DM \"BUILD\".",
+    "hashtags": [
+      "#clientlife",
+      "#developerlife",
+      "#foundermemes",
+      "#webdevelopment",
+      "#zelexto",
+      "#kerala"
+    ],
+    "post_time": "13:00"
+  },
+  "carousel": {
+    "title": "January in 10 lessons",
+    "style": "canvas",
+    "slides": [
+      {
+        "n": 1,
+        "headline": "January in 10 *lessons*",
+        "body": "Everything we covered this month, compressed. Save this so you don't have to scroll back."
+      },
+      {
+        "n": 2,
+        "headline": "1–2: software and *agents*",
+        "body": "Custom software isn't only for big companies. And treat AI agents like staff: own login, least access, logs."
+      },
+      {
+        "n": 3,
+        "headline": "3–4: automate the *awkward*",
+        "body": "Payment reminders can run from a sheet and WhatsApp. And bad bots annoy; useful agents act and hand over."
+      },
+      {
+        "n": 4,
+        "headline": "5–6: apps are *icebergs*",
+        "body": "One 'Book now' hides login, payments, notifications and admin. And Excel is great, but it's not a CRM."
+      },
+      {
+        "n": 5,
+        "headline": "7–8: get *found*",
+        "body": "Check for a leftover noindex tag. And ask AI assistants about your business, then fix what's wrong."
+      },
+      {
+        "n": 6,
+        "headline": "9–10: build with *care*",
+        "body": "Collect less customer data, with clear consent. And motion should guide, not make people wait."
+      },
+      {
+        "n": 7,
+        "headline": "Pick *one* this week",
+        "body": "Don't fix everything. Choose one lesson and act on it before February."
+      },
+      {
+        "n": 8,
+        "headline": "Save this *recap*",
+        "body": "Ten lessons, one month. Save this, and tell us which one you're fixing first."
+      }
+    ],
+    "cta": "Save this",
+    "caption": "January in 10 lessons: software, AI agents, automations, SEO and building with care.\nPick one and act on it before February.\nSave this recap.",
+    "hashtags": [
+      "#smallbusinessindia",
+      "#webdevelopment",
+      "#aiautomation",
+      "#seo",
+      "#startuplife",
+      "#zelexto",
+      "#kochi"
+    ],
+    "post_time": "09:00"
+  }
+}

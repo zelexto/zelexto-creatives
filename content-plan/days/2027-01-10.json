@@ -1,0 +1,125 @@
+{
+  "date": "2027-01-10",
+  "weekday": "Sun",
+  "pillar": "STUDIO",
+  "topic": "From idea to app: sketch → design → build → ship (concept app Slotly)",
+  "trend_note": "Reuses the finished idea-to-app reel, which also exists as a story. Slotly and Studio Nine are fictional CONCEPTs, not client work.",
+  "verify": "",
+  "reel": {
+    "title": "Idea to app",
+    "style": "motion-graphic",
+    "existing_asset": "videos/idea-to-app/out/zelexto-idea-to-app.mp4",
+    "hook": "Everyone has an app idea.",
+    "beats": [
+      {
+        "t": "0–3s",
+        "visual": "Phone Notes app at 1:12 AM: a note titled 'Tonight, 1:12 AM' with an app idea being typed.",
+        "text": "Everyone has an app idea."
+      },
+      {
+        "t": "3–6s",
+        "visual": "Serif headline lands as a four-part progress rail appears: Sketch / Design / Build / Ship.",
+        "text": "Few ship it."
+      },
+      {
+        "t": "6–11s",
+        "visual": "Wireframe lines snap into a Slotly booking card. A design panel shows Fill #6C5CE7, Radius and Auto layout.",
+        "text": "Sketch → Design"
+      },
+      {
+        "t": "11–17s",
+        "visual": "Code editor on 'booking_screen.dart' running 'flutter run · debug', then 'Hot reload ✓'. The app comes alive: 'Book a slot · Studio Nine · Kochi', then 'Book & pay'.",
+        "text": "Build"
+      },
+      {
+        "t": "17–23s",
+        "visual": "Notifications drop in: 'New booking · 4:30 PM' and 'Payment received · Booking confirmed'. Then a 'Live on iOS & Android' badge.",
+        "text": "Ship"
+      },
+      {
+        "t": "23–28s",
+        "visual": "Capability chips (iOS, Android, Web apps, Backends), then the Zelexto end card. Slotly is tagged CONCEPT throughout.",
+        "text": "Book a free consultation"
+      }
+    ],
+    "cta": "Book a free consultation",
+    "caption": "Everyone has an app idea. Few ship it.\nHere's how a 1 AM note becomes a live booking app: sketch, design, build, ship.\nSlotly is a concept we built to show the process.\nBook a free consultation and bring your idea.",
+    "hashtags": [
+      "#appdevelopment",
+      "#flutter",
+      "#reactnative",
+      "#startuplife",
+      "#zelexto",
+      "#kochi"
+    ],
+    "audio": "The reel's original synthesized soundtrack. Don't swap it.",
+    "post_time": "11:00"
+  },
+  "post": {
+    "layout": "Statement",
+    "headline": "Got an app *idea*? DM it.",
+    "subtext": "Even if it's a note from 1 AM. We'll tell you what it takes to ship it.",
+    "visual": "A phone Notes screen on a dark ink background, with a half-written idea under 'Tonight, 1:12 AM' and a blinking violet cursor. Small 'Zelexto · Kochi' footer.",
+    "cta": "DM \"BUILD\"",
+    "caption": "That app idea in your Notes? Send it to us.\nWe'll tell you honestly what version one needs, and what it doesn't.\nDM \"BUILD\" to start.",
+    "hashtags": [
+      "#appdevelopment",
+      "#startuplife",
+      "#smallbusinessindia",
+      "#kerala",
+      "#zelexto"
+    ],
+    "post_time": "13:00"
+  },
+  "carousel": {
+    "title": "From idea to app: how Slotly got built (CONCEPT)",
+    "style": "dark",
+    "slides": [
+      {
+        "n": 1,
+        "headline": "From 1 AM note to live *app*",
+        "body": "How we'd take Slotly, a salon booking app, from sketch to ship. CONCEPT."
+      },
+      {
+        "n": 2,
+        "headline": "01 *Sketch*",
+        "body": "Paper or the Notes app. Who books, what they pick, how they pay. Three screens, not thirty."
+      },
+      {
+        "n": 3,
+        "headline": "02 *Design*",
+        "body": "Clickable screens in your brand colours. You tap through them before a line of code is written."
+      },
+      {
+        "n": 4,
+        "headline": "03 *Build*",
+        "body": "Flutter or React Native for iOS and Android from one codebase, plus a secure backend."
+      },
+      {
+        "n": 5,
+        "headline": "04 *Test*",
+        "body": "Real phones, slow networks, wrong taps. We break it before your customers can."
+      },
+      {
+        "n": 6,
+        "headline": "05 *Ship*",
+        "body": "App Store and Play Store listings, then launch. Bookings and UPI payments start flowing."
+      },
+      {
+        "n": 7,
+        "headline": "Your idea, *shipped*",
+        "body": "Sketch, design, build, test, ship. Watch the full Slotly concept reel: link in bio."
+      }
+    ],
+    "cta": "Link in bio",
+    "caption": "How an app idea becomes a real app, step by step.\nSlotly is a fictional concept we built to show the process. Your idea could be next.\nLink in bio.",
+    "hashtags": [
+      "#appdevelopment",
+      "#flutter",
+      "#uxdesign",
+      "#startuplife",
+      "#zelexto"
+    ],
+    "post_time": "09:00"
+  }
+}

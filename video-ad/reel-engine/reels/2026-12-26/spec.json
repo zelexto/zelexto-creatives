@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-26",
+  "pillar": "FUN",
+  "title": "POV: you finally open your own website",
+  "scenes": [
+    {
+      "type": "hook",
+      "dur": 2.6,
+      "label": "Owner · chai in hand",
+      "labelDot": true,
+      "text": "POV: you open your | own *website.*",
+      "size": 140,
+      "zoom": 0.16,
+      "sfx": [
+        {
+          "t": 1.4,
+          "k": "scratch"
+        }
+      ]
+    },
+    {
+      "type": "phone",
+      "dur": 4.0,
+      "tr": "whip",
+      "title": "Footer: © 2019. | It's almost *2027.*",
+      "site": {
+        "style": "messy",
+        "blocks": [
+          {
+            "type": "nav",
+            "brand": "Royal Bakers",
+            "links": [
+              "Home",
+              "Contact"
+            ]
+          },
+          {
+            "type": "hero",
+            "title": "Welcome To Royal Bakers",
+            "sub": "Fresh items daily."
+          },
+          {
+            "type": "img",
+            "h": 160
+          },
+          {
+            "type": "p",
+            "text": "Call now for orders. Instagram for offers."
+          },
+          {
+            "type": "banner",
+            "text": "© 2019 Royal Bakers"
+          }
+        ]
+      },
+      "scroll": [
+        {
+          "to": 800,
+          "at": 0.5,
+          "dur": 1.4
+        }
+      ],
+      "concept": true
+    },
+    {
+      "type": "dialogue",
+      "dur": 5.0,
+      "tr": "push",
+      "title": "\"Call now\" rings your | *old* number.",
+      "cast": {
+        "Owner": {
+          "side": "left",
+          "initial": "O"
+        },
+        "Old SIM, in a drawer": {
+          "side": "right",
+          "initial": "?"
+        }
+      },
+      "lines": [
+        {
+          "who": "Owner",
+          "text": "Let me just tap *\"Call now\".*",
+          "at": 0.4
+        },
+        {
+          "who": "Old SIM, in a drawer",
+          "text": "Hello? ... Who *is* this?",
+          "at": 2.3
+        }
+      ],
+      "sfx": [
+        {
+          "t": 1.6,
+          "k": "notif"
+        }
+      ]
+    },
+    {
+      "type": "statement",
+      "dur": 4.4,
+      "tr": "zoom",
+      "bg": "black",
+      "kicker": "The contact form",
+      "text": "Goes to an | *ex-employee.*",
+      "size": 160,
+      "zoom": 0.12,
+      "after": {
+        "text": "Slow turn to the photo on the wall.",
+        "at": 2.0
+      },
+      "sfx": [
+        {
+          "t": 2.0,
+          "k": "scratch"
+        }
+      ]
+    },
+    {
+      "type": "hook",
+      "dur": 3.8,
+      "tr": "whip",
+      "label": "Taps the Instagram icon",
+      "text": "It opens… | *Instagram.*",
+      "size": 150,
+      "punch": true,
+      "sub": "The home page. Not your profile.",
+      "sfx": [
+        {
+          "t": 1.0,
+          "k": "error"
+        }
+      ]
+    },
+    {
+      "type": "hook",
+      "dur": 4.0,
+      "tr": "push",
+      "label": "Owner · closes the laptop, sips chai",
+      "quote": true,
+      "text": "\"Athu okke work | *aavunnundallo?*\"",
+      "size": 120,
+      "zoom": 0.08,
+      "vo": "Owner: \"It all works, no?\"",
+      "voAt": 1.6,
+      "sfx": [
+        {
+          "t": 3.0,
+          "k": "scratch"
+        }
+      ]
+    },
+    {
+      "type": "carousel",
+      "dur": 4.2,
+      "tr": "circle",
+      "title": "10-minute self-audit in | today's *carousel.*",
+      "slides": [
+        {
+          "headline": "The 10-minute website *self-audit*",
+          "body": "Do this before your customers do."
+        },
+        {
+          "headline": "Minute 1: open it on *mobile*"
+        },
+        {
+          "headline": "Minute 2: check the *footer*"
+        }
+      ],
+      "total": 8,
+      "saveAt": 1.6,
+      "vo": "Share it.",
+      "voAt": 1.6
+    }
+  ],
+  "end": {
+    "tag": "*Done.* Now repeat | quarterly.",
+    "cta": "Share with a founder",
+    "icon": "share",
+    "dur": 4.4
+  },
+  "audio": {
+    "mood": "comic"
+  }
+}

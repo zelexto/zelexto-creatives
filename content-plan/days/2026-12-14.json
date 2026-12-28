@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-14",
+  "weekday": "Mon",
+  "pillar": "MYTH",
+  "topic": "'AI can build my app now, why hire a developer?' — vibe-coded prototype vs production app",
+  "trend_note": "Coding agents and \"vibe coding\" tools are trending among non-technical founders, who can now generate a working-looking app in an afternoon.",
+  "verify": "",
+  "reel": {
+    "title": "AI built your app. Now what?",
+    "style": "talking-head",
+    "existing_asset": "",
+    "hook": "AI built your app. Now what?",
+    "beats": [
+      {
+        "t": "0–1.5s",
+        "visual": "Founder to camera, holding a phone with a slick CONCEPT booking app on screen. Quick push-in.",
+        "text": "AI built your app. Now what?",
+        "vo": "So AI built your app in one afternoon. Nice. Now what?"
+      },
+      {
+        "t": "1.5–6s",
+        "visual": "Myth stamp slams over the frame in violet.",
+        "text": "MYTH: no developer needed.",
+        "vo": "The myth is you don't need a developer anymore."
+      },
+      {
+        "t": "6–13s",
+        "visual": "Split screen. Left: the prototype demo, perfect. Right: same app with real users: login error toast, failed payment, blank screen. Labelled CONCEPT.",
+        "text": "Demo day is not day *100*.",
+        "vo": "A demo works for you. A product has to work for a thousand strangers."
+      },
+      {
+        "t": "13–21s",
+        "visual": "Founder counts on fingers; each item pops as a chip: Security · Backups · Payments · App store rules · Speed under load.",
+        "text": "What a real product needs",
+        "vo": "Security, backups, payments, app store rules, speed when traffic spikes."
+      },
+      {
+        "t": "21–27s",
+        "visual": "Founder at desk with a coding agent on the monitor, nodding.",
+        "text": "AI is a tool. Not a *team*.",
+        "vo": "We use AI every day. It makes us faster. It doesn't replace judgment."
+      },
+      {
+        "t": "27–30s",
+        "visual": "End card: keyword in lime.",
+        "text": "Comment \"PROTO\" for the checklist",
+        "vo": ""
+      }
+    ],
+    "cta": "Comment \"PROTO\" for the checklist",
+    "caption": "AI built your app in an afternoon. Now what?\nA prototype proves an idea. A product survives real users.\nFull breakdown in today's carousel.\nComment \"PROTO\" for the prototype-to-product checklist.",
+    "hashtags": [
+      "#appdevelopment",
+      "#nocode",
+      "#startuplife",
+      "#webdevelopment",
+      "#smallbusinessindia",
+      "#zelexto"
+    ],
+    "audio": "Clean talking-head audio, low lo-fi bed under it. Stamp SFX on the MYTH slam.",
+    "post_time": "19:30"
+  },
+  "post": {
+    "layout": "Big-type",
+    "headline": "A prototype is not a *product*.",
+    "subtext": "One shows the idea. The other survives real customers, real payments and real traffic.",
+    "visual": "Huge two-line type on ink. \"≠\" glyph in violet, sized like a hero, sitting between the words prototype and product.",
+    "cta": "DM \"BUILD\"",
+    "caption": "A prototype is not a product.\nGot something you built with AI? Good start. We can take it to production.\nDM \"BUILD\" and tell us what you've got.",
+    "hashtags": [
+      "#appdevelopment",
+      "#nocode",
+      "#startuplife",
+      "#zelexto",
+      "#kochi"
+    ],
+    "post_time": "13:00"
+  },
+  "carousel": {
+    "title": "Prototype vs production app",
+    "style": "canvas",
+    "slides": [
+      {
+        "n": 1,
+        "headline": "AI built it. Is it *ready*?",
+        "body": "What separates a vibe-coded prototype from an app real customers can trust."
+      },
+      {
+        "n": 2,
+        "headline": "Logins that are *secure*",
+        "body": "Passwords, OTPs and sessions done properly. A leaked customer list is a very bad launch."
+      },
+      {
+        "n": 3,
+        "headline": "Data that *survives*",
+        "body": "Backups, a proper database and a plan for when something breaks at 2 AM."
+      },
+      {
+        "n": 4,
+        "headline": "Payments that *reconcile*",
+        "body": "UPI and card flows, failed payments, refunds and records your accountant can match."
+      },
+      {
+        "n": 5,
+        "headline": "Speed under *load*",
+        "body": "Fine with five testers is not fine with five hundred buyers on a sale day."
+      },
+      {
+        "n": 6,
+        "headline": "Store rules and *privacy*",
+        "body": "App store reviews and India's data-protection rules. Check before launch, not after a rejection."
+      },
+      {
+        "n": 7,
+        "headline": "Someone who can *fix* it",
+        "body": "Code you can maintain, update and hand over. Not a black box nobody understands."
+      },
+      {
+        "n": 8,
+        "headline": "Prototype first. Then *production*.",
+        "body": "Use AI to prove the idea. Bring in builders to ship it. Save this for your launch."
+      }
+    ],
+    "cta": "Save this",
+    "caption": "Myth: AI can build your app, so you don't need a developer.\nReality: AI builds prototypes fast. Production needs security, data, payments and judgment.\nSave this before you launch.",
+    "hashtags": [
+      "#appdevelopment",
+      "#nocode",
+      "#startuplife",
+      "#webdevelopment",
+      "#reactnative",
+      "#zelexto",
+      "#smallbusinessindia"
+    ],
+    "post_time": "09:00"
+  }
+}

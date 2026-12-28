@@ -1,0 +1,139 @@
+{
+  "date": "2027-01-03",
+  "weekday": "Sun",
+  "pillar": "OFFER",
+  "topic": "January build slots open: how a project with us works, start to launch",
+  "trend_note": "First Sunday of the year. Owners are planning January budgets, so this is the best time for a price-led post.",
+  "verify": "Confirm the package prices in brand/zelexto-offer.md are still current (Landing Page from ₹9,999, Business Website from ₹14,999, Premium from ₹24,999, E-commerce from ₹29,999) and that the ~7 working-day timeline still holds before posting.",
+  "reel": {
+    "title": "From first call to live website",
+    "style": "motion-graphic",
+    "existing_asset": "",
+    "hook": "From idea to live website. Here's how.",
+    "beats": [
+      {
+        "t": "0–1.5s",
+        "visual": "A sticky note reading \"need a website\" morphs into a live site on a phone",
+        "text": "From idea to live website. Here's how."
+      },
+      {
+        "t": "1.5–6s",
+        "visual": "Video-call card with a calendar tick",
+        "text": "1. Free consultation: goals, pages, budget"
+      },
+      {
+        "t": "6–11s",
+        "visual": "A clean scope document with milestone markers",
+        "text": "2. Written scope. Milestone payments."
+      },
+      {
+        "t": "11–16s",
+        "visual": "Design frames appear, then become a working site (CONCEPT)",
+        "text": "3. Design first, then build"
+      },
+      {
+        "t": "16–21s",
+        "visual": "Two revision markers tick, then a \"Live\" badge",
+        "text": "4. Two revision rounds, then launch"
+      },
+      {
+        "t": "21–26s",
+        "visual": "Price card: Business websites from ₹14,999 · about 7 working days",
+        "text": "Business websites from ₹14,999",
+        "vo": "Typically live in about 7 working days."
+      },
+      {
+        "t": "26–30s",
+        "visual": "CTA card with hello@zelexto.com",
+        "text": "January slots open. Book a free consultation."
+      }
+    ],
+    "cta": "Book a free consultation",
+    "caption": "From idea to live website: here's exactly how a project with us works.\nBusiness websites from ₹14,999, typically live in about 7 working days.\nJanuary build slots are open. Book a free consultation.",
+    "hashtags": [
+      "#zelexto",
+      "#kochi",
+      "#kerala",
+      "#webdevelopment",
+      "#smallbusinessindia",
+      "#webdesign"
+    ],
+    "audio": "Confident, upbeat corporate-electronic; whoosh between steps",
+    "post_time": "11:00"
+  },
+  "post": {
+    "layout": "Impact",
+    "headline": "Business websites *from* ₹14,999.",
+    "subtext": "Up to 5 pages · custom design · mobile-ready · WhatsApp + contact form · basic SEO · SSL · about 7 working days.",
+    "visual": "A laptop and phone showing a CONCEPT business site, with the price in big type beside them and a small \"January slots open\" tag.",
+    "cta": "Link in bio",
+    "caption": "Business websites from ₹14,999.\nCustom design, up to 5 pages, mobile-ready, WhatsApp and contact form, basic SEO and SSL.\nTypically live in about 7 working days. Details: link in bio.",
+    "hashtags": [
+      "#zelexto",
+      "#kochi",
+      "#webdesign",
+      "#webdevelopment",
+      "#smallbusinessindia",
+      "#websitetips"
+    ],
+    "post_time": "13:00"
+  },
+  "carousel": {
+    "title": "How a project with us works",
+    "style": "dark",
+    "slides": [
+      {
+        "n": 1,
+        "headline": "How a project with us *works*",
+        "body": "January build slots are open. Here's every step from first call to launch."
+      },
+      {
+        "n": 2,
+        "headline": "Free *consultation*",
+        "body": "We talk goals, pages, features and budget. No charge, no pressure."
+      },
+      {
+        "n": 3,
+        "headline": "Clear *scope*",
+        "body": "A written scope and quote. Payments split by milestones, not all upfront."
+      },
+      {
+        "n": 4,
+        "headline": "Design *first*",
+        "body": "You see the look and structure before we build. Feedback happens here."
+      },
+      {
+        "n": 5,
+        "headline": "Build and *test*",
+        "body": "Responsive on every screen, with contact form, WhatsApp, basic on-page SEO and SSL included."
+      },
+      {
+        "n": 6,
+        "headline": "Revise and *launch*",
+        "body": "Two revision rounds, then deployment. Business websites typically go live in about 7 working days."
+      },
+      {
+        "n": 7,
+        "headline": "Your *starting* point",
+        "body": "Landing page from ₹9,999. Business website from ₹14,999. Premium from ₹24,999. E-commerce from ₹29,999. Apps: quote."
+      },
+      {
+        "n": 8,
+        "headline": "Claim a January *slot*",
+        "body": "DM \"BUILD\" or email hello@zelexto.com. Studio in Kochi."
+      }
+    ],
+    "cta": "DM \"BUILD\"",
+    "caption": "How a project with Zelexto works, from the first call to launch day.\nNo surprises: written scope, milestone payments, two revision rounds.\nWebsites from ₹9,999. Apps and custom software quoted per project.\nDM \"BUILD\" to claim a January slot.",
+    "hashtags": [
+      "#zelexto",
+      "#webdevelopment",
+      "#appdevelopment",
+      "#smallbusinessindia",
+      "#kochi",
+      "#kerala",
+      "#webdesign"
+    ],
+    "post_time": "09:00"
+  }
+}

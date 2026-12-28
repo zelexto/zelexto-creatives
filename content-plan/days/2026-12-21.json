@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-21",
+  "weekday": "Mon",
+  "pillar": "MYTH",
+  "topic": "'An app costs crores' — MVP thinking: launch small, learn, grow",
+  "trend_note": "",
+  "verify": "Don't quote any app price in this set; only the website packages have published 'from' prices. If a number is needed, say \"Get a free quote\".",
+  "reel": {
+    "title": "Your app doesn't need crores",
+    "style": "talking-head",
+    "existing_asset": "",
+    "hook": "Your app idea deserves a launch.",
+    "beats": [
+      {
+        "t": "0–1.5s",
+        "visual": "Founder to camera, a notebook with an app sketch held up to the lens.",
+        "text": "Your app idea deserves a launch.",
+        "vo": "Your app idea deserves a launch. Not another year in a notebook."
+      },
+      {
+        "t": "1.5–6s",
+        "visual": "Myth stamp: \"An app costs crores.\" A stack of fake currency notes topples over.",
+        "text": "MYTH: an app costs *crores*.",
+        "vo": "Most people think an app costs crores. That's usually because they're pricing the final version."
+      },
+      {
+        "t": "6–13s",
+        "visual": "Whiteboard: a giant feature list. Founder crosses out everything except three items.",
+        "text": "Start with three features.",
+        "vo": "An MVP is the smallest version that solves one real problem."
+      },
+      {
+        "t": "13–20s",
+        "visual": "Simple CONCEPT booking app on a phone: sign up, book, pay. Nothing else.",
+        "text": "Launch. Learn. *Grow*.",
+        "vo": "Launch it, watch what people actually use, then build the next thing."
+      },
+      {
+        "t": "20–26s",
+        "visual": "Founder to camera, relaxed.",
+        "text": "Real users beat big plans.",
+        "vo": "Real customers will tell you what phase two should be. Your guesses won't."
+      },
+      {
+        "t": "26–30s",
+        "visual": "End card on ink with lime CTA.",
+        "text": "Book a free consultation",
+        "vo": ""
+      }
+    ],
+    "cta": "Book a free consultation",
+    "caption": "Your app idea deserves a launch, not a crore-sized plan.\nStart with an MVP: one problem, a few features, real users.\nWhat an MVP includes is in today's carousel.\nBook a free consultation to scope yours.",
+    "hashtags": [
+      "#appdevelopment",
+      "#startuplife",
+      "#flutter",
+      "#reactnative",
+      "#smallbusinessindia",
+      "#zelexto",
+      "#kochi"
+    ],
+    "audio": "Clean voice, soft motivational piano-and-pluck bed. Cash-drop SFX on the myth stamp.",
+    "post_time": "19:30"
+  },
+  "post": {
+    "layout": "Trio",
+    "headline": "What an MVP *actually* includes.",
+    "subtext": "One core feature. A way in. A way to pay or book. Everything else waits for real users.",
+    "visual": "Three phone mockups side by side (CONCEPT): 1 sign-up screen, 2 the one core action (book a slot), 3 payment/confirmation. Labels under each: \"Get in\", \"Do the thing\", \"Pay or confirm\".",
+    "cta": "Comment \"MVP\" for the checklist",
+    "caption": "What does an MVP actually include? Less than you think.\nGet in, do the one thing, pay or confirm. That's a launch.\nComment \"MVP\" for the MVP scoping checklist.",
+    "hashtags": [
+      "#appdevelopment",
+      "#startuplife",
+      "#uxdesign",
+      "#zelexto",
+      "#smallbusinessindia"
+    ],
+    "post_time": "13:00"
+  },
+  "carousel": {
+    "title": "MVP thinking: launch small, learn, grow",
+    "style": "dark",
+    "slides": [
+      {
+        "n": 1,
+        "headline": "\"An app costs *crores*.\"",
+        "body": "Usually because you're pricing version 10. Here's how to launch version 1."
+      },
+      {
+        "n": 2,
+        "headline": "Find the *one* problem",
+        "body": "Write the one thing your app must do. \"Book a slot.\" \"Reorder supplies.\" Just one."
+      },
+      {
+        "n": 3,
+        "headline": "Cut *ruthlessly*",
+        "body": "Chat, rewards, dark mode, referrals. Great ideas. Phase two. Maybe phase three."
+      },
+      {
+        "n": 4,
+        "headline": "Web app or *mobile*?",
+        "body": "Sometimes a fast web app or PWA is enough to start. No app store wait."
+      },
+      {
+        "n": 5,
+        "headline": "Build it *properly*",
+        "body": "Small does not mean sloppy. Secure login, real payments, clean code you can grow on."
+      },
+      {
+        "n": 6,
+        "headline": "Launch to *real* users",
+        "body": "Ten real customers teach you more than a hundred meetings. Watch what they actually tap."
+      },
+      {
+        "n": 7,
+        "headline": "Then *grow*",
+        "body": "Add the features people ask for twice. Ignore the ones only you wanted."
+      },
+      {
+        "n": 8,
+        "headline": "Small launch. Big *future*.",
+        "body": "One problem, cut hard, build right, launch, grow. DM \"BUILD\" to scope your MVP."
+      }
+    ],
+    "cta": "DM \"BUILD\"",
+    "caption": "Myth: an app costs crores.\nReality: version 10 might. Version 1 is an MVP that solves one real problem.\nDM \"BUILD\" and we'll help you scope it.",
+    "hashtags": [
+      "#appdevelopment",
+      "#startuplife",
+      "#flutter",
+      "#reactnative",
+      "#webdevelopment",
+      "#zelexto",
+      "#kerala"
+    ],
+    "post_time": "09:00"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-21",
+  "pillar": "MYTH",
+  "title": "Your app doesn't need crores",
+  "scenes": [
+    { "type": "hook", "dur": 2.9, "label": "Founder · notebook in hand", "labelDot": true,
+      "text": "Your app idea deserves | a *launch.*", "size": 140, "zoom": 0.08,
+      "vo": "Founder: Not another year in a notebook.", "voAt": 1.0 },
+    { "type": "stamp", "dur": 4.6, "tr": "whip", "bg": "canvas", "subject": "AN APP COSTS | CRORES", "stamp": "MYTH", "color": "red",
+      "text": "Priced like the *final* version.", "size": 92,
+      "vo": "Most people think an app costs crores. That's usually because they're pricing the final version.", "voAt": 0.3 },
+    { "type": "chips", "dur": 7.2, "tr": "push", "style": "sticker",
+      "title": [ { "text": "The full *wishlist.*", "at": 0 }, { "text": "Start with three *features.*", "at": 3.9 } ],
+      "items": ["Sign up", "Booking", "Payments", "Chat", "Loyalty points", "Referrals", "Dark mode", "Admin reports"],
+      "at": 0.5, "gap": 0.38,
+      "box": { "items": [0, 1, 2], "label": "MVP", "at": 4.0, "dismissAt": 4.8 },
+      "vo": "An MVP is the smallest version that solves one real problem.", "voAt": 3.9 },
+    { "type": "phone", "dur": 5.4, "tr": "circle", "title": "Launch. Learn. *Grow.*",
+      "site": { "style": "clean", "accent": "#6C4CF5", "blocks": [
+        { "type": "nav", "brand": "Book*it*", "links": ["Sign in"] },
+        { "type": "hero", "title": "Book your | *slot.*", "sub": "Sign up, pick a time, pay. Done.", "size": 56 },
+        { "type": "form", "fields": ["Name", "Phone", "Pick a slot"], "cta": "Pay & book" }
+      ] },
+      "taps": [ { "x": 186, "y": 420, "at": 1.2 }, { "x": 186, "y": 500, "at": 2.2 }, { "x": 186, "y": 640, "at": 3.4 } ],
+      "vo": "Launch it, watch what people actually use, then build the next thing.", "voAt": 0.4, "concept": true },
+    { "type": "captions", "dur": 5.6, "tr": "zoom", "speaker": "Founder", "title": "Real users beat | big *plans.*",
+      "lines": ["Real customers will tell you what phase two *should* be.", "Your guesses *won't.*"] }
+  ],
+  "end": { "tag": "Small launch. | Big *future.*", "cta": "Book a free consultation", "icon": "arrow", "dur": 4.4 }
+}

@@ -1,0 +1,132 @@
+{
+  "date": "2027-01-19",
+  "weekday": "Tue",
+  "pillar": "PULSE",
+  "topic": "Giving AI agents access to your business? Permissions 101 (agent identity, least access, logs, human approval)",
+  "trend_note": "AI agents are starting to log in, book and pay on their own, and funding is flowing into agent identity, login and payment layers. Treating agent access like employee access is one of the widely discussed 2027 predictions for small businesses.",
+  "verify": "Agent identity/permission features differ by tool and are changing fast; check that the general claims (agents can log in, book, pay) still reflect what is widely reported. Governance as a 2027 trend is a prediction, keep it framed that way.",
+  "reel": {
+    "title": "Your AI agent has your password?",
+    "style": "talking-head",
+    "existing_asset": "",
+    "hook": "Your AI agent has your password?",
+    "beats": [
+      {
+        "t": "0–1.5s",
+        "visual": "Founder to camera, holding a phone showing a mock pop-up: 'AI agent: full admin access granted'. Quick zoom punch-in.",
+        "text": "Your AI agent has your password?"
+      },
+      {
+        "t": "1.5–7s",
+        "visual": "Cut to simple motion icons: a browser, a calendar, a UPI tick, a cart.",
+        "text": "Agents now log in, book and pay",
+        "vo": "AI agents are starting to do real work: logging in, booking, even paying."
+      },
+      {
+        "t": "7–13s",
+        "visual": "Founder, eyebrow raised. Text card slides in.",
+        "text": "Would you give an intern your bank login?",
+        "vo": "You wouldn't hand a new intern your bank password on day one. So why hand it to an agent?"
+      },
+      {
+        "t": "13–22s",
+        "visual": "Four cards stack one by one with a tick sound: Own login · Least access · Logs · Human approval.",
+        "text": "Own login. Least access. Logs. Approval.",
+        "vo": "Give the agent its own login. Only the access it needs. Log everything. And a human approves anything risky."
+      },
+      {
+        "t": "22–28s",
+        "visual": "Split screen: 'Read invoices ✓' in green, 'Send money → ask me first' in amber.",
+        "text": "Read: yes. Pay: ask me first.",
+        "vo": "Reading invoices? Fine. Sending money? It asks you first."
+      },
+      {
+        "t": "28–32s",
+        "visual": "CTA card on brand violet, Zelexto logo.",
+        "text": "Full checklist in today's carousel. Save it."
+      }
+    ],
+    "cta": "Save this",
+    "caption": "Would you give a new intern your bank password? Then don't give it to an AI agent either.\nAgents are starting to log in, book and pay for businesses.\nTreat them like staff: own login, least access, logs, human approval.\nFull breakdown in today's carousel. Save this before you connect your next AI tool.",
+    "hashtags": [
+      "#aiagents",
+      "#aiautomation",
+      "#businessautomation",
+      "#smallbusinessindia",
+      "#zelexto",
+      "#kochi"
+    ],
+    "audio": "Low, steady tech pulse bed; a soft 'tick' on each checklist card; slight record-scratch on the intern line.",
+    "post_time": "19:30"
+  },
+  "post": {
+    "layout": "versus",
+    "headline": "Would you give an intern your bank *password*?",
+    "subtext": "Then don't give it to an AI agent. Same rules, new kind of staff.",
+    "visual": "Versus layout. Left: 'New intern' with a lanyard icon, rows: own login ✓, limited access ✓, supervised ✓. Right: 'AI agent' with a small bot icon, the same three rows, all ✓. A thin violet divider and the headline across the top.",
+    "cta": "Share with a founder",
+    "caption": "Would you give an intern your bank password on day one?\nAn AI agent deserves the same rules: its own login, only the access it needs, and someone checking its work.\nShare this with a founder who's about to plug AI into everything.",
+    "hashtags": [
+      "#aiagents",
+      "#startuplife",
+      "#businessautomation",
+      "#smallbusinessindia",
+      "#zelexto",
+      "#kerala"
+    ],
+    "post_time": "13:00"
+  },
+  "carousel": {
+    "title": "AI agent permissions 101",
+    "style": "dark",
+    "slides": [
+      {
+        "n": 1,
+        "headline": "Your AI agent needs a *job* description",
+        "body": "Before it touches your business, decide three things: what it can see, what it can do and what it can spend."
+      },
+      {
+        "n": 2,
+        "headline": "Give it its own *identity*",
+        "body": "A separate login for the agent. Never share your personal account, password or OTPs with it."
+      },
+      {
+        "n": 3,
+        "headline": "Least access, *always*",
+        "body": "Only the data the task needs. A booking agent needs your calendar, not your bank account."
+      },
+      {
+        "n": 4,
+        "headline": "Reading is not *writing*",
+        "body": "Viewing invoices is low risk. Sending payments, deleting records or messaging every customer needs stricter rules."
+      },
+      {
+        "n": 5,
+        "headline": "Keep the *logs*",
+        "body": "Record every action: what it did, when and why. If something goes wrong, you can trace it and undo it."
+      },
+      {
+        "n": 6,
+        "headline": "A human says *yes*",
+        "body": "Money, refunds and bulk customer messages: the agent drafts, a person approves. Speed where safe, control where it counts."
+      },
+      {
+        "n": 7,
+        "headline": "Treat agents like *staff*",
+        "body": "Own login. Least access. Logs. Human approval. Want this set up properly for your tools? DM \"AI\"."
+      }
+    ],
+    "cta": "DM \"AI\"",
+    "caption": "Plugging AI agents into your business? Read this first.\nOwn login, least access, logs and human approval: the same rules you'd give new staff.\nWant it set up properly? DM \"AI\".",
+    "hashtags": [
+      "#aiagents",
+      "#aiautomation",
+      "#businessautomation",
+      "#nocode",
+      "#zelexto",
+      "#kochi",
+      "#smallbusinessindia"
+    ],
+    "post_time": "09:00"
+  }
+}

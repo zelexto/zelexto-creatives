@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-22",
+  "weekday": "Tue",
+  "pillar": "PULSE",
+  "topic": "2026 in tech: the 5 shifts that matter for small businesses (AI agents, AI search, coding agents, voice AI, AI inside office tools)",
+  "trend_note": "Year-end recap. Covers AI agents as web users, Google AI Mode, coding agents, voice AI on business phone lines, and AI bundled into office suites (e.g. Copilot in Microsoft 365 Business plans from July 2026).",
+  "verify": "Double-check the Copilot-in-Microsoft-365-Business bundling date and the AI Mode rollout status in India. Voice AI on phone lines is a trend/prediction, so keep it framed as \"growing\", not \"standard\".",
+  "reel": {
+    "title": "2026 in 5 shifts",
+    "style": "motion-graphic",
+    "existing_asset": "",
+    "hook": "2026 changed five things. Did you notice?",
+    "beats": [
+      {
+        "t": "0–1.5s",
+        "visual": "Big \"2026\" in outline type shatters into five tiles.",
+        "text": "2026 changed five things. Did you notice?",
+        "vo": ""
+      },
+      {
+        "t": "1.5–6s",
+        "visual": "Tile 1 flips: a cursor with a robot tag browsing a site.",
+        "text": "1. AI agents started *shopping*.",
+        "vo": "AI agents started browsing and booking for people."
+      },
+      {
+        "t": "6–11s",
+        "visual": "Tile 2: an AI answer panel above search results.",
+        "text": "2. Search started answering.",
+        "vo": "Search began answering before anyone clicked."
+      },
+      {
+        "t": "11–16s",
+        "visual": "Tile 3: code writing itself in an editor.",
+        "text": "3. Coding agents sped up building.",
+        "vo": "Coding agents made building faster, not judgment-free."
+      },
+      {
+        "t": "16–24s",
+        "visual": "Tiles 4 and 5 together: a phone ringing with an AI voice waveform; an office doc with an AI sidebar.",
+        "text": "4. Voice AI. 5. AI in office tools.",
+        "vo": "Voice AI on phone lines grew, and AI moved into everyday office tools."
+      },
+      {
+        "t": "24–29s",
+        "visual": "All five tiles rearrange into a grid. Share icon end card.",
+        "text": "Send this to a founder",
+        "vo": "Full recap in today's carousel."
+      }
+    ],
+    "cta": "Share with a founder",
+    "caption": "2026 changed five things for small businesses. Did you notice?\nAgents, AI search, coding agents, voice AI, AI in office tools.\nWhat each means for you is in today's carousel.\nShare with a founder.",
+    "hashtags": [
+      "#aiagents",
+      "#aisearch",
+      "#aiautomation",
+      "#smallbusinessindia",
+      "#zelexto",
+      "#kerala"
+    ],
+    "audio": "Countdown-style year-end beat, one punchy hit per tile flip.",
+    "post_time": "19:30"
+  },
+  "post": {
+    "layout": "Statement",
+    "headline": "2026: the year software started *working* for you.",
+    "subtext": "Agents browse. Search answers. Code writes faster. Phones talk back. Office tools think.",
+    "visual": "One-line year recap poster. Massive serif headline on ink, five tiny mono captions running along the bottom edge like a timeline. \"MMXXVI\" watermark.",
+    "cta": "Save this",
+    "caption": "2026 in one line: software started working for you, not just with you.\nThe businesses that noticed are already ahead in 2027.\nSave this year-end recap.",
+    "hashtags": [
+      "#aiagents",
+      "#aiautomation",
+      "#aisearch",
+      "#zelexto",
+      "#smallbusinessindia"
+    ],
+    "post_time": "13:00"
+  },
+  "carousel": {
+    "title": "2026 in tech: 5 shifts that matter for small businesses",
+    "style": "canvas",
+    "slides": [
+      {
+        "n": 1,
+        "headline": "2026 in tech: 5 shifts that *matter*",
+        "body": "Skip the hype. Here is what actually changes things for small businesses."
+      },
+      {
+        "n": 2,
+        "headline": "1. AI agents became *web users*",
+        "body": "They browse, compare and book for people. Clear, structured sites get picked. Confusing ones get skipped."
+      },
+      {
+        "n": 3,
+        "headline": "2. Search started *answering*",
+        "body": "AI answers appear before links. Be the clear, trustworthy page it quotes, with a complete Google profile."
+      },
+      {
+        "n": 4,
+        "headline": "3. Coding agents sped up *building*",
+        "body": "Prototypes in hours. Production still needs security, testing and someone accountable."
+      },
+      {
+        "n": 5,
+        "headline": "4. Voice AI reached *phone lines*",
+        "body": "AI that answers calls, takes bookings and hands over to humans is growing. Worth watching in 2027."
+      },
+      {
+        "n": 6,
+        "headline": "5. AI moved *into* office tools",
+        "body": "Assistants now come bundled in everyday office software. Many teams already have AI they haven't switched on."
+      },
+      {
+        "n": 7,
+        "headline": "What to do in *2027*",
+        "body": "Make your site clear for humans and agents. Automate one repetitive job. Start small, then build on it."
+      },
+      {
+        "n": 8,
+        "headline": "Build for *next* year.",
+        "body": "Agents, AI search, coding agents, voice AI, office AI. DM \"AI\" to find your first automation."
+      }
+    ],
+    "cta": "DM \"AI\"",
+    "caption": "Tech pulse, year-end edition: 5 shifts from 2026 that matter for small businesses.\nNo hype, just what to do about each one.\nDM \"AI\" to find your first automation for 2027.",
+    "hashtags": [
+      "#aiagents",
+      "#aisearch",
+      "#aiautomation",
+      "#businessautomation",
+      "#smallbusinessindia",
+      "#zelexto",
+      "#kochi"
+    ],
+    "post_time": "09:00"
+  }
+}
